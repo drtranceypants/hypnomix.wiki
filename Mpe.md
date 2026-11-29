@@ -1,0 +1,50 @@
+# MPE clips
+
+*hypnomix scan · per-note bend, pressure and slide in a HypnoMix Studio session: what works today, what the scan finds, and the one fix for notes that glide*
+
+**What MPE is.** On an ordinary keyboard every note shares one MIDI channel, so a pitch bend bends every note at once. MPE (MIDI Polyphonic Expression) gives each sounding note a channel of its own, so each note has its own pitch bend, its own pressure (how hard you press after the note starts) and its own slide (a finger moving up and down the key, sent as controller 74). A **zone** is one global channel plus up to 15 member channels: the lower zone uses channel 1 as its global channel and members from 2 up; the upper zone uses 16 and members from 15 down. The instrument has to be told it is in MPE mode, and the controller and the instrument have to agree on the bend range (48 semitones on member channels is the MPE default).
+
+**What works today, measured.** These were measured on HypnoMix Studio's engine 0.2.0 on an Apple-silicon Mac with a synthetic MPE file (five overlapping notes on four member channels, each with its own bend, pressure and slide) and the engine's MIDI output looped back into its input. No MPE controller was attached, and nothing was judged by ear.
+
+- **The track MPE setting works.** With MPE on, a track sends the whole set-up on its output at every start: reset controllers, the MPE configuration message, a bend range of 2 on the global channel and the member bend range on every member channel. It is saved with the session. Every MIDI track on the HypnoMix Studio page has an MPE control showing off, lower or upper. Open it to switch MPE off, pick one of the four presets, or enter the member count and bend ranges; if the track has a channel filter, the engine says so and the control offers to clear it before switching MPE on. You can also ask the Assistant ("set MPE on this track").
+- **Playback keeps every channel apart.** With values that hold (see the glide fix below) or with the track's MPE on, every note played with exactly its own bend, pressure and slide at every point compared. With the default setting on a clip brought in from outside, the values glide and none of the points matched.
+- **Recording keeps every channel.** The same notes recorded through the loop came back on their own channels with every value, each note's starting values still ahead of its note-on, and the take stores values that hold. The MPE configuration message itself is not kept in a recorded take; the track's MPE setting sends it instead.
+- **A plain MIDI file comes in whole.** `hypnomix import "take.mid" "Take session"` makes a session with the file's notes on their own channels and its bend, pressure and controllers kept, set to hold. A Live set's and a DAWproject file's per-note pressure, slide (timbre) and pitch bend come across too: each note gets a channel of its own and the track's MPE mode is switched on (a made-up Live set converted this way played back exact in the engine; a real set with pressure and slide on 10,698 notes was read and written, not listened to; DAWproject was checked with made-up files only). The other importers still bring notes only, all on channel 1: export a MIDI file there and import that.
+- **Stop, loop and starting mid-clip.** No stuck notes were seen. Stop sends sustain off and all notes off on every channel but does not set bend, pressure or slide back. Starting in the middle of a held note does not play that note or restore its values. Notes that start after that point are exact.
+- **The built-in instruments.** ACE Fluid Synth follows the bend range per channel, so with a track's MPE on it plays per-note bend; pressure and slide do nothing unless the SoundFont uses them. ACE Reasonable Synth bends 2 semitones whatever it is told and ignores pressure and slide: it is not an MPE instrument. An offline bounce through it carried each channel's own bend.
+- **Nothing shows or edits expression yet.** The piano roll shows and edits a MIDI clip's notes, but there are no expression lanes. Moving a note, in the piano roll or with the Assistant, moves the note only: its bend, pressure and slide stay where they were.
+
+**Try it.** The checks ride on the normal scan of a session; nothing new to learn.
+
+```
+hypnomix import "take.mid" "Take session"        # a plain MIDI file, channels and expression kept
+hypnomix scan "Song/Song.ardour"                 # every check, MPE among them
+hypnomix scan "Song/Song.ardour" --only mpe      # just the MPE checks
+hypnomix fix SCAN_DIR --decide mpe-3=approve      # approve the glide fix, then:
+hypnomix fix SCAN_DIR --approved --out "Song (fixed).ardour"
+```
+
+**What the scan checks, and why.** A clip counts as MPE when it has notes on three or more channels, each with its own bend, pressure or slide, or when its track's MPE mode is on. A clip that reads like MPE squashed onto one channel is checked too. For those clips it lists:
+
+- **MPE off.** The clip looks like MPE but the track's MPE mode is off, so nothing tells the instrument to treat each channel as one note.
+- **Squashed onto one channel.** Every note is on one channel, yet notes that overlap each arrive with their own bend and pressure or slide. Each new note then re-bends the ones still held. The channels cannot be worked out again from the clip: bring it in again from a MIDI file, or record it again.
+- **Channels merged or dropped by the track.** The track forces every note onto one channel (each note's bend then moves all of them), or filters out channels the clip plays notes on (those notes are not heard).
+- **Notes on the manager channel.** Notes with their own bend, pressure or slide play on the zone's global channel (channel 1 for the lower zone). In MPE that channel's values belong to the whole zone. It usually means the controller sent one note per channel from channel 1 up without MPE mode.
+- **Bend range does not match.** The clip says it was played with one bend range and the track's MPE setting says another. While MPE is on the track's range is the one sent, so every bend plays too far or not far enough; the finding says by how much.
+- **More notes than member channels.** More notes sound at once than the zone has member channels, so two notes have to share one channel's bend and pressure.
+- **Bend at the end of its range.** A bend that reaches the very end of the declared range usually means the finger went further than the range allows, so the note stops short. The range comes from the bend-range message the clip sends on that channel or, if it sends none, from the track's MPE setting; the finding says which.
+- **Not back to neutral.** After a note ends, nothing sets bend back to centre or pressure back to 0 before the next note on that channel, so the new note starts bent or pressed.
+- **No starting value.** A note starts with no bend, pressure or slide set on its channel before it, so it plays with whatever the instrument last had there.
+- **The very start of a clip.** Values at exactly the first tick, and a first note within about 6 ms of the clip start, are at risk: on the engine as tested they could be lost when the clip was saved again, and the first few milliseconds of a recording are skipped. Leave a little room before the first note to be safe.
+- **Set-up messages that will be lost.** The clip sends its MPE configuration and bend ranges in one moment, and a session keeps one value per controller per moment. With the track's MPE off, the configuration message did not come out on playback. Switch the track's MPE on and the engine sends the set-up itself.
+- **Values that glide.** Bend, pressure and slide are stored as lists of points, and by default the engine draws a straight line between two points. A held note with one bend at its start and a reset after its end then plays back as a slow ramp.
+
+**The glide fix.** Approve a "glide" finding and `hypnomix fix` writes Discrete interpolation (each value holds until the next one) for bend, channel pressure and controller 74 on all 16 channels of that clip's MIDI source, and for per-note pressure where the clip has it. It goes into ONE new snapshot beside the original, in the same session folder; the original is never written, and the notes and values themselves are not changed. The new snapshot is read back and checked before it is kept. The Review panel's Apply does the same. A session imported this way and a fixed snapshot were each opened in engine 0.2.0 and played back with every compared value exact. It is the only finding with a fix; the others are by hand.
+
+**Presets.** Four settings by behaviour, taken from the MPE specification only: the standard lower zone (15 members, member bend 48, global bend 2), the same for instruments limited to a bend range of 24 or of 12, and the upper zone. Each turns into the exact setup bytes in specification order. The MPE control on each MIDI track offers all four by their plain descriptions; the track's MPE setting sends the same bytes, measured.
+
+**Not there yet.** Nothing has been played on a real MPE controller, and nothing has been judged by ear. The engine runs on Apple-silicon Macs only. There is no note display or expression lane on the page yet. Notes cannot be edited together with their expression. Per-note expression is imported from Live sets, DAWproject files and MIDI files only, and a curved line between two points in a Live clip plays as a straight one. No controller is switched into MPE mode by HypnoMix Studio: you still set that on the controller, and an instrument plug-in's own MPE switch in the plug-in. The two-zone layout and plug-in note expression are not handled. The scan does not check the other DAW formats HypnoMix reads. Every other controller list (sustain, data entry and so on) keeps its own interpolation.
+
+---
+
+The same article on the site: [https://hypnomix.bradfieldenterprises.org/wiki/#mpe](https://hypnomix.bradfieldenterprises.org/wiki/#mpe)

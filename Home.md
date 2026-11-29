@@ -1,1 +1,182 @@
-Welcome to the hypnomix wiki!
+# HypnoMix wiki
+
+This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 131 pages, in the site's order, each with the start of what it says.
+
+## Start here
+
+- [What it is](What): HypnoMix is a free, open-source mixing and mastering assistant for Mac and Windows. Work in its own built-in DAW, or use it as plug-ins inside Ableton Live and REAPER.
+- [The app and the Live device](App): The web app. One command opens it in your browser; it runs on your computer only. Choose a Live set, a REAPER project, a HypnoMix Studio session, or a folder of recordings from any DAW (or paste its path into the Path box; on macOS and Windows the Choose button opens the system's own file or folder dialog; the bounce of the mix…
+- [A guided tour inside HypnoMix Studio](DAW-tour): HypnoMix Studio has short guided tours: a soft spotlight on one real control and a few plain words beside it. First look, Edit a region, Mix, Scan and review, Ask the Assistant, and Save and export. They are optional, they never change your song for you, and you can stop at any step. They come with HypnoMix Studio, whose engine is for Apple-silicon Macs only.
+- [DAW mode: HypnoMix Studio in the app](DAW): One app is the whole system: HypnoMix Studio, an add-on, opens as the Studio tab (Arrangement, Session, Mixer, Review) on the HypnoMix engine, which the app starts and looks after. With your own AI key, the Assistant beside it reads the session and proposes each change with Approve and Cancel.
+- [Disk care](Diskcare): Renders, A/B clips and caches add up to gigabytes. While the app is open it clears the old ones on its own: once a week, and straight away when the disk is nearly full. Nothing to set up, and audio your projects use is never touched.
+- [Reporting a problem](Reporting): When something breaks, HypnoMix writes a report on your computer and shows you exactly what it says: your version and setup, the end of the last job's log, a crash record if there was one. Paths, names and keys are hidden first, as far as HypnoMix can tell, so read it before you share it. Copy it, save it, or open the project's issue page and paste it. HypnoMix never sends anything itself.
+- [Choose your setup](Setup): There is one app and one installer for everyone. Pick your DAW (HypnoMix Studio, HypnoMix's own, is an add-on, for Apple-silicon Macs only so far) and how you want to work: clicking in the app, chatting with your own API key, an agent app like Claude Code or Codex, or a free model on your own computer. Each combination points to the pages you need.
+- [The store](Store): The Store tab finds and installs free plug-ins and sounds (Mac only for now): Surge XT, Dexed, Cardinal, Airwindows, Dragonfly Reverb, the CHOW plug-ins, sfizz, instruments that play per-note expression (MPE), and free pianos, orchestras, basses and drum kits with clear licences. Each item shows its licence, where it comes from and whether its download can be checked; nothing downloaded is ever run.
+- [Teacher mode](Teacher): HypnoMix is also a teacher. The Teacher tab teaches audio production for any kind of music in your own DAW, from what sound is to releasing a song: the complete course A to Z, with audio examples, quizzes and a glossary. Short of time? The 101 crash course is inside it. Already record and mix? Take the tour of HypnoMix with Live, REAPER or HypnoMix Studio.
+- [What you need](Requirements): A Mac or a Windows PC. The installer brings everything else HypnoMix needs; the source install needs Python, ffmpeg and a few free tools. Ableton Live 11 or 12 only for the Live features, and optionally REAPER (HypnoMix Studio is an add-on, for Apple-silicon Macs only so far).
+- [Install](Install): The easy way: download the HypnoMix installer for Mac or Windows (one installer, the same for everyone), open it, and a guided setup does the rest. Every optional extra installs from the app's Setup on a click. Or install from the source in the terminal.
+
+## DAW: Ableton Live
+
+- [Inside Live, Faster Reviews](Inside-live): Everything in this guide happens in Ableton Live with three small Max for Live devices, while the HypnoMix app runs in the background. Nothing is rendered or exported to make a measurement or a comparison, and the set you work in is never changed by HypnoMix: every change still goes through the review and lands in a new set.
+- [Working inside Live: the probe, the song card and A/B](Live): Everything in this guide happens in Ableton Live with three small Max for Live devices, while the HypnoMix app runs in the background. Nothing is rendered or exported to make a measurement or a comparison, and the set you work in is never changed by HypnoMix: every change still goes through the review and lands in a new set.
+- [The complete course: make a song from scratch in Ableton Live](Learn-live): The complete course, A to Z: from what sound is to releasing your song, with Ableton Live as your DAW. 146 short lessons in 13 chapters, with audio examples, exercises and quizzes. In the app, the Teacher tab teaches the same course and keeps your place; the Glossary lists every word. New and short of time?
+- [Guided tour: HypnoMix in Ableton Live](Tour-live): For people who already record and mix: HypnoMix with Ableton Live, its devices, and the loop from scan to master. In the app, the Teacher tab walks you through the same steps, and can do the hands-on ones for you (it asks first).
+- [Sound and hearing](Learn-live-sound): What sound is, how we hear it, and the numbers that describe it. 9 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Digital audio](Learn-live-digital): Sample rate, bit depth, headroom, latency, file types and backups. 5 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Your room and your gear](Learn-live-gear): The interface, microphones, cables, headphones, speakers and the room. 11 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [The words and the screen](Learn-live-words): What a DAW is, and the names for everything on it. 6 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [The song before you record](Learn-live-song): Tempo, key, sections, arrangement, MIDI and loops. 7 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Your first recording](Learn-live-record): Tempo, the click, a beat to play over, a track that's ready, the right level. 16 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Editing](Learn-live-editing): Takes, cuts and fades, clip gain, timing, tuning and tidying. 7 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Mixing, one effect at a time](Learn-live-mix): Balance first, then each effect: what it does, why, where to start. 39 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Mastering](Learn-live-master): What it is, and a good chain to start from. 13 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Releasing](Learn-live-release): The files, the metadata, the cover, a distributor, your rights and an archive. 6 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [When something goes wrong](Learn-live-trouble): No sound, echoes, clicks, hum, feedback, distortion and missing files. 8 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Cheat sheets](Learn-live-cheats): The numbers and the checklists, one page each. 8 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [HypnoMix in Ableton Live](Learn-live-hypnomix): The app, the devices, and the loop: scan, hear, decide, apply. 11 lessons, in Ableton Live. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+
+## DAW: REAPER
+
+- [HypnoMix in REAPER](Reaper): HypnoMix works with REAPER projects the same way it works with Live sets: it reads your project, lists what it finds, and writes what you approve into a new project next to the original. REAPER can stay open the whole time. Nothing is installed into REAPER, and none of its settings are changed.
+- [REAPER: how HypnoMix reads, writes and drives it](Reaper-doc): For people and agents changing HypnoMix's REAPER code. The user guide is docs/guides/08-inside-reaper.md. Facts below were measured in REAPER 7.86 unless a row or section says otherwise (how: see "Checking against REAPER" at the end).
+- [The complete course: make a song from scratch in REAPER](Learn-reaper): The complete course, A to Z: from what sound is to releasing your song, with REAPER as your DAW. 146 short lessons in 13 chapters, with audio examples, exercises and quizzes. In the app, the Teacher tab teaches the same course and keeps your place; the Glossary lists every word. New and short of time?
+- [Guided tour: HypnoMix in REAPER](Tour-reaper): For people who already record and mix: HypnoMix with REAPER, its devices, and the loop from scan to master. In the app, the Teacher tab walks you through the same steps, and can do the hands-on ones for you (it asks first).
+- [Sound and hearing](Learn-reaper-sound): What sound is, how we hear it, and the numbers that describe it. 9 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Digital audio](Learn-reaper-digital): Sample rate, bit depth, headroom, latency, file types and backups. 5 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Your room and your gear](Learn-reaper-gear): The interface, microphones, cables, headphones, speakers and the room. 11 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [The words and the screen](Learn-reaper-words): What a DAW is, and the names for everything on it. 6 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [The song before you record](Learn-reaper-song): Tempo, key, sections, arrangement, MIDI and loops. 7 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Your first recording](Learn-reaper-record): Tempo, the click, a beat to play over, a track that's ready, the right level. 15 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Editing](Learn-reaper-editing): Takes, cuts and fades, clip gain, timing, tuning and tidying. 7 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Mixing, one effect at a time](Learn-reaper-mix): Balance first, then each effect: what it does, why, where to start. 39 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Mastering](Learn-reaper-master): What it is, and a good chain to start from. 13 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Releasing](Learn-reaper-release): The files, the metadata, the cover, a distributor, your rights and an archive. 6 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [When something goes wrong](Learn-reaper-trouble): No sound, echoes, clicks, hum, feedback, distortion and missing files. 8 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Cheat sheets](Learn-reaper-cheats): The numbers and the checklists, one page each. 8 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [HypnoMix in REAPER](Learn-reaper-hypnomix): The app, the devices, and the loop: scan, hear, decide, apply. 12 lessons, in REAPER. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+
+## DAW: HypnoMix Studio
+
+- [HypnoMix Studio](HypnoMix-DAW): HypnoMix Studio is HypnoMix's own DAW, an optional add-on whose engine is for Apple-silicon Macs. What it is built on and its licence are on this page. Its sessions are folders with a .ardour file, and HypnoMix reads them, runs the same first-pass checks as on a Live set, and writes approved fixes into a new snapshot beside your session.
+- [Remote control and timecode](Remote-timecode): HypnoMix Studio's engine supports hardware control surfaces and external timecode or clock sync. This page explains what each option is for in plain words, how to turn it on today in the engine's own settings, and what is not in Setup yet.
+- [The complete course: make a song from scratch in HypnoMix Studio](Learn-HypnoMix-DAW): The complete course, A to Z: from what sound is to releasing your song, with HypnoMix Studio as your DAW. 138 short lessons in 13 chapters, with audio examples, exercises and quizzes. In the app, the Teacher tab teaches the same course and keeps your place; the Glossary lists every word. New and short of time?
+- [Guided tour: HypnoMix Studio](Tour-HypnoMix-DAW): For people who already record and mix: HypnoMix Studio, its devices, and the loop from scan to master. In the app, the Teacher tab walks you through the same steps, and can do the hands-on ones for you (it asks first). What HypnoMix Studio is, and where to get it.
+- [Sound and hearing](Learn-HypnoMix-DAW-sound): What sound is, how we hear it, and the numbers that describe it. 9 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes. What HypnoMix Studio is, and where to get it.
+- [Digital audio](Learn-HypnoMix-DAW-digital): Sample rate, bit depth, headroom, latency, file types and backups. 5 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Your room and your gear](Learn-HypnoMix-DAW-gear): The interface, microphones, cables, headphones, speakers and the room. 11 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [The words and the screen](Learn-HypnoMix-DAW-words): What a DAW is, and the names for everything on it. 6 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [The song before you record](Learn-HypnoMix-DAW-song): Tempo, key, sections, arrangement, MIDI and loops. 7 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Your first recording](Learn-HypnoMix-DAW-record): Tempo, the click, a beat to play over, a track that's ready, the right level. 15 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Editing](Learn-HypnoMix-DAW-editing): Takes, cuts and fades, clip gain, timing, tuning and tidying. 7 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Mixing, one effect at a time](Learn-HypnoMix-DAW-mix): Balance first, then each effect: what it does, why, where to start. 34 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Mastering](Learn-HypnoMix-DAW-master): What it is, and a good chain to start from. 13 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Releasing](Learn-HypnoMix-DAW-release): The files, the metadata, the cover, a distributor, your rights and an archive. 6 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [When something goes wrong](Learn-HypnoMix-DAW-trouble): No sound, echoes, clicks, hum, feedback, distortion and missing files. 8 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [Cheat sheets](Learn-HypnoMix-DAW-cheats): The numbers and the checklists, one page each. 8 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+- [HypnoMix Studio](Learn-HypnoMix-DAW-hypnomix): The app, the devices, and the loop: scan, hear, decide, apply. 9 lessons, in HypnoMix Studio. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes.
+
+## DAW: any other
+
+- [Any other DAW](Other-daws): Use HypnoMix with any DAW: export each track full-length from the same start, scan the folder, approve what you like, and bring the repaired files back. Anything that has to happen in your DAW comes as a clear to-do list.
+
+## AI: your own API key
+
+- [The Assistant and the Listener](Assistant): Rather talk than click? The app's Assistant tab is a chat with the AI of your choice that runs HypnoMix for you, and an optional Listener, a Google model that hears a bounce and gives notes by ear. Bring your own keys; nothing changes or leaves your computer without a click.
+
+## AI: Claude Code, Codex and other agent apps
+
+- [With Claude Code, Codex or another agent app](Agents): Optional: ask for the mix in plain English. Any AI agent that can run commands in a folder can drive HypnoMix, from the cloud or fully offline on your Mac.
+- [AGENTS.md: HypnoMix for AI agents](Agents-doc): Read this first if you are an AI agent (any model, any harness: Claude Code, Codex, Cursor, Aider…) working with HypnoMix, either to use it on someone's music or to change its code. Humans: see README.md and GUIDE.md.
+- [CLAUDE.md](Claude): Read AGENTS.md first: what HypnoMix is, the loop (preferences → scan → review → apply → verify → listen → learn), the rules, the command map and how to change the code. docs/LESSONS.md explains where the rules come from.
+
+## AI: Claude Code skills and subagent
+
+- [First pass: scan everything, fix one thing at a time](Skill-first-pass): Scan a whole song with every HypnoMix tool at once (parallel subagents), then walk the person through the proposed fixes one at a time and apply only what they approve. Use when someone brings a new or unfinished song (a Live set, a REAPER project, a HypnoMix Studio session), a folder of raw recordings or exported stems from any DAW, and asks to check it, scan it, "find what's wrong", do a first pass, or clean it up before mixing.
+- [Harmony balance from the person's own habits](Skill-harmony-balance): Balance stacked vocal harmonies the way THIS person does: first learn, from their own finished songs, how far their harmonies usually sit under the lead and how far apart the harmonies sit from each other, then only correct what falls outside their own habits. Use when someone has a lead vocal with harmonies or doubles and wants the harmony levels checked, "space between the harmonies", harmonies "a little quieter than the lead", or asks what dB amounts to use on harmony clips.
+- [Mixing in Live](Skill-live-mixing): Mix inside the open Ableton Live set with HypnoMix through AbletonOSC: exact fader dB, sends, pans, any device or plug-in parameter (VST/AU, no mouse or screen control), looped A/B captures measured against the person's profile. Use when someone wants changes made in their Live session rather than on exported files.
+- [Mastering engineer](Skill-mastering-engineer): Master a stereo mix for release with HypnoMix (loudness target, reference matching, codec-safe peaks, QC), and explain the chain. Use when someone wants a song mastered, louder, "ready for Spotify", compared to a reference, or checked before release.
+- [Mix engineer](Skill-mix-engineer): Turn unmixed stems or rough demos into a finished, mastered song with HypnoMix, explaining every decision. Use when someone hands over stems, a multitrack export, or a demo and wants it mixed, cleaned up, balanced, or "made to sound like a real song".
+- [Tracking session](Skill-tracking-session): Run a recording session for real instruments and vocals in Ableton Live with HypnoMix: set input gain, route and arm tracks, punch-record takes, pick and comp the best take, align doubles, even out clip levels. Use when someone is about to record, is recording, or has raw takes to sort out.
+- [Subagent: hypnomix-scanner](Agent-hypnomix-scanner): Runs ONE group of the HypnoMix first-pass scan (names, files, clips, timing, vocals, effects, devices, mix, noise, intent, structure or stems for a Live set; recordings or stems for a folder of audio; REAPER projects and HypnoMix Studio sessions have their own groups, see \`hypnomix scan -h\`) and returns a short plain-English summary. Read-only. Used by the first-pass skill, several at once, to scan a song in parallel.
+
+## AI: free and offline
+
+- [Run your own AI, free and offline](Local): Run an open-weight model on your own computer with Ollama and drive HypnoMix with the open-source OpenCode agent: free, offline, and nothing leaves your machine.
+
+## Training
+
+- [The loop](Loop): There are three ways to drive it, and you can mix them: the app (a page on your own computer: click through the whole loop), the Max for Live devices (measure, tell HypnoMix what things are, and A/B every fix without leaving Live), and an AI agent such as Claude Code, which runs the same commands and asks you the same…
+- [Install](Lesson-1): The quickest way is the installer for Mac or Windows (Install). These are the steps for the terminal, which is also how you work on HypnoMix itself.
+- [Teach it your style](Lesson-2): Before your first review, let HypnoMix study the songs you've already finished. It reads every Live set on your computer (it skips backups, factory packs and older versions of the same song) and your exported bounces. Nothing is rendered and nothing leaves your Mac.
+- [The first pass](Lesson-3): scan · hear · decide · apply · all in the app
+- [Decide faster, stay in charge](Lesson-4): fewer clicks for the small things · every big thing still asked
+- [Review with someone](Lesson-5): Every decision records who made it and when. A reviewer can leave a note at a bar or a time on any finding. Send them the review file, and when it comes back, merge it: where you both decided the same finding differently, it's shown to you to settle. Your own decision is never overwritten without you seeing it.
+- [History and undo](Lesson-6): --undo and --undo-item normally write the new set beside the original. On a copied or moved scan (or when the original folder is not writable), they write into the scan's fixed/ folder instead, with media paths kept pointing at the original audio; for a HypnoMix Studio (.ardour) session on a copied scan, they refuse so the…
+- [Tell it in Live](Lesson-7): what each track is, and what the song is · no more guessing
+- [Measure while you play](Lesson-8): The probe measures each track ten times a second, after every device and plug-in on it, which is what you actually hear. A full scan used to render each track without its effects. Now one play of the song measures them all, third-party plug-ins included.
+- [A/B inside Live](Lesson-9): every fix as a switch · instant, with all your plug-ins, level-matched
+- [Review before export](Lesson-10): Press Record and review before export on HypnomixMain. Live plays, and the device records Main exactly as you hear it (a real-time bounce) while every probe listens.
+- [Your real plug-ins, offline](Lesson-11): With the optional plugins extra, HypnoMix loads your VST3 and AU plug-ins outside Live and restores each one to the settings saved in your set. That way it can render a track through its actual chain, and the before/after clips for device changes include your plug-ins too.
+- [Mastering](Lesson-12): options and fine controls · every move logged with why
+- [Vocals](Lesson-13): vocalign lines doubles and harmonies up with the lead in time. If you ask, it also matches pitch and formant, checking each note against the chord under it. Presets cover the usual jobs, and you can protect any bars you want left exactly as sung.
+- [Faster every time](Lesson-14): Rendered clips are cached by their source file and settings, so a second scan of the same song re-renders nothing it has already rendered. The library scan, the names, the pitch analysis and the sound classifier are cached the same way.
+- [With an AI agent](Lesson-15): Open the hypnomix folder in Claude Code (or another agent) and ask for a first pass. The repo comes with instructions, skills and a scanner sub-agent. The agent runs the scan in parallel, then goes through the findings with you one at a time, records each decision, applies only what you approved and checks the result.
+
+## How-to
+
+- [How to use it](Use): Twelve recipes that cover most sessions: mixing a folder of stems, mastering a finished mix, cleaning up raw recordings, the first pass on a song, recording a part, harmony stacks, drums played without a click, packaging a release, and more.
+- [An EP or album as a whole](Album): Give it all the songs of an EP or album. It puts them side by side and says, in plain words, which sit apart in level, which are brighter, darker or boomier than the rest, and what gap each pair could have. Any move it proposes (a gain trim, a gentle tilt, trimmed or padded silence) is a finding you approve one by one.
+- [This bounce against the last one](Compare): Give it the previous bounce and the new one. It lines them up, then says in one line and a set of tables what changed: loudness, peaks, dynamics, tone by band, stereo width, each section, and up to three spots where they differ most as level-matched A/B clips you can play.
+- [Try it on a demo song](Demo): One command writes a short synthetic song (drums, bass, keys, a sung-like lead and a harmony) with six problems put in on purpose: a click, a level jump, hiss, clipped peaks, a harmony that drifts off pitch and drums that fall behind. Scan it, hear each fix, approve two and apply them, on a song that cannot be hurt.
+- [Free plug-ins that pair well](Plugins): These free plug-ins pair well with HypnoMix: dynamic EQ, compression, limiting, saturation, tape, reverb, a spectrum analyser and a loudness meter.
+- [Check the files before you start](Preflight): Point it at a folder of stems or at a Live set, REAPER project or HypnoMix Studio session. Before any work begins it tells you what is wrong with the files: mixed sample rates, stems that do not line up, fake stereo, silent or clipped files, missing files, names other systems refuse.
+- [From master to release folder](Release): One command turns a finished master into the folder you upload: 24-bit and 16-bit WAV, MP3 320 and AAC 256 with tags and cover, and a report that measures every file, including how loud the lossy ones are after they are decoded. Run it with --check first to see what it will find and write.
+- [Instrumental, a cappella, TV mix, radio edit](Versions): Export your stems, say which are vocals, and get an instrumental, an a cappella, a TV mix and a radio edit. It first checks that the stems really add up to your mix and says so plainly if they do not, matches each version to the mix's loudness with gain only, and runs the release checks on every file.
+- [New colours for a song that sounds the same](Colour): hypnomix colour finds the parts that sound the same every time they come round, and proposes a new colour for the repeat (width, grit, space, movement, an octave copy) on a switched-off copy of that part, each with a before and after clip. It proposes; you decide.
+- [Which plug-ins you have](Plugins-list): hypnomix plugins lists the plug-ins installed on this computer (VST3, Audio Units, CLAP, LV2), marks the free ones it knows, can load each one safely, and keeps the list in your preferences so a proposal never names something you don't have.
+- [Groove pool](Groove): Extract per-16th timing offsets and velocity accents from any MIDI clip or audio file, save them in your HypnoMix folder, and apply them gently to MIDI in Ableton Live, REAPER or HypnoMix Studio without hard-quantising.
+- [MPE clips](Mpe): MPE gives every note its own MIDI channel, so each note can bend, be pressed and slide on its own. The scan of a HypnoMix Studio session reads each MIDI track's MPE setting and its MIDI files and lists what may spoil that, in plain words. One finding has a fix: values stored so that they glide. It proposes; you decide.
+
+## Guides
+
+- [Getting Started](Getting-started): HypnoMix is a free mixing and mastering engineer for any kind of music, recorded or made in the box. It does the slow, technical jobs (clicks, timing, tuning, lining up doubles, hiss, levels, sidechains, loudness) and explains every move in plain words. The playing, the sounds, the arrangement and every taste call stay yours.
+- [The First Pass](First-pass): The first pass is the fastest safe way to clean up a song. Every check runs at once, nothing changes until you approve it, every approved change lands in new files, and the result is measured again.
+- [Vocal Alignment](Vocal-alignment): Tight stacks are what make a vocal production sound expensive, but a stack snapped onto one lead sounds like a machine. HypnoMix aligns gently by default: only words clearly out of time move, and the original audio stays sample for sample wherever nothing needs to change.
+- [Vocal Production](Vocal-production): Vocals carry the song, and listeners hear every flaw in them. HypnoMix's vocal tools share one idea: fix what distracts, keep what's human. Every tool is gentle by default, changes only the moments that need it, and leaves the rest of the take bit for bit as it was.
+- [Timing, Tempo & Motion](Timing-tempo-motion): Players push choruses, lay back in verses and never hit two 16ths the same way. That is most of why a recording feels alive. The tools here tidy what distracts and leave the rest. Nothing here snaps a performance to a grid.
+- [Mixing, Mastering & Release](Mixing-mastering): The order that works: balance → tone → dynamics → space. Most mixing problems are balance problems in disguise. HypnoMix can do a whole mix from stems, or check and tune the mix you're building in Live, and it writes down the reason for every move so you can disagree with it.
+- [Setting Up, and Choosing an AI](Setup-AI): The installers, the guided setup, and the four ways to work (just the app, an AI key such as Gemini's free tier, a free model on your own computer, or Claude Code), with costs, pros and cons, and step-by-step setup for each.
+- [Record mode](Record): Record a band or live show in HypnoMix Studio: set up tracks from your hardware inputs, watch a big clock and meter bridge, check preamp levels, run virtual soundcheck, and scan the take when you stop.
+
+## Tools
+
+- [HypnoMix Turnaround and loops](Turnaround): HypnoMix Turnaround adds turnarounds, glitches and fills to a repeating loop while Live plays. loopset finds the best sections of a song or a long take to loop, lines their edges up on the downbeat, makes variations and puts them all in Session scenes of a new set.
+
+## Docs
+
+- [HypnoMix (README)](README): A free, open-source mixing and mastering assistant for Mac and Windows. Work in its own built-in DAW, or use it as plug-ins inside Ableton Live and REAPER.
+- [The HypnoMix guide](Guide): How to get from a recording to a released song, the craft behind each step, and which command does it. Read it top to bottom once; after that, jump to the section you need.
+- [Contributing: bug reports, ideas, and building with your AI agent](Contributing): HypnoMix gets better when musicians who use it send back what broke, what was confusing and what they wish it did. You don't need to be a programmer. If you use an AI coding agent (Claude Code, Codex, Cursor, Aider, OpenCode or another), it can do the programming with you while you test on your own songs.
+- [Third-party code](Third-party): hypnomix/remote_script/AbletonOSC is AbletonOSC by its contributors, MIT licence (its copyright notice and licence are in its LICENSE.md, which stays with it). It includes python-osc (Unlicense).
+- [Aligning vocals: timing, pitch, formant](Align): Doubles and harmonies that land together, notes that sit with the guide, and a wider stack, without paid plug-ins.
+- [The app and the Live device](App-doc): Two ways to do the whole first pass by clicking, without an AI: a web app on your own computer (which you can optionally build into a Mac app), and a device inside Ableton Live.
+- [Lessons: the mistakes behind the rules](Lessons): HypnoMix was built while mixing real songs with an AI agent, and most of its rules exist because something went wrong once. If you are an agent, read this as a list of traps you will walk into too. Each entry: what happened, why, and what to do instead. Where the tools now enforce the lesson, it says so.
+- [Learn my style: the library scan](Library): hypnomix taste --library is the first-run scan of everything you have made in Ableton Live. It studies your sets and the finished bounces next to them, describes how you mix (YOUR STYLE), and lists a few measured, gentle suggestions (WHERE YOU COULD IMPROVE).
+- [Mastering with HypnoMix](Mastering): hypnomix master turns a finished stereo mix into a release master with free DSP written in this repo. The classic chain (sub clean-up, optional reference tone match, glue, mono low end, width, warmth, limiter to a loudness target, codec-safe ceiling, top and tail) is described in hypnomix master -h.
+- [Rendering through your plug-ins](Plugins-doc): hypnomix plugrender plays the tracks of a saved Live set through their real plug-in chains, offline and faster than real time, without opening Live. Each VST3 and Audio Unit plug-in on a track is loaded with the settings Live saved in the set, the track's audio runs through the chain in order, then through its fader and pan.
+- [Roadmap](Roadmap): What is built, what comes next in order, what comes later, and what is not planned. The aim stays the same: help an independent artist get from recordings to a release quickly, with free tools, and with the person deciding every change.
+- [Tempo and variety: five tools](Tempo): All five read a saved Live set (or an audio file), write only new files, run hypnomix check on every set they write, and can be previewed without opening Live. Nothing here snaps a performance to a grid.
+- [First pass: preferences → scan → review → fix → verify](Workflow): The fastest safe way to clean up a song. Every check runs at once, nothing changes until a person approves it, every approved change lands in new files next to the originals, and the result is measured again.
+
+## Reference
+
+- [What it takes off your plate](Chores): What stays yours: the playing, the sounds, the effects, the arrangement and every taste call. HypnoMix asks before anything that changes how the song feels, shows what is deliberate (your automation, your long reverb tail) on every review so nobody "fixes" it, and never overwrites a file.
+- [What it can do](Features): Every HypnoMix command, grouped the way you'll use them: the first pass, clean-up in the set, vocals and recordings, tempo and feel, the engineer and the release, measuring, and working inside Live.
+- [What's next](Next): What comes next is opening everything the newest release added in real DAWs and on real songs. After that: colour for HypnoMix Studio, checking Windows parity on Windows, a private access token for shared computers, then readers for more DAWs.
+- [Command reference](Commands): All 109 HypnoMix commands, by group, in one line each.
+- [Glossary](Glossary): Every word the lessons teach, A to Z, with the lesson that explains it. In the app, the Teacher tab has the same list with a filter.
+
+## FAQ
+
+- [FAQ](FAQ): A free, open-source mixing and mastering assistant for Mac and Windows. Work in its own built-in DAW, or use it as plug-ins inside Ableton Live and REAPER. It takes on the technical chores, from cleaning up recordings, timing and tuning to balance, clashing frequencies and loudness for release, for any kind of music.

@@ -1,0 +1,1 @@
+This wiki mirrors [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/) and is rebuilt from the repository automatically: edit the sources there, not these pages (a page or image added by hand here is deleted by the next build). Built from version 0.4.3, sources dated 2026-11-29.
