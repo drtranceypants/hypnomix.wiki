@@ -103,14 +103,14 @@ Point `scan` straight at the project: `hypnomix scan "Song.rpp"`, or a HypnoMix 
 <details>
 <summary>What is HypnoMix Studio, and what is it built on?</summary>
 
-HypnoMix Studio is HypnoMix's own DAW. It is an optional add-on: there is one app, HypnoMix, and you choose HypnoMix Studio as your DAW in [Setup](Setup) (or add it later under Extras). The article [HypnoMix Studio](HypnoMix-DAW) says what it is built on and gives the credit, and the add-on carries its licence and a source notice. HypnoMix itself stays MIT. Its engine is for Apple-silicon Macs, Intel Macs and Windows (Linux is source only). What the app does with it is in [DAW mode](DAW).
+HypnoMix Studio is HypnoMix's own DAW. It is an optional add-on: there is one app, HypnoMix, and you choose HypnoMix Studio as your DAW in [Setup](Setup) (or add it later under Extras). The article [HypnoMix Studio](HypnoMix-DAW) says what it is built on and gives the credit, and the add-on carries its licence and a source notice. HypnoMix itself stays MIT. Its engine is for Apple-silicon Macs only. On an Intel Mac or on Windows it is not available yet: Setup says so, nothing is downloaded, and the article says what to use instead. What the app does with it is in [DAW mode](DAW).
 
 </details>
 
 <details>
 <summary>I use another DAW</summary>
 
-Export each track as a full-length file from the same start point and run `hypnomix scan "that folder/"`. The review works the same way; repaired audio comes back as new files, and anything that has to happen in your DAW is listed as a to-do: `hypnomix handoff` turns that list into a checklist in your DAW's words, with a MIDI marker file and a CSV you can import. HypnoMix does not scan other DAWs' sessions directly yet. `hypnomix import` can turn a .logicx, .dawproject or .rpp project into a new HypnoMix Studio session ([how](HypnoMix-DAW)), but HypnoMix Studio itself is for Macs and Windows, so on Linux the exported folder is the way to mix today.
+Export each track as a full-length file from the same start point and run `hypnomix scan "that folder/"`. The review works the same way; repaired audio comes back as new files, and anything that has to happen in your DAW is listed as a to-do: `hypnomix handoff` turns that list into a checklist in your DAW's words, with a MIDI marker file and a CSV you can import. HypnoMix does not scan other DAWs' sessions directly yet. `hypnomix import` can turn a .logicx, .dawproject or .rpp project into a new HypnoMix Studio session ([how](HypnoMix-DAW)), but HypnoMix Studio itself is for Apple-silicon Macs only so far, so elsewhere the exported folder is the way to mix today.
 
 </details>
 
