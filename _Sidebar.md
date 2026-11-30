@@ -174,6 +174,7 @@
 <details><summary><b>Tools</b></summary>
 
 - [HypnoMix Turnaround and loops](Turnaround)
+- [The Entrancer](Z-entrancer)
 
 </details>
 

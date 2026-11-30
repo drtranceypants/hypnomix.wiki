@@ -16,7 +16,7 @@ A DAW has a lot of buttons, and a manual is hard to follow while you look at the
 
 | Tour | What it shows |
 | --- | --- |
-| **First look** | About twelve steps round the whole window: the transport, the track list, the timeline and its regions, automation lanes, the mixer, the device chain, the browser, Review, the Assistant, Save, the engine panel and the Simple and Full layouts. |
+| **First look** | Eleven steps round the whole window: the transport, the track list, the timeline and its regions, automation lanes, the mixer, the device chain, the browser, Review, the Assistant, Save and the engine. |
 | **Edit a region** | Select, move, trim, split and fade a region, then undo it. |
 | **Mix** | Faders, pan, mute and solo, sends, then add an effect and turn one knob. |
 | **Scan and review** | Save and scan, read a finding, hear it before and after, approve it, and see that Apply writes a new snapshot and never your original. |

@@ -70,7 +70,7 @@ The downloader, the unpacking limits, the link checks and uninstall are covered 
 
 ## From a terminal
 
-`hypnomix store` lists everything, `hypnomix store search reverb` searches (`--kind`, `--format`, `--open`, `--licence` and `--mpe` narrow it; `hypnomix store list --mpe` lists the MPE items), `hypnomix store info surge-xt` shows the exact download, what the maker documents about MPE and the item's note, and `hypnomix store install surge-xt`, `uninstall` and `updates` do the rest (`--replace` replaces copies the Store did not install; `--unverified` installs a download that has no fingerprint, after the command has refused it once and said why). `HYPNOMIX_STORE_ROOT=/some/folder` puts everything under that folder instead of your Library, for trying it out.
+`hypnomix store` lists everything, `hypnomix store search reverb` searches (`--kind`, `--category`, `--tag`, `--daw`, `--format`, `--open`, `--licence` and `--mpe` narrow it; `hypnomix store list --mpe` lists the MPE items), `hypnomix store info surge-xt` shows the exact download, what the maker documents about MPE and the item's note, and `hypnomix store install surge-xt`, `uninstall` and `updates` do the rest (`--replace` replaces copies the Store did not install; `--unverified` installs a download that has no fingerprint, after the command has refused it once and said why). `HYPNOMIX_STORE_ROOT=/some/folder` puts everything under that folder instead of your Library, for trying it out.
 
 ## Adding an item
 

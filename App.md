@@ -24,6 +24,8 @@ Both run on your computer only. Nothing about your songs is sent anywhere unless
 
 **New:** measure every track while Live plays (Record is dimmed, with the reason, while the probe receiver is not running), tell HypnoMix what each track is and what the song is, A/B every fix inside Live with a blind test, build an editable mastering chain of Live’s own devices that matches your loudness target, and record a review before export. All of it has been tested in Live 12. See the [lessons in this wiki](Loop) for step-by-step pictures and videos.
 
+**Text size.** In **Preferences** the text size is one of two choices: **Comfortable** (the default, larger) and **Compact**. The `⌘+`, `⌘−` and `⌘0` size shortcuts were removed. Small labels never go below a readable minimum.
+
 ## Watch the demo (5 minutes)
 
 [Video: A five-minute narrated demo of HypnoMix on a real song](https://hypnomix.bradfieldenterprises.org/assets/app/walkthrough.mp4)

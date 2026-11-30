@@ -1,6 +1,6 @@
 # HypnoMix wiki
 
-This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 131 pages, in the site's order, each with the start of what it says.
+This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 132 pages, in the site's order, each with the start of what it says.
 
 ## Start here
 
@@ -151,7 +151,8 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 
 ## Tools
 
-- [HypnoMix Turnaround and loops](Turnaround): HypnoMix Turnaround adds turnarounds, glitches and fills to a repeating loop while Live plays. loopset finds the best sections of a song or a long take to loop, lines their edges up on the downbeat, makes variations and puts them all in Session scenes of a new set.
+- [HypnoMix Turnaround and loops](Turnaround): HypnoMix Turnaround adds turnarounds, glitches and fills to a repeating loop while Live or REAPER plays, or offline for HypnoMix Studio and any DAW. loopset finds the best sections of a song or a long take to loop, lines their edges up on the downbeat, makes variations and puts them all in Session scenes of a new set.
+- [The Entrancer](Z-entrancer): The Entrancer adds slow, hypnotic evolution to a master or group bus: a DJ bipolar filter with multi-bar drift, space reverb wash, tempo-synced delay, slow phaser, stereo width breathing, 1/4-note trance pump, warmth, and one-knob washout.
 
 ## Docs
 
@@ -174,7 +175,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 - [What it takes off your plate](Chores): What stays yours: the playing, the sounds, the effects, the arrangement and every taste call. HypnoMix asks before anything that changes how the song feels, shows what is deliberate (your automation, your long reverb tail) on every review so nobody "fixes" it, and never overwrites a file.
 - [What it can do](Features): Every HypnoMix command, grouped the way you'll use them: the first pass, clean-up in the set, vocals and recordings, tempo and feel, the engineer and the release, measuring, and working inside Live.
 - [What's next](Next): What comes next is opening everything the newest release added in real DAWs and on real songs. After that: colour for HypnoMix Studio, checking Windows parity on Windows, a private access token for shared computers, then readers for more DAWs.
-- [Command reference](Commands): All 109 HypnoMix commands, by group, in one line each.
+- [Command reference](Commands): All 111 HypnoMix commands, by group, in one line each.
 - [Glossary](Glossary): Every word the lessons teach, A to Z, with the lesson that explains it. In the app, the Teacher tab has the same list with a filter.
 
 ## FAQ

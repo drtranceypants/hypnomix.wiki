@@ -1,6 +1,6 @@
 # Command reference
 
-*all 109 commands, by group, in one line each*
+*all 111 commands, by group, in one line each*
 
 Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full options and examples. Commands that change a Live set or a REAPER project always write a new one next to the original.
 
@@ -109,6 +109,7 @@ Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full optio
 | `timing` | find hits out of time with the band; nudge only those with warp markers (writes a new set) |
 | `groove` | extract a 1- or 2-bar groove (timing offsets and velocity accents) from MIDI or audio and apply it gently to Live, REAPER or HypnoMix Studio |
 | `tempomap` | map the tempo of a take played without a click; warp it to the grid, or make the grid follow it |
+| `tempofollower` | real-time onset-based Tempo Follower (Ableton Tempo Follower / BeatSeeker style): track human tempo drift and export a tempo map |
 | `loops` | find the best loops in a free-played take; line them up in Session slots (Live) or cue slots (HypnoMix Studio, --cues) to try |
 | `loopset` | Loops mode: pick the best sections across stems to loop, align their edges, make variations, put them in Session slots of a new set |
 | `loopedges` | trim a loop so its first downbeat sits on the clip start and no early hit of the next bar is stuck on the end (audio and MIDI) |
@@ -145,6 +146,7 @@ Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full optio
 | `device` | make the Max for Live device: review from inside Live, and jump Live to each finding |
 | `aligndevice` | make the Hypnomix Align device: align a vocal stack from inside Live |
 | `turnarounddevice` | make the HypnoMix Turnaround device: turnarounds, glitches and fills at the end of every phrase, live in Live |
+| `entrancerdevice` | make the HypnoMix Entrancer device: bipolar filter, reverb wash, tempo delay, phaser, width, pump and warmth, live in Live |
 | `store` | the HypnoMix store: search, install, update and uninstall free and open-source plug-ins, synths, drum kits and sample packs |
 | `engine` | HypnoMix Studio, the add-on (engine 0.3.0, Apple-silicon Macs only; not available for Intel Macs or Windows yet): what is added, and (only with --yes) fetch it once, checked against a SHA-256 before it is used, or remove it; report first |
 

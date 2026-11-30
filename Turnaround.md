@@ -1,8 +1,16 @@
 # HypnoMix Turnaround and loops
 
-*Fills on a running loop, clean loop edges, and loop sets made from your stems or long takes · Ableton Live*
+*Fills on a running loop, clean loop edges, and loop sets made from your stems or long takes · Ableton Live, REAPER, and offline*
 
-Four tools work together here. Two run live in Ableton (HypnoMix Turnaround), two prepare material for it (loopedges and loopset), and one lets you hear the fills offline first (turnaround). They are for Ableton Live only for now.
+Four tools work together here. HypnoMix Turnaround runs live in Ableton Live (Max for Live) and REAPER (JSFX), `hypnomix turnaround` renders the same fills offline for HypnoMix Studio or any DAW, and `loopedges` and `loopset` prepare loop material (with Live Session set building).
+
+## Where it runs
+
+| Platform | Format | Install / Usage |
+| --- | --- | --- |
+| HypnoMix Studio | Offline renderer (`hypnomix turnaround`) | `hypnomix turnaround LOOP.wav --bpm 124` renders phrase-end fills offline with the same seeded patterns — Studio's Lua DSP engine cannot safely hold multi-bar capture buffers without real-time GC stalls (a native LV2/CLAP port is post-1.0) |
+| Ableton Live | Max for Live audio effect (`HypnoMix Turnaround.amxd`) | `hypnomix turnarounddevice` builds and installs into Live's User Library (all 18 fill effects) |
+| REAPER | JSFX (`hypnomix_turnaround.jsfx`) | `hypnomix reaper probes install` (or **Setup → Extras**) copies it into REAPER's `Effects/hypnomix/` folder (11 core fill effects synced to REAPER's transport) |
 
 ## HypnoMix Turnaround (Fills)
 
@@ -39,7 +47,21 @@ Every cut gets a short fade, so fills never click, and the timing follows Live's
 
 ## Hear it offline: turnaround
 
-`hypnomix turnaround LOOP.wav --bpm 124` renders the same fills onto a loop file without opening Live, with the same controls as flags (`--cycle`, `--where`, `--level`, `--chance`, `--evolve`, `--weights repeat=3,echo=0`, `--seed`, `--mix`). The same seed gives the same fills as the device. `--json` writes the pattern it chose.
+`hypnomix turnaround fx LOOP.wav --bpm 124` renders the same fills onto a loop file without opening Live, with the same controls as flags (`--cycle`, `--where`, `--level`, `--chance`, `--evolve`, `--weights repeat=3,echo=0`, `--seed`, `--mix`). The same seed gives the same fills as the device. `--json` writes the pattern it chose.
+
+## Built-in presets
+
+Use `--preset NAME` (or `--list-presets`) on the CLI, or pick a template from the **Preset** slider (`0 = Custom`, `1..7`) in the REAPER JSFX plugin. Any flag you pass alongside `--preset` overrides just that parameter.
+
+| Preset | JSFX | Character |
+| --- | --- | --- |
+| `subtle_groove` | 1 · Subtle Groove | 8-bar cycle, short 4-step fills, gentle repeats, filters, and echoes at 75% wet |
+| `club_build` | 2 · Club Build | 4-bar club turnaround with snare rolls, filter sweeps, drops, and risers |
+| `dub_throw` | 3 · Dub Throw | Spacious dub and tape echo throws ringing across the downbeat |
+| `glitch_hop` | 4 · Glitch Hop | Choppy, syncopated stutters, reverses, gates, bit-crush, and rearranged steps |
+| `trance_lift` | 5 · Trance Lift | Long 8-bar euphoric lifts with rolls, filter sweeps, gates, and diffuse washes |
+| `vinyl_dj` | 6 · Vinyl DJ | Turntable tricks: tape stops, half-time, backspins, scratches, and jet flanger |
+| `wild_break` | 7 · Wild Break | High-energy, dense multi-effect chaos across the final bar of every 4-bar phrase |
 
 ## Clean loop edges: loopedges
 
