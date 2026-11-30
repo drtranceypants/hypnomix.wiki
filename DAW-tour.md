@@ -2,7 +2,7 @@
 
 *optional, step by step, on the real screen · you do the things, the tour only points · Escape ends it any time*
 
-**Apple-silicon Macs only, so far.** The tours run in the DAW view once HypnoMix Studio has been added (its engine is for Apple-silicon Macs; there is none for Intel Macs or Windows yet). They work on your own session or on the made-up demo song, which needs no engine.
+**Macs and Windows.** The tours run in the DAW view once HypnoMix Studio has been added (its engine is for Apple-silicon Macs, Intel Macs and Windows). They work on your own session or on the made-up demo song, which needs no engine.
 
 A DAW has a lot of buttons, and a manual is hard to follow while you look at the real thing. So HypnoMix Studio can show you around on its own screen. A tour lights **one** real control, dims the rest, and puts a short card beside it with a title and a sentence or two. The lit control still works, and so does everything else.
 

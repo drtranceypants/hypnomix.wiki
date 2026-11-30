@@ -6,7 +6,7 @@
 
 ## 1 · Set up the Assistant
 
-Open the app (`hypnomix app`), go to the **Assistant** tab, choose an AI provider, paste its key and choose a model (**List models** shows what your key can use). Any of these work: Claude, OpenAI, Google Gemini, OpenRouter (many models on one key), Groq, Mistral, any OpenAI-compatible service, or a free model on your own computer with Ollama and no key at all.
+Open the app (`hypnomix app`), go to the **Assistant** tab, choose an AI provider, paste its key and choose a model (**List models** shows what your key can use). Any of these work: Claude, OpenAI, Google Gemini, OpenRouter (many models on one key), Groq, Mistral, any OpenAI-compatible service, a free model on your own computer with Ollama, or **Installed AI CLI (subscription, no API key)** using Claude Code (`claude`), OpenAI Codex CLI (`codex`), or Google Gemini CLI (`gemini`) already signed in on this computer. HypnoMix never reads, copies, or stores any CLI's OAuth tokens or credentials; it runs the CLI directly using your existing login, and every mutating command still waits for your **Run it / Don't** click.
 
 Every named provider comes with a suggested default model (for Claude, `claude-sonnet-5-5`; the picker marks it *suggested*). Switching the provider only updates the form until you click **Save**; a model you have already saved is kept, and you can overwrite it, click **List models**, or type any model name.
 
