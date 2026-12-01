@@ -151,7 +151,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 
 ## Tools
 
-- [HypnoMix Turnaround and loops](Turnaround): HypnoMix Turnaround adds turnarounds, glitches and fills to a repeating loop while Live or REAPER plays, or offline for HypnoMix Studio and any DAW. loopset finds the best sections of a song or a long take to loop, lines their edges up on the downbeat, makes variations and puts them all in Session scenes of a new set.
+- [HypnoMix Turnaround and loops](Turnaround): HypnoMix Turnaround adds turnarounds, glitches and fills to a repeating loop while Live, REAPER or HypnoMix Studio plays, or offline for any DAW. loopset finds the best sections of a song or a long take to loop, lines their edges up on the downbeat, makes variations and puts them all in Session scenes of a new set.
 - [The Entrancer](Z-entrancer): The Entrancer adds slow, hypnotic evolution to a master or group bus: a DJ bipolar filter with multi-bar drift, space reverb wash, tempo-synced delay, slow phaser, stereo width breathing, 1/4-note trance pump, warmth, and one-knob washout.
 
 ## Docs

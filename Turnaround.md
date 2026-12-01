@@ -1,16 +1,16 @@
 # HypnoMix Turnaround and loops
 
-*Fills on a running loop, clean loop edges, and loop sets made from your stems or long takes · Ableton Live, REAPER, and offline*
+*Fills on a running loop, clean loop edges, and loop sets made from your stems or long takes · Ableton Live, REAPER, HypnoMix Studio, and offline*
 
-Four tools work together here. HypnoMix Turnaround runs live in Ableton Live (Max for Live) and REAPER (JSFX), `hypnomix turnaround` renders the same fills offline for HypnoMix Studio or any DAW, and `loopedges` and `loopset` prepare loop material (with Live Session set building).
+Four tools work together here. HypnoMix Turnaround runs live in Ableton Live (Max for Live), REAPER (JSFX) and HypnoMix Studio (a bundled plug-in), `hypnomix turnaround` renders the same fills offline for any DAW, and `loopedges` and `loopset` prepare loop material (with Live Session set building).
 
 ## Where it runs
 
 | Platform | Format | Install / Usage |
 | --- | --- | --- |
-| HypnoMix Studio | Offline renderer (`hypnomix turnaround`) | `hypnomix turnaround LOOP.wav --bpm 124` renders phrase-end fills offline with the same seeded patterns — Studio's Lua DSP engine cannot safely hold multi-bar capture buffers without real-time GC stalls (a native LV2/CLAP port is post-1.0) |
+| HypnoMix Studio | Bundled plug-in (`hypnomix_turnaround.lua`) + offline renderer (`hypnomix turnaround`) | Ships bundled with HypnoMix Studio: open **Plug-ins → HypnoMix Turnaround** (11 core fill effects and 7 presets, synced to Studio's transport with the same seeded patterns), or render offline with `hypnomix turnaround LOOP.wav --bpm 124` |
 | Ableton Live | Max for Live audio effect (`HypnoMix Turnaround.amxd`) | `hypnomix turnarounddevice` builds and installs into Live's User Library (all 18 fill effects) |
-| REAPER | JSFX (`hypnomix_turnaround.jsfx`) | `hypnomix reaper probes install` (or **Setup → Extras**) copies it into REAPER's `Effects/hypnomix/` folder (11 core fill effects synced to REAPER's transport) |
+| REAPER | JSFX (`hypnomix_turnaround.jsfx`) | Verified in REAPER 7.86 (2026-11-30): fills follow the transport and land on phrase ends. `hypnomix reaper probes install` (or **Setup → Extras**) copies it into REAPER's `Effects/hypnomix/` folder (11 core fill effects synced to REAPER's transport) |
 
 ## HypnoMix Turnaround (Fills)
 
@@ -51,7 +51,7 @@ Every cut gets a short fade, so fills never click, and the timing follows Live's
 
 ## Built-in presets
 
-Use `--preset NAME` (or `--list-presets`) on the CLI, or pick a template from the **Preset** slider (`0 = Custom`, `1..7`) in the REAPER JSFX plugin. Any flag you pass alongside `--preset` overrides just that parameter.
+Use `--preset NAME` (or `--list-presets`) on the CLI, pick one from the **Preset** menu (`Custom` or 1..7; turning any dial afterwards switches back to `Custom`) in the Live Max for Live device, or pick a template from the **Preset** slider (`0 = Custom`, `1..7`) in the REAPER JSFX plugin. Any flag you pass alongside `--preset` overrides just that parameter.
 
 | Preset | JSFX | Character |
 | --- | --- | --- |
@@ -69,13 +69,13 @@ Use `--preset NAME` (or `--list-presets`) on the CLI, or pick a template from th
 
 ## Loop sets: loopset
 
-loopset finds the parts of a song that loop best and builds a set of them for you to play with. It has two modes.
+loopset finds the parts of a song that loop best, labels each section (Intro, Verse, Chorus, Bridge, Outro) from bar-to-bar repetition and energy, and builds a Session set of them to jump between. It has two modes.
 
-**From stems.** Export every track from your song (all starting at bar 1) and run `hypnomix loopset STEMS_FOLDER`. It finds the tempo and the first bar from the drums, scores every 1, 2, 4 and 8 bar window on how well its end leads back to its start and how steady the section is, keeps the best `--top` (6) from different sections, cuts every stem on the same clean edges and makes `--variations` (4) of the drum loop. `--complexity subtle|normal|complex` sets how far the variations go.
+**From stems.** Export every track from your song (all starting at bar 1) and run `hypnomix loopset STEMS_FOLDER`. It finds the tempo and the first bar from the drums, scores every 1, 2, 4 and 8 bar window on seam quality, section steadiness, pitch accuracy (for pitched stems), and timing consistency against the track's own groove (never punishing human swing or lay-back). It keeps the best `--top` (6) across sections, cuts every stem on the same clean edges, and makes `--variations` (4) of the drum loop. `--complexity subtle|normal|complex` sets how far the variations go.
 
-**From long takes.** `hypnomix loopset --takes SET.als` reads a Live set with long recorded takes (a B-take of a guitar part, say). For each track (`--tracks "Guitar,Keys"` to choose) it finds the best `--per-track` (6) loops, makes variations, and adds `--combos` (16) scenes that play loops from different tracks together.
+**From long takes.** `hypnomix loopset --takes SET.als` reads a Live set with long recorded audio or MIDI takes (bass, synth, keys, guitar, drums — main lane and Live 12 take lanes). For each track (`--tracks "Bass,Keys"` to choose) it finds the best-timed, in-tune `--per-track` (6) loops, labels each by song part, fixes audio edges with `loopedges`, and fixes MIDI edges with human feel (only the first note nudges onto the clip start if within 1/16, interior notes are never quantised, and notes crossing the loop end are trimmed cleanly so the next pass starts clean).
 
-Add `--set SET.als --apply NEW.als` (stems mode) or `--apply NEW.als` (takes mode) to get a new Live set. It adds a "\<track> loops" track for each source, fills scenes named "Combo n", "Pick n" and "Pick n v2", warps every clip at the set's tempo, and uses the set's empty scenes before adding new ones. It never overwrites a file: give it a new name. Close the original set in Live before you open the new one.
+**Session rows & JSON.** Add `--set SET.als --apply NEW.als` (stems mode) or `--apply NEW.als` (takes mode) to write a new Live set with a "\<track> loops" track per source and **8 Session scene rows by default** (pass `--rows N` for more), ordered by song part then rank (for example `Verse 1 · 4b`, `Chorus 1 · 4b`, `Bridge 1 · 4b` — with no accidental BPM text so scene-header tempo parsing stays intact). Extra scenes are written into the new set automatically when the source set has fewer rows. Pass `--json` to print a machine-readable summary (used by the HypnoMix Studio Arranger panel and assistant). It never overwrites a file: give it a new name. Close the original set in Live before you open the new one.
 
 HypnoMix Turnaround sits well on the new loop tracks: fire a scene, and the fills keep it moving.
 
