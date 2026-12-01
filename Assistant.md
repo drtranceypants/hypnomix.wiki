@@ -20,20 +20,26 @@ A scan the Assistant starts goes into the app's own scan folder (it is told to),
 
 The conversation is saved as it goes, so closing the app in the middle of a message loses nothing: when you come back, a step that had not finished is closed as "not run" and you can carry on. A step that fails for any reason comes back to the AI as an error line, never as a broken conversation, and a saved conversation that cannot be read is kept beside it as conversation.json.bad while the chat starts empty.
 
-## 2 · Set up the Listener (optional)
+## 2 · Set up the Listener (multi-choice, local or cloud)
 
-Under the chat settings, click **Set up a listener**. Choose the service, paste that service's key, pick a model and Save. The Listener's key is kept apart from the Assistant's, so the two can be different companies.
+In the Assistant tab's chat settings (**Set up a listener**) or in HypnoMix Studio's **Review** view via the merged **Connect AI Listener** toggle, pick one or more listeners to hear your bounce. Click **Instructions** inside the listener controls at any time to open the in-app Setup Wiki modal with API-key steps, local model downloads, and privacy notes. The Listener's key is kept apart from the Assistant's, so the two can be different companies.
 
-- **Google Gemini**: a key from [aistudio.google.com/apikey](https://aistudio.google.com/apikey). There is a free tier, enough for occasional listens; on the free tier Google may use what you send to improve its models, the paid tier does not.
-- **OpenRouter**: one key from [openrouter.ai/keys](https://openrouter.ai/keys) for the same Gemini models and others, pay as you go.
+- **Packaged local listeners (built in, free, offline)**: **MIR Pipeline** and **Built-in DSP** ship inside HypnoMix and run locally with no API key or upload.
+- **Cloud audio models (your own key)**:
+  - **Google Gemini**: a key from [aistudio.google.com/apikey](https://aistudio.google.com/apikey). There is a free tier, enough for occasional listens; on the free tier Google may use what you send to improve its models, the paid tier does not.
+  - **OpenRouter**: one key from [openrouter.ai/keys](https://openrouter.ai/keys) for Gemini models, **Qwen3-Omni**, and others, pay as you go.
+- **Optional downloadable local LLMs (free, offline)**: **TinyMU 229M** (lightweight) and **Music Flamingo 8B** (deeper musical analysis) can be downloaded once and run locally on your own computer so no audio leaves your machine.
 
-**List models** shows only the models your key can send audio to, best first. The three suggested ones:
+**List models** shows only the cloud models your key can send audio to, best first. The suggested cloud models:
 
-- `gemini-4-carbon` (the default): the best ear in our test; slowest, a few minutes a song, about 5 cents.
-- `gemini-4-hydrogen`: nearly as good and faster, about 3 cents.
-- `gemini-3.5-flash`: under a minute and the cheapest, about a cent.
+- `gemini-4-carbon` (**Gemini 4 Carbon**, the default): the best ear in our test; slowest, a few minutes a song, about 5 cents.
+- `gemini-4-hydrogen` (**Gemini 4 Hydrogen**): nearly as good and faster, about 3 cents.
+- `gemini-3.5-flash` (**Gemini 3.5 Flash**): under a minute and the cheapest, about a cent.
+- **Qwen3-Omni**: an optional cloud multimodal audio model available as a second perspective alongside Gemini.
 
-How we chose: eight Gemini models listened to the same 7½-minute song whose answers we knew (its tempo, when a line is first sung, when the guitars fade). Only Gemini 4 Carbon got all three; three others got the tempo wrong. Every model undercounted a big stack of harmonies, so don't trust a listener to count your vocal parts.
+How we chose the default: eight Gemini models listened to the same 7½-minute song whose answers we knew (its tempo, when a line is first sung, when the guitars fade). Only Gemini 4 Carbon got all three; three others got the tempo wrong. Every model undercounted a big stack of harmonies, so don't trust a listener to count your vocal parts.
+
+**Per-model reports, combined summary and Arrangement sync.** When you select multiple listeners in Studio's Review mode, each model writes its own separate timestamped report alongside a **combined summary** that highlights where listeners agree or disagree. Detected song **sections** and **chords / scales** also auto-populate the Arrangement View markers and song card.
 
 ## 3 · Ask it to listen
 

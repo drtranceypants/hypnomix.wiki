@@ -6,7 +6,7 @@ Open **Record** in the top bar of HypnoMix Studio (or press `⌘5`) when you are
 
 ## Set up from inputs
 
-Click **Set up from inputs** to list your hardware inputs, tick the ones you want, and create one numbered audio track per input, already armed for recording. Each track row lets you toggle record arm and choose input monitoring (**Auto**, **In**, or **Disk**).
+Click **Set up from inputs** to list your hardware inputs, tick the ones you want, and create one numbered audio track per input, already armed for recording. Each track row lets you toggle record arm and choose input monitoring (**Auto**, **In**, or **Disk**). Press `⌘,` to open **Studio Preferences** to configure your audio interface, buffer size, sample rate, headphone cue monitoring, and **Low-Latency Monitoring Mode** (temporarily bypassing high-latency mastering suites or lookahead limiters while tracking and monitoring).
 
 ## Big clock and disk time
 
