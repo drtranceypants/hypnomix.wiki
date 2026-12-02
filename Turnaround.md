@@ -8,16 +8,18 @@ Four tools work together here. HypnoMix Turnaround runs live in Ableton Live (Ma
 
 | Platform | Format | Install / Usage |
 | --- | --- | --- |
-| HypnoMix Studio | Bundled plug-in (`hypnomix_turnaround.lua`) + offline renderer (`hypnomix turnaround`) | Ships bundled with HypnoMix Studio: open **Plug-ins → HypnoMix Turnaround** (11 core fill effects and 7 presets, synced to Studio's transport with the same seeded patterns), or render offline with `hypnomix turnaround LOOP.wav --bpm 124` |
-| Ableton Live | Max for Live audio effect (`HypnoMix Turnaround.amxd`) | `hypnomix turnarounddevice` builds and installs into Live's User Library (all 18 fill effects) |
+| HypnoMix Studio | Bundled plug-in (`hypnomix_turnaround.lua`) + DJ Mode quick-fill buttons + offline renderer (`hypnomix turnaround`) | Ships bundled with HypnoMix Studio: open **Plug-ins → HypnoMix Turnaround** (all 18 fill effects, 3 modes — **Predictable**, **Random**, and **Echo Throws** — 16 presets, and instant **Fill Now**, synced to Studio's transport). In **DJ Mode** (`⌘6`), click **Fill: Master** or **Fill: Drums** in the Release FX header to automatically insert HypnoMix Turnaround (before any Limiter) on Master or the Drums bus/tracks and fire a turnaround fill on the next beat. Offline CLI: `hypnomix turnaround LOOP.wav --bpm 124`. |
+| Ableton Live | Max for Live audio effect (`HypnoMix Turnaround.amxd`) | `hypnomix turnarounddevice` builds and installs into Live's User Library (pure native MSP signal chain, all 18 fill effects, **Predictable** / **Random** / **Echo Throws** modes, 16 presets, and instant **Fill now**) |
 | REAPER | JSFX (`hypnomix_turnaround.jsfx`) | Verified in REAPER 7.86 (2026-11-30): fills follow the transport and land on phrase ends. `hypnomix reaper probes install` (or **Setup → Extras**) copies it into REAPER's `Effects/hypnomix/` folder (11 core fill effects synced to REAPER's transport) |
 
 ## HypnoMix Turnaround (Fills)
 
-`hypnomix turnarounddevice` makes the HypnoMix Turnaround Max for Live audio effect and puts it in your Live User Library (or `--out` a folder). Drop it on a track playing a loop. Every few bars it changes the end of the loop: repeats, stutters, reverses, crushes, echoes, gaps, so the loop doesn't sound the same each time round.
+`hypnomix turnarounddevice` makes the HypnoMix Turnaround Max for Live audio effect and puts it in your Live User Library (or `--out` a folder). Drop it on a track playing a loop (or trigger **Fill: Master** / **Fill: Drums** live in HypnoMix Studio's DJ Mode). Every few bars — or on demand with **Fill now** — it varies the end of the phrase: repeats, stutters, reverses, crushes, echoes, gaps, or clean dub/ping-pong delay throws in **Echo Throws** mode (which ring across Beat 1 without chopping the dry groove).
 
 | Control | What it does |
 | --- | --- |
+| Mode | **Predictable** (deterministic phrase-consistent fills), **Random** (fresh multi-segment fills), or **Echo Throws** (short delay throws that leave the dry groove intact) |
+| Fill now | Fires an immediate turnaround fill on the next beat (or right away when stopped) |
 | Cycle | A fill every 4, 8 or 16 bars |
 | Where | How long the fill is: the last 4, 8, 16 or 32 steps of the cycle |
 | Level | 1 subtle, 2 busier, 3 wild |

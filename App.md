@@ -6,7 +6,7 @@
 
 **The Live device.** A Max for Live device you drop on any track; audio passes through it untouched. It shows the finding you are on and steps through them, and Live jumps to each one: the track is selected, the playhead moves to the spot, the loop brace goes around it and the clip opens. Approve or skip right there. "Show in Live" buttons in the app do the same jump. Press **Float** (top right of the device) and the same panel opens in a small floating window: a jump selects the finding's track, so Live shows that track's clip where the device was, and the floating panel stays in view. The device never edits the set it sits in: applying still happens in the app, into a new set.
 
-**DAW mode.** HypnoMix Studio is an add-on to this one app (see [HypnoMix Studio](HypnoMix-DAW)): its engine, a separate program, is fetched once from Setup on a click and runs only while the DAW view is open. Its engine is for **Apple-silicon Macs only**; there is none for Intel Macs or Windows yet. An ordinary install has no Studio tab until an engine is found or the app is started with `hypnomix app --daw`. With it, the **DAW** tab (Arrangement, Session, Mixer, Review and the Assistant) runs the engine underneath, starting it again if it stops. [DAW mode.](DAW)
+**DAW mode.** HypnoMix Studio is an add-on to this one app (see [HypnoMix Studio](HypnoMix-DAW)): its engine, a separate program, is fetched once from Setup on a click and runs only while the DAW view is open. Its engine is for **Apple-silicon Macs only**; there is none for Intel Macs or Windows yet. An ordinary install has no Studio tab until an engine is found or the app is started with `hypnomix app --daw`. With it, the **DAW** tab (Arrangement, Session, Mixer, Review, Record, DJ Mode and the Assistant) runs the engine underneath, starting it again if it stops — complete with **DJ Mode** & `Slow-Mo` live bus evolution, **Groove Drummer**, custom-titled presets on every device, collapsed Mixer Group Buses with a `>= 220px` Device/Clip bar, Review **Global Fix Strength**, and an **Export Audio** Finder folder picker (WAV, FLAC, MP3). [DAW mode.](DAW)
 
 **The Teacher tab.** A guided course in your own DAW: a tour of HypnoMix and its devices if you already engineer, a 101 crash course (recording to a click, each effect, mastering), or the complete course A to Z (138 to 146 lessons depending on your DAW, from what sound is to releasing a song, with audio examples, quizzes and a glossary) if you're new to audio. It can do the hands-on steps in Live and REAPER for you, asking first each time. [Teacher mode.](Teacher)
 
@@ -24,13 +24,13 @@ Both run on your computer only. Nothing about your songs is sent anywhere unless
 
 **New:** measure every track while Live plays (Record is dimmed, with the reason, while the probe receiver is not running), tell HypnoMix what each track is and what the song is, A/B every fix inside Live with a blind test, build an editable mastering chain of Live’s own devices that matches your loudness target, and record a review before export. All of it has been tested in Live 12. See the [lessons in this wiki](Loop) for step-by-step pictures and videos.
 
-**Text size and Studio zoom.** In **Preferences** the app text size is one of two choices: **Comfortable** (the default, larger) and **Compact**, and small labels never go below a readable minimum. Inside HypnoMix Studio ([DAW mode](DAW)), the workspace opens at **145% default UI zoom** with separate **Themes** and **Zoom** toolbar controls and `⌘=` / `⌘−` / `⌘0` zoom shortcuts.
+**Text size and Studio zoom.** In **Preferences** the app text size is one of two choices: **Comfortable** (the default, larger) and **Compact**, and small labels never go below a readable minimum. Inside HypnoMix Studio ([DAW mode](DAW)), the workspace opens at **100% default UI zoom** (comfortable `1.5×` Studio scale), adjustable from `70%` to `130%` via the **Zoom** toolbar popover alongside separate **Themes** controls.
 
-## Watch the demo (5 minutes)
+## Watch the demo (8 minutes)
 
-[Video: A five-minute narrated demo of HypnoMix on a real song](https://hypnomix.bradfieldenterprises.org/assets/app/walkthrough.mp4)
+[Video: An eight-minute narrated demo of HypnoMix and HypnoMix Studio on a real song](https://hypnomix.bradfieldenterprises.org/assets/app/walkthrough.mp4)
 
-*A narrated tour on a real song by Dr. Trance, with sound: choosing your setup, the first pass, the review with before and after, the Live devices at work, the Assistant and the Listener, and the mastering chain built from Live’s own devices.*
+*A narrated tour of the full v1.0 app and HypnoMix Studio on a real song by Dr. Trance, with sound: Setup and the five AI workflows, Preferences, the First Pass, Live companion devices and Tools, the review list with level-matched before-and-after players, the Assistant, offline Wiki, Teacher and free Store, plus HypnoMix Studio — Arrange, Session, Groove Drummer, the grouped Mixer, reactive plug-in visualizers, custom-titled device presets, Review with Global Fix Strength, DJ Mode with The Entrancer and Slow-Mo, Record mode, and Finder audio export.*
 
 ## The four steps, up close
 

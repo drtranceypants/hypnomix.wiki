@@ -153,7 +153,7 @@
 - [Instrumental, a cappella, TV mix, radio edit](Versions)
 - [New colours for a song that sounds the same](Colour)
 - [Which plug-ins you have](Plugins-list)
-- [Groove pool](Groove)
+- [Groove pool and Groove Drummer](Groove)
 - [MPE clips](Mpe)
 
 </details>

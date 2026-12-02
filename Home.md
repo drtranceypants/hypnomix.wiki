@@ -135,7 +135,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 - [Instrumental, a cappella, TV mix, radio edit](Versions): Export your stems, say which are vocals, and get an instrumental, an a cappella, a TV mix and a radio edit. It first checks that the stems really add up to your mix and says so plainly if they do not, matches each version to the mix's loudness with gain only, and runs the release checks on every file.
 - [New colours for a song that sounds the same](Colour): hypnomix colour finds the parts that sound the same every time they come round, and proposes a new colour for the repeat (width, grit, space, movement, an octave copy) on a switched-off copy of that part, each with a before and after clip. It proposes; you decide.
 - [Which plug-ins you have](Plugins-list): hypnomix plugins lists the plug-ins installed on this computer (VST3, Audio Units, CLAP, LV2), marks the free ones it knows, can load each one safely, and keeps the list in your preferences so a proposal never names something you don't have.
-- [Groove pool](Groove): Extract per-16th timing offsets and velocity accents from any MIDI clip or audio file, save them in your HypnoMix folder, and apply them gently to MIDI in Ableton Live, REAPER or HypnoMix Studio without hard-quantising.
+- [Groove pool and Groove Drummer](Groove): Extract per-16th timing offsets and velocity accents with hypnomix groove, or open Groove Drummer in HypnoMix Studio (and Ableton Live) to generate humanized multi-section drum arrangements, extract Seed Groove DNA from MIDI or audio clips, and slice audio loops into playable SFZ/SF2 drum kits.
 - [MPE clips](Mpe): MPE gives every note its own MIDI channel, so each note can bend, be pressed and slide on its own. The scan of a HypnoMix Studio session reads each MIDI track's MPE setting and its MIDI files and lists what may spoil that, in plain words. One finding has a fix: values stored so that they glide. It proposes; you decide.
 
 ## Guides
@@ -152,7 +152,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 ## Tools
 
 - [HypnoMix Turnaround and loops](Turnaround): HypnoMix Turnaround adds turnarounds, glitches and fills to a repeating loop while Live, REAPER or HypnoMix Studio plays, or offline for any DAW. loopset finds the best sections of a song or a long take to loop, lines their edges up on the downbeat, makes variations and puts them all in Session scenes of a new set.
-- [The Entrancer](Z-entrancer): The Entrancer adds slow, hypnotic evolution to a master or group bus: a DJ bipolar filter with multi-bar drift, space reverb wash, tempo-synced delay, slow phaser, stereo width breathing, 1/4-note trance pump, warmth, and one-knob washout.
+- [The Entrancer](Z-entrancer): The Entrancer adds slow, hypnotic evolution to a master or group bus: a DJ bipolar filter, Slow-Mo poly-phrased knob evolution (6 presets, 1–64 bars), per-knob On/Off bypass and Auto toggles, 3-band live Isolator, space reverb wash, tempo-synced delay, phaser, width, pump, Washout Drop on Beat, 8 Release FX pads, and Fill: Master / Fill: Drums.
 
 ## Docs
 
@@ -175,7 +175,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 - [What it takes off your plate](Chores): What stays yours: the playing, the sounds, the effects, the arrangement and every taste call. HypnoMix asks before anything that changes how the song feels, shows what is deliberate (your automation, your long reverb tail) on every review so nobody "fixes" it, and never overwrites a file.
 - [What it can do](Features): Every HypnoMix command, grouped the way you'll use them: the first pass, clean-up in the set, vocals and recordings, tempo and feel, the engineer and the release, measuring, and working inside Live.
 - [What's next](Next): What comes next is opening everything the newest release added in real DAWs and on real songs. After that: colour for HypnoMix Studio, checking Windows parity on Windows, a private access token for shared computers, then readers for more DAWs.
-- [Command reference](Commands): All 111 HypnoMix commands, by group, in one line each.
+- [Command reference](Commands): All 112 HypnoMix commands, by group, in one line each.
 - [Glossary](Glossary): Every word the lessons teach, A to Z, with the lesson that explains it. In the app, the Teacher tab has the same list with a filter.
 
 ## FAQ
