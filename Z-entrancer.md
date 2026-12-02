@@ -16,7 +16,7 @@
 | Delay Mix, Mode, Div, Feedback | Tempo-synced bus delay in Ping-Pong, Tape, Dub, Stereo, Shimmer, or Slap mode (1/8, 1/8T, 3/16, 1/4, 1/2, or 2-bar divisions, with Full Mix or Drums Only input) |
 | Slow Phaser | Tempo-synced allpass phaser (2, 4, or 8 stages in DJ Mode) sweeping 300 Hz to 2.4 kHz |
 | Width Breathe | Slow Mid/Side stereo width modulation |
-| Trance Pump | Tempo-synced (1/4, 1/8, or 1/2) sidechain pump envelope with wet/dry blend |
+| Trance Pump, +1 Beat, Drums Dry & Wet/Dry | Tempo-synced (1/4, 1/8, or 1/2) sidechain pump envelope with dedicated **Wet/Dry** slider, **+1 Beat** toggle (shifts pump start by 1 beat so Beat 1 — the downbeat — plays un-ducked at full impact), and **Drums Dry** toggle (preserves percussive drum transients and kick punch while synths, pads, vocals, and tails pump around them) |
 | Warmth, Saturation & Distortion | Unity-gain-normalized tanh warmth plus selectable Tape, Tube, Console, Fuzz, and Wavefold drive characters |
 | Washout (Fade-to-Grey) & Drop on Beat | One-knob transition macro: lifts high-pass filter, swells reverb and delay, and fades out the dry signal past 0.5. Click the full-width **Drop on Beat** button to return Washout to 0 on the next bar downbeat while playing (or immediately when stopped; stopping cancels a waiting Drop). |
 | Keep Lows (120 Hz) | Splits the bass below 120 Hz around the processor so kick and sub stay solid |
@@ -24,7 +24,7 @@
 
 ## DJ Mode performance rack & Slow-Mo (HypnoMix Studio)
 
-- **Compact performance rack** (`⌘6`): mounts The Entrancer live on Master or a Drums / Music / Vocals group bus with a compact grid layout and **30 genre-organized presets**.
+- **Streamlined 1-row top knobs & 1-row bottom faders** (`⌘6`): mounts The Entrancer live on Master or a Drums / Music / Vocals group bus with all 13 performance knobs arranged in one horizontal row at the top, 8 momentary Release FX pads in the middle, and all 7 Isolator, Sub, and Master faders unified in one horizontal row at the bottom, backed by **30 genre-organized presets**.
 - **`Slow-Mo` poly-phrased evolution**: click **Slow-Mo** in the DJ Mode bar to engage slow, tempo-synced poly-phrased knob automations where multiple effects swell in and recede together across sections — sweeping up to 80–90% of max travel without ever pegging knobs at 100%. Choose from **6 musical presets** (*Dream Drift*, *Velvet Tide*, *Gentle Pulse*, *Cosmic Shimmer*, *Dub Currents*, and *Subtle Breathe*) and tempo-synced phrase rates from **`1` to `64` bars** (`1`, `2`, `4`, `8`, `16`, `32`, or `64` bars). Turning a knob by hand biases its evolving range smoothly around your move.
 - **Per-knob `On` / `Off` bypass & `Slow-Mo`-only `Auto` buttons**: every knob card has an **On** / **Off** button that temporarily bypasses that effect to its neutral setting while remembering your dialled value when turned back **On**. While **Slow-Mo** is active, every knob card also reveals an **Auto** toggle (hidden when Slow-Mo is off) so you choose which knobs evolve and which hold steady.
 - **3-band live Isolator & kills + `Keep Lows`**: Low, Mid, and High isolator faders with instant **KILL** buttons alongside **Keep Lows** (keeping sub-bass below 120 Hz clean and solid).
