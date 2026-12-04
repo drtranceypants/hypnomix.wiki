@@ -24,7 +24,7 @@ HypnoMix is a free, open-source mixing and mastering assistant for Mac and Windo
 
 **Setup remembers your choice.** The guided setup's **Your DAW** step offers "No thanks", the tour, the 101 crash course and the complete course; you can switch in the Teacher tab at any time, and your place in each is kept (steps keep the same names across courses). When teacher mode is on, new installs start HypnoMix Studio in its **Simple** layout (transport, tracks, selected strip and devices, Assistant) with a one-click switch to **Full** whenever you want every panel. The audio examples are made when you press play, from sounds the app synthesises, so nothing is downloaded; they are cached for two weeks in `~/.hypnomix/cache/teach` and the disk tidy clears them.
 
-Live drum beats and new tracks need this version's AbletonOSC script: Setup → Ableton Live offers to update it (the old copy is kept as a backup), then restart Live.
+Live drum beats and new tracks need this version's AbletonOSC script: Setup → Ableton Live offers to update it (the old copy is kept as a backup in the HypnoMix folder, not in Live's), then restart Live.
 
 ---
 

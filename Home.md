@@ -1,6 +1,6 @@
 # HypnoMix wiki
 
-This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 132 pages, in the site's order, each with the start of what it says.
+This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 136 pages, in the site's order, each with the start of what it says.
 
 ## Start here
 
@@ -151,7 +151,9 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 
 ## Tools
 
+- [Follow the tempo of a drummer](Tempofollower): Point it at a drum stem or a live take. It finds the hits, works out the tempo and how it moves over the song, and writes a tempo map you can read or save.
 - [HypnoMix Turnaround and loops](Turnaround): HypnoMix Turnaround adds turnarounds, glitches and fills to a repeating loop while Live, REAPER or HypnoMix Studio plays, or offline for any DAW. loopset finds the best sections of a song or a long take to loop, lines their edges up on the downbeat, makes variations and puts them all in Session scenes of a new set.
+- [The AI Chat device in Ableton Live](Z-chatdevice): Makes the HypnoMix AI Chat device for Ableton Live. Drop it on a track and a floating window opens with the HypnoMix assistant, which can read and change your open Live set. The audio passes through unchanged.
 - [The Entrancer](Z-entrancer): The Entrancer adds slow, hypnotic evolution to a master or group bus: a DJ bipolar filter, Slow-Mo poly-phrased knob evolution (6 presets, 1–64 bars), per-knob On/Off bypass and Auto toggles, 3-band live Isolator, space reverb wash, tempo-synced delay, phaser, width, pump, Washout Drop on Beat, 8 Release FX pads, and Fill: Master / Fill: Drums.
 
 ## Docs
@@ -160,6 +162,8 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 - [The HypnoMix guide](Guide): How to get from a recording to a released song, the craft behind each step, and which command does it. Read it top to bottom once; after that, jump to the section you need.
 - [Contributing: bug reports, ideas, and building with your AI agent](Contributing): HypnoMix gets better when musicians who use it send back what broke, what was confusing and what they wish it did. You don't need to be a programmer. If you use an AI coding agent (Claude Code, Codex, Cursor, Aider, OpenCode or another), it can do the programming with you while you test on your own songs.
 - [Third-party code](Third-party): hypnomix/remote_script/AbletonOSC is AbletonOSC by its contributors, MIT licence (its copyright notice and licence are in its LICENSE.md, which stays with it). It includes python-osc (Unlicense).
+- [Changelog](Changelog): All notable changes to HypnoMix are listed here. The format follows Keep a Changelog, and the version numbers follow Semantic Versioning.
+- [Security policy](Security): Report it privately. On the repository's page, open the Security tab and choose Report a vulnerability. That opens a private advisory that only the maintainer can read. Please do not open a public issue for it.
 - [Aligning vocals: timing, pitch, formant](Align): Doubles and harmonies that land together, notes that sit with the guide, and a wider stack, without paid plug-ins.
 - [The app and the Live device](App-doc): Two ways to do the whole first pass by clicking, without an AI: a web app on your own computer (which you can optionally build into a Mac app), and a device inside Ableton Live.
 - [Lessons: the mistakes behind the rules](Lessons): HypnoMix was built while mixing real songs with an AI agent, and most of its rules exist because something went wrong once. If you are an agent, read this as a list of traps you will walk into too. Each entry: what happened, why, and what to do instead. Where the tools now enforce the lesson, it says so.

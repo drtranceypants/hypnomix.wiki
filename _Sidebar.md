@@ -173,7 +173,9 @@
 
 <details><summary><b>Tools</b></summary>
 
+- [Follow the tempo of a drummer](Tempofollower)
 - [HypnoMix Turnaround and loops](Turnaround)
+- [The AI Chat device in Ableton Live](Z-chatdevice)
 - [The Entrancer](Z-entrancer)
 
 </details>
@@ -184,6 +186,8 @@
 - [The HypnoMix guide](Guide)
 - [Contributing: bug reports, ideas, and building with your AI agent](Contributing)
 - [Third-party code](Third-party)
+- [Changelog](Changelog)
+- [Security policy](Security)
 - [Aligning vocals: timing, pitch, formant](Align)
 - [The app and the Live device](App-doc)
 - [Lessons: the mistakes behind the rules](Lessons)
