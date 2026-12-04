@@ -6,7 +6,7 @@ HypnoMix works the same way everywhere: it scans, you approve, it writes only wh
 
 ## One app, one installer
 
-The [download page](https://hypnomix.bradfieldenterprises.org/download/) has one installer for each computer (Mac with Apple silicon, Mac with an Intel chip, Windows), the same for everyone. It is the app and every HypnoMix tool, for Live, REAPER, HypnoMix Studio or any DAW from exported tracks. Nobody has to fetch a second program to use their own DAW.
+The [download page](https://hypnomix.bradfieldenterprises.org/download/) has one installer for each computer (Mac with Apple silicon, Windows), the same for everyone. Intel Macs can stay on v1.0.0 or run from source. It is the app and every HypnoMix tool, for Live, REAPER, HypnoMix Studio or any DAW from exported tracks. Nobody has to fetch a second program to use their own DAW.
 
 **HypnoMix Studio** is HypnoMix's own DAW ([what it is built on](HypnoMix-DAW)). It is an add-on, not a second download. Its engine is for **Apple-silicon Macs only**. On an Apple-silicon Mac, choosing **HypnoMix Studio** in the app's guided setup shows what it is and a button, **Add HypnoMix Studio**. Only that click fetches it: a download of about 30 MB (about 105 MB once unpacked), once, from the project's release page, checked against a SHA-256 fingerprint before it is unpacked; it runs only while the DAW view is open, and **Setup → Extras** removes it again. On an Intel Mac or on Windows it is **not available yet**: no archive is published for them, so Setup says so, your choice is remembered and nothing is downloaded.
 
