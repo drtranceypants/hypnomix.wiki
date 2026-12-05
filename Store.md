@@ -4,7 +4,7 @@
 
 **Mac only for now.** The Store installs into the Mac's Library and Music folders. On another system the Store tab and the `hypnomix store` command say so plainly and install nothing; the free plug-ins can still be downloaded from their publishers' own pages (each item's Details links to it).
 
-The **Store** tab in the app is a short, checked list of free plug-ins and sounds, each downloaded from its publisher's own page or GitHub releases. Search it, filter it by kind (effect, instrument, synth, drum kit, sample pack, SFZ instrument), format (VST3, AU, CLAP, LV2, VST, SFZ, WAV, FLAC) and licence, open an item's **Details** to read its licence and see exactly where it comes from, then press **Install**. In the DAW view, the browser's **Store** place opens it too.
+The **Store** tab in the app is a short, checked list of free plug-ins and sounds, each downloaded from its publisher's own page or GitHub releases. Search it, filter it by kind (effect, instrument, synth, drum kit, sample pack, SFZ instrument), format (VST3, AU, CLAP, LV2, VST, SFZ, WAV, FLAC) and licence, (the counts beside each plug-in type follow the other filters and the search, so they say how many each type would show), open an item's **Details** to read its licence and see exactly where it comes from, then press **Install**. In the DAW view, the browser's **Store** place opens it too.
 
 ## What is new
 

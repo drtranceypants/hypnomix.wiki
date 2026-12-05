@@ -6,11 +6,11 @@ Open **Record** in the top bar of HypnoMix Studio (or press `⌘5`) when you are
 
 ## Set up from inputs
 
-Click **Set up from inputs** to list your hardware inputs, tick the ones you want, and create one numbered audio track per input, already armed for recording. Each track row lets you toggle record arm and choose input monitoring (**Auto**, **In**, or **Disk**). Press `⌘,` to open **Studio Preferences** to configure your audio interface, buffer size, sample rate, headphone cue monitoring, and **Low-Latency Monitoring Mode** (temporarily bypassing high-latency mastering suites or lookahead limiters while tracking and monitoring).
+Click **Set up from inputs** to list your hardware inputs, tick the ones you want, and create one numbered audio track per input, already armed for recording. Each track row has a record-arm button (named for its track, for screen readers) and lets you choose input monitoring (**Auto**, **In**, or **Disk**). Press `⌘,` to open **Studio Preferences** to configure your audio interface, buffer size, sample rate, headphone cue monitoring, and **Low-Latency Monitoring Mode** (temporarily bypassing high-latency mastering suites or lookahead limiters while tracking and monitoring).
 
 ## Big clock and disk time
 
-The big clock switches between **Bars:Beats** and **Min:Sec** and can be resized (**S**, **M**, **L**, or by dragging its corner). While recording, it shows the elapsed record timer and the estimated recording time left on your disk from Disk care (based on 24-bit WAV across the armed tracks).
+The big clock switches between **Bars:Beats** and **Min:Sec** and can be resized (**S**, **M**, **L**, or by dragging its corner). While recording, it shows the elapsed record timer and the estimated recording time left on your disk from Disk care (based on 32-bit float WAV across the armed tracks, the format new sessions record in).
 
 ## Meter bridge
 
@@ -18,7 +18,11 @@ Every armed track appears in one horizontal meter bridge with peak-hold readouts
 
 ## Soundcheck
 
-Click **Check level** on any track while playing or singing the loudest part. HypnoMix Studio runs the same level rules as `hypnomix soundcheck` on the live input meter and gives plain gain advice (for example, how many dB to turn the preamp up or down, or if the noise floor is high).
+Click **Check level** on any track while playing or singing the loudest part. HypnoMix Studio runs the same level rules as `hypnomix soundcheck` on the live input meter and gives plain gain advice (for example, how many dB to turn the preamp up or down, or if the noise floor is high). When nothing reaches the input at all it says **No signal** and what to check (cable, input, preamp gain, phantom power), instead of a gain change.
+
+## Recording format
+
+Takes are recorded in the session's own file format: 32-bit float WAV in a new session, with short de-click fades on each recorded clip. The **File Type**, **Bit Depth** and **Create Fades** choices in **Settings → Record & Launch** are saved but not applied by the engine yet; their descriptions say so, and so does the note under the Record view's buttons. **Count-In** in Settings shows and sets the same count-in as the top bar.
 
 Setting up from inputs, the monitoring menus and the virtual soundcheck need an engine with input routing tools. With an engine that does not list them yet, those controls stay greyed out and their hover text says why; the clock, the timer, the meters and Check level still work.
 
