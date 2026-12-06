@@ -1,6 +1,6 @@
 # Command reference
 
-*all 112 commands, by group, in one line each*
+*all 130 commands, by group, in one line each*
 
 Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full options and examples. Commands that change a Live set or a REAPER project always write a new one next to the original.
 
@@ -34,7 +34,7 @@ Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full optio
 | `vocalign` | align doubles and harmonies to the lead: timing, optional pitch match, formant |
 | `alignset` | align vocal parts inside a Live set or REAPER project: warp / stretch markers on your own clips |
 | `tune` | natural pitch correction: each note's centre to the song's tuning, vibrato and slides kept |
-| `clipmatch` | even out clips recorded at different gain / mic positions (files or a Live track) |
+| `clipmatch` | even out clips recorded at different gain / mic positions (files, Live, REAPER or HypnoMix Studio) |
 | `dehiss` | spectral de-hiss + smart gate for one track (free stand-in for a spectral de-noiser) |
 | `deess` | split-band de-esser for one vocal: turns down only the 's' moments, lists each one |
 | `breaths` | turn breaths between phrases down (not off) on one vocal; report first |
@@ -98,7 +98,7 @@ Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full optio
 | `audit` | flags EQ, stacked limiters, bypassed devices (Live set, REAPER project or HypnoMix Studio session); bounce vs your profile |
 | `automation` | list/show/offset/dip automation envelopes (writes a new set) |
 | `smooth` | find clicks, level jumps at cuts and spikes on clips; ease them (writes a new set) |
-| `cliplevel` | lower harmony clips sitting well under the rest of their track: propose clip-gain raises (writes a new set) |
+| `cliplevel` | lower harmony clips sitting well under the rest of their track: propose clip-gain raises (Live, REAPER or HypnoMix Studio) |
 | `borrow` | offer unused loops from the song's original project as switched-off layers (MIDI nudged to the song's downbeat; writes a new set) |
 | `motion` | keep repetitive sections alive: filter sweeps, reverb/delay throws, stutters, gate chops, drop-outs, as options learned from your own automation (writes a new set) |
 | `unroll` | turn looped Arrangement clips into one copy per pass, so each pass can be edited on its own (writes a new set) |
@@ -116,7 +116,7 @@ Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full optio
 | `tighten` | pull a take's hits part of the way toward the click, in place (a gentle quantise) |
 | `breathe` | let a click-recorded song breathe: small tempo changes by section, with a preview |
 | `variations` | vary repetitive loops with unused takes, on new switched-off tracks next to each part (Live), or as A/B clips in cue slots (HypnoMix Studio, --cues) |
-| `colour` | propose new timbres where a part sounds the same throughout: width, grit, space, movement or octave, as Live-device chains on switched-off copies, each with a before / after clip (Live sets; writes a new set only for the ones you pick) |
+| `colour` | propose new timbres where a part sounds the same throughout: width, grit, space, movement or octave, as device chains on switched-off copies, each with a before / after clip (Live sets and HypnoMix Studio sessions; writes a new file or snapshot only for the ones you pick) |
 | `distortion` | find audible distortion (clipped takes, overs, hot drive, fast bass compression); propose fixes |
 | `refs` | find missing audio files in sets |
 | `diff` | what changed between two sets, in plain words (faders, devices, clips, automation) |
@@ -138,6 +138,29 @@ Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full optio
 | `handoff` | turn the by-hand list into your DAW's own words: HANDOFF.md checklist by position, plus markers (a new set with locators, a new REAPER project with markers, or a MIDI marker file and CSV) |
 | `watch` | watch a set or project while you work: a quick incremental scan on every save (read-only) |
 
+## Workshop: new parts, textures and effects from your own song
+
+| command | what it does |
+| --- | --- |
+| `chords` | read the chords of a song bar by bar from its recording or session, each with how sure it is: the first page of a lead sheet |
+| `feel` | measure how your own players sit against the grid (per instrument and slot, swing, velocity habits) from the recording |
+| `humanise` | give a part made by rule the feel measured from your own song: gentle timing and velocity habits, never quantising your parts |
+| `leadsheet` | the song on one page (bars, tempo map, key, chords, sections, feel, drum hits, vocal gaps): read from a recording or made from a few typed lines, corrected by you |
+| `drums` | a drum part that fits the song's grid, feel and sections, as editable MIDI takes to choose from |
+| `part` | a bass, chord, pad or melody part that follows the song's chords and keys, as editable MIDI takes to choose from |
+| `hear` | audition a part as a labelled sketch over your own mix, level-matched, with a click and a bar-by-bar chart |
+| `land` | place a chosen take into a NEW copy of your session as a switched-off track, or as plain files; report first, never in place |
+| `loopbox` | a local box of loops from your own folders and your own song: find, audition and fit them to the song's tempo and key |
+| `chop` | re-cut a recording on its own hits into a new arrangement that keeps the song's skeleton |
+| `granulate` | turn a recording into clouds of tiny grains for texture, with controls for size, density, pitch and spread |
+| `sampler` | play slices of your own audio as notes: a MIDI part plus a rendered take |
+| `reverb` | a reverb made by hypnomix, rendered offline: rooms, plates and halls, level-matched and true-peak safe |
+| `echo` | a feedback delay with darker, moving repeats, in time with the song's tempo map |
+| `degrade` | worn-tape and lo-fi wear for a part: wobble, noise, dropouts, lost highs and bit depth, level-matched |
+| `stack` | a choir that follows the chords: harmonies built from a vocal at the song's chord tones, vowel colour kept |
+| `pulse` | a rhythmic gate or pulse that follows the song's own drum hits |
+| `recipe` | run several Workshop steps in order as one named recipe; report first, new files only |
+
 ## App: no terminal, no AI needed
 
 | command | what it does |
@@ -149,7 +172,7 @@ Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full optio
 | `turnarounddevice` | make the HypnoMix Turnaround device: turnarounds, glitches and fills at the end of every phrase, live in Live |
 | `entrancerdevice` | make the HypnoMix Entrancer device: bipolar filter, reverb wash, tempo delay, phaser, width, pump and warmth, live in Live |
 | `store` | the HypnoMix store: search, install, update and uninstall free and open-source plug-ins, synths, drum kits and sample packs |
-| `engine` | HypnoMix Studio, the add-on (engine 0.3.0, Apple-silicon Macs only; not available for Intel Macs or Windows yet): what is added, and (only with --yes) fetch it once, checked against a SHA-256 before it is used, or remove it; report first |
+| `engine` | HypnoMix Studio, the add-on (Apple-silicon Macs on macOS 13 or later; beta for Intel Macs and Windows 10/11 64-bit): what is added, and (only with --yes) fetch it once, checked against a SHA-256 before it is used, or remove it; report first |
 
 ## Setup
 

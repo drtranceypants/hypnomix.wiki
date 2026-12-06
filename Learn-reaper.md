@@ -2,7 +2,7 @@
 
 *teacher mode · sound, gear, recording, editing, mixing, mastering, releasing*
 
-The complete course, A to Z: from what sound is to releasing your song, with REAPER as your DAW. 146 short lessons in 13 chapters, with audio examples, exercises and quizzes. In the app, the **Teacher** tab teaches the same course and keeps your place; the [Glossary](Glossary) lists every word. New and short of time? The **101 crash course** (37 steps for REAPER) is inside it: the words and the screen, your first recording, mixing one effect at a time, mastering, then the HypnoMix tour.
+The complete course, A to Z: from what sound is to releasing your song, with REAPER as your DAW. 156 short lessons in 14 chapters, with audio examples, exercises and quizzes. In the app, the **Teacher** tab teaches the same course and keeps your place; the [Glossary](Glossary) lists every word. New and short of time? The **101 crash course** (37 steps for REAPER) is inside it: the words and the screen, your first recording, mixing one effect at a time, mastering, then the HypnoMix tour.
 
 1. [**Sound and hearing**](Learn-reaper-sound): what sound is, how we hear it, and the numbers that describe it (9 lessons)
 2. [**Digital audio**](Learn-reaper-digital): sample rate, bit depth, headroom, latency, file types and backups (5 lessons)
@@ -17,6 +17,7 @@ The complete course, A to Z: from what sound is to releasing your song, with REA
 11. [**When something goes wrong**](Learn-reaper-trouble): no sound, echoes, clicks, hum, feedback, distortion and missing files (8 lessons)
 12. [**Cheat sheets**](Learn-reaper-cheats): the numbers and the checklists, one page each (8 lessons)
 13. [**HypnoMix in REAPER**](Learn-reaper-hypnomix): the app, the devices, and the loop: scan, hear, decide, apply (12 lessons)
+14. [**The Workshop: making new parts with HypnoMix**](Learn-reaper-create): a lead sheet, a drum, a bass, a pad, a hook, a texture and a space: made by rule from your own song, heard before you keep them (10 lessons)
 
 Already a working engineer? [The guided tour](Tour-reaper) covers only HypnoMix in REAPER.
 

@@ -1209,7 +1209,7 @@ Two settings run through all of these: **rate** (how fast the sweep goes) and **
 
 **In Ableton Live**
 
-1. Audio Effects → **Chorus-Ensemble** (choose a mode, set Rate and Amount, keep Dry/Wet low), **Phaser-Flanger** (choose Phaser or Flanger mode; set Rate and Amount) or **Auto Pan-Tremolo** (switch its **Mode** between Panning and Tremolo in Live 12.4+; earlier versions call it Auto Pan).
+1. Audio Effects → **Chorus-Ensemble** (choose a mode, set Rate and Amount, keep Dry/Wet low), **Phaser-Flanger** (choose Phaser or Flanger mode; set Rate and Amount) or **Auto Pan-Tremolo** (switch its **Mode** between Panning and Tremolo in Live 12.3+; earlier versions call it Auto Pan).
 2. Which of these you have depends on your edition: Intro includes fewer devices.
 
 > **Listen:** Switch the effect on and off at the same loudness. It should add width or movement, not a visible wobble. Then press mono: the sound should stay full, not hollow.

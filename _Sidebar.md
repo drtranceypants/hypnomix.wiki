@@ -35,6 +35,7 @@
 - [When something goes wrong](Learn-live-trouble)
 - [Cheat sheets](Learn-live-cheats)
 - [HypnoMix in Ableton Live](Learn-live-hypnomix)
+- [The Workshop: making new parts with HypnoMix](Learn-live-create)
 
 </details>
 
@@ -57,6 +58,7 @@
 - [When something goes wrong](Learn-reaper-trouble)
 - [Cheat sheets](Learn-reaper-cheats)
 - [HypnoMix in REAPER](Learn-reaper-hypnomix)
+- [The Workshop: making new parts with HypnoMix](Learn-reaper-create)
 
 </details>
 
@@ -64,6 +66,7 @@
 
 - [HypnoMix Studio](HypnoMix-DAW)
 - [Remote control and timecode](Remote-timecode)
+- [Auto Scenes: the song's sections as Session scenes](Auto-scenes)
 - [The complete course: make a song from scratch in HypnoMix Studio](Learn-HypnoMix-DAW)
 - [Guided tour: HypnoMix Studio](Tour-HypnoMix-DAW)
 - [Sound and hearing](Learn-HypnoMix-DAW-sound)
@@ -79,6 +82,7 @@
 - [When something goes wrong](Learn-HypnoMix-DAW-trouble)
 - [Cheat sheets](Learn-HypnoMix-DAW-cheats)
 - [HypnoMix Studio](Learn-HypnoMix-DAW-hypnomix)
+- [The Workshop: making new parts with HypnoMix](Learn-HypnoMix-DAW-create)
 
 </details>
 
@@ -104,6 +108,7 @@
 
 <details><summary><b>AI: Claude Code skills and subagent</b></summary>
 
+- [Workshop parts: new material from the person's own song](Skill-create-parts)
 - [First pass: scan everything, fix one thing at a time](Skill-first-pass)
 - [Harmony balance from the person's own habits](Skill-harmony-balance)
 - [Mixing in Live](Skill-live-mixing)
@@ -152,9 +157,36 @@
 - [From master to release folder](Release)
 - [Instrumental, a cappella, TV mix, radio edit](Versions)
 - [New colours for a song that sounds the same](Colour)
-- [Which plug-ins you have](Plugins-list)
 - [Groove pool and Groove Drummer](Groove)
 - [MPE clips](Mpe)
+- [Which plug-ins you have](Plugins-list)
+
+</details>
+
+<details><summary><b>Workshop</b></summary>
+
+- [Ask for a part in plain words](Askpart)
+- [Re-cut a recording on its own hits](Chop)
+- [Reading the chords of a song](Chords)
+- [The Workshop tab](Create-tab)
+- [Making new parts and textures](Create)
+- [Make clean audio sound worn](Degrade)
+- [Drums that fit your song](Drums)
+- [A delay that follows the song's tempo](Echo)
+- [How your players sit on the beat](Feel)
+- [Grain textures from your own audio](Granulate)
+- [Hear a part against your song](Hear)
+- [Giving a made part your players' feel](Humanise)
+- [Put a kept part into your session](Land)
+- [The whole song on one page](Leadsheet)
+- [A shelf of your own loops](Loopbox)
+- [Add one instrument that plays along](Part)
+- [Make a sound breathe with your drums](Pulse)
+- [Live grain, echo and reverb in REAPER](Realtime)
+- [Ready-made starting points for whole sounds](Recipe)
+- [A reverb made by HypnoMix](Reverb)
+- [Play a clip as an instrument](Sampler)
+- [A choir or a stack of harmonies from one vocal take](Stack)
 
 </details>
 
@@ -167,12 +199,14 @@
 - [Timing, Tempo & Motion](Timing-tempo-motion)
 - [Mixing, Mastering & Release](Mixing-mastering)
 - [Setting Up, and Choosing an AI](Setup-AI)
+- [Making New Parts](Making-new-parts)
 - [Record mode](Record)
 
 </details>
 
 <details><summary><b>Tools</b></summary>
 
+- [HypnoMix Simpler and Sampler](Simpler-sampler)
 - [Follow the tempo of a drummer](Tempofollower)
 - [HypnoMix Turnaround and loops](Turnaround)
 - [The AI Chat device in Ableton Live](Z-chatdevice)
@@ -190,6 +224,7 @@
 - [Security policy](Security)
 - [Aligning vocals: timing, pitch, formant](Align)
 - [The app and the Live device](App-doc)
+- [Workshop: the developer and agent reference](Create-doc)
 - [Lessons: the mistakes behind the rules](Lessons)
 - [Learn my style: the library scan](Library)
 - [Mastering with HypnoMix](Mastering)

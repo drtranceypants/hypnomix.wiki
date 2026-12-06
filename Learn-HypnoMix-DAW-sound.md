@@ -382,7 +382,6 @@ So **check in mono**. Switch the mix to mono now and then, and listen: do the vo
 **In HypnoMix Studio**
 
 1. Turn on the monitor section (Session > Properties > Monitoring > 'Use monitor section in this session'), then press its **Mono** button to hear the mix in mono. Press it again to go back to stereo. It only changes what you hear, so there is nothing to remove before you export.
-2. Switch it on and off to compare, and remove it before you export.
 
 > **Listen:** In the demo, the same mix is heard in mono and then wide. Listen for parts that become quieter or thinner when summed to mono, and for the centre getting stronger.
 

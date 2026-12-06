@@ -103,14 +103,14 @@ Point `scan` straight at the project: `hypnomix scan "Song.rpp"`, or a HypnoMix 
 <details>
 <summary>What is HypnoMix Studio, and what is it built on?</summary>
 
-HypnoMix Studio is HypnoMix's own DAW. It is an optional add-on: there is one app, HypnoMix, and you choose HypnoMix Studio as your DAW in [Setup](Setup) (or add it later under Extras). The article [HypnoMix Studio](HypnoMix-DAW) says what it is built on and gives the credit, and the add-on carries its licence and a source notice. HypnoMix itself stays MIT. Its engine is for Apple-silicon Macs only. On an Intel Mac or on Windows it is not available yet: Setup says so, nothing is downloaded, and the article says what to use instead. What the app does with it is in [DAW mode](DAW).
+HypnoMix Studio is HypnoMix's own DAW. It is an optional add-on: there is one app, HypnoMix, and you choose HypnoMix Studio as your DAW in [Setup](Setup) (or add it later under Extras). The article [HypnoMix Studio](HypnoMix-DAW) says what it is built on and gives the credit, and the add-on carries its licence and a source notice. HypnoMix itself stays MIT. Its engine is for Apple-silicon Macs (macOS 13 or later), and a beta for Intel Macs (macOS 11 or later) and Windows 10/11 (64-bit). On an Intel Mac or on Windows Setup shows the beta label and a note that it has not been tested on many computers yet. On Linux there is no engine: Setup says so, nothing is downloaded, and the article says what to use instead. What the app does with it is in [DAW mode](DAW).
 
 </details>
 
 <details>
 <summary>I use another DAW</summary>
 
-Export each track as a full-length file from the same start point and run `hypnomix scan "that folder/"`. The review works the same way; repaired audio comes back as new files, and anything that has to happen in your DAW is listed as a to-do: `hypnomix handoff` turns that list into a checklist in your DAW's words, with a MIDI marker file and a CSV you can import. HypnoMix does not scan other DAWs' sessions directly yet. `hypnomix import` can turn a .logicx, .dawproject or .rpp project into a new HypnoMix Studio session ([how](HypnoMix-DAW)), but HypnoMix Studio itself is for Apple-silicon Macs only so far, so elsewhere the exported folder is the way to mix today.
+Export each track as a full-length file from the same start point and run `hypnomix scan "that folder/"`. The review works the same way; repaired audio comes back as new files, and anything that has to happen in your DAW is listed as a to-do: `hypnomix handoff` turns that list into a checklist in your DAW's words, with a MIDI marker file and a CSV you can import. HypnoMix does not scan other DAWs' sessions directly yet. `hypnomix import` can turn a .logicx, .dawproject or .rpp project into a new HypnoMix Studio session ([how](HypnoMix-DAW)), but HypnoMix Studio itself is for Apple-silicon Macs, with a beta for Intel Macs and Windows, so on Linux (no engine) the exported folder is the way to mix today.
 
 </details>
 
@@ -125,6 +125,15 @@ Yes. In Live, put your chain (or rack) just before **HypnomixMain** on Main: **M
 <summary>Is it AI?</summary>
 
 The mixing and mastering decisions are measurement plus the rules an engineer would use; there are no black-box models in the mixing chain, so every move is written down with its reason. You can drive it with any AI agent if you like, including one running entirely on your Mac, and the optional [Listener](Assistant) (or the `critique` command) lets a Google model hear a bounce and give a second opinion by ear, only when you say yes: the app shows the length, model and estimated cost with **Send it** and **Don't**, and `critique` asks y/N in a terminal and refuses elsewhere unless you pass `--yes`.
+
+</details>
+
+<details>
+<summary>Can it write music for me?</summary>
+
+It can make **parts for your song**, in a limited and honest sense. The Workshop tools ([making new parts and textures](Create)) turn the facts of *your* song (its bar lines, key, chords, sections, and how your own players sit on the beat) into a drum, bass, pad, chord, arpeggio, counter-melody or hook as MIDI takes, or into a texture, a choir, a reverb or a tape-worn copy made from your own audio. They do it **by rule**: every note and sound comes from fixed rules, the song's facts and a seed number, so the same seed gives the same file. You get several takes to choose from, you hear each in your song, and you edit what you keep. They are plain parts, not finished songs, and whether one is any good is for your ears.
+
+It does **not** generate audio with an AI model, and it bundles no loops or samples: the only sounds in a texture are your own recordings, and the sketches you hear are plain synthesised stand-ins, not an instrument. If you use the Assistant to ask for a part in plain words, the model you chose only picks and tunes the settings; the rules still write every note, and you see the plan before anything is made. Your music stays yours: the tools work on your computer, write new files next to your work and never change your session, and the files they make are yours to use.
 
 </details>
 

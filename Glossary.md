@@ -36,6 +36,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Analyser**: a display that shows how much energy there is at each frequency, live. → [Cut before you boost](Learn-live-mix)
 
+**Approved sheet**: a lead sheet you have checked. The Workshop tools refuse unsure chords until you approve. → [What a lead sheet is](Learn-live-create)
+
 **Archive**: a complete copy of a finished project, kept so you can reopen it later. → [Archiving the project and stems so you can open it in ten years](Learn-live-release)
 
 **Archive copy**: a full copy of a project kept before you delete anything from the working version. → [Tidying, consolidating and grouping tracks](Learn-live-editing)
@@ -66,11 +68,15 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 ## B
 
+**Backbone**: the steps a style always plays; the rest are chances. → [A drum part](Learn-live-create)
+
 **Backup**: an extra copy kept in case the first is lost or damaged. → [Project folders, saving, backups and versions](Learn-live-digital)
 
 **Balanced / unbalanced**: a balanced cable cancels the noise it picks up; an unbalanced one doesn't. → [Cables and levels: mic, instrument and line](Learn-live-gear)
 
 **Bar and beat**: music's ruler. Most songs count 4 beats to a bar; the DAW's timeline is numbered in bars. → [What a DAW is](Learn-live-words)
+
+**Bar line**: the line that starts a bar. A chord in the wrong bar is wrong, however clearly it sounds. → [What a lead sheet is](Learn-live-create)
 
 **Bar (measure)**: one group of beats, counted 1-2-3-4 in 4/4. Bar lines divide the song into bars. → [Tempo, time signature and key](Learn-live-song)
 
@@ -154,6 +160,12 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Chamber**: the sound of a real room built for reverb, with a natural, mid-sized tail. → [Reverb kinds and pre-delay](Learn-live-mix)
 
+**Chop**: to cut a recording into slices and play them in a new order. → [Textures: granular and chopping](Learn-live-create)
+
+**Chord confidence**: how clearly the chosen chord beat the runner-up: 0 is a tie, 1 is no contest. Under 0.6, the chart marks it with a question mark. → [Reading and correcting chords](Learn-live-create)
+
+**Chord tone**: one of the notes of the chord: A, C and E in Am. → [A bass that locks to the kick](Learn-live-create)
+
 **Chorus**: the main, returning section with the hook, usually the biggest part of the song. → [Song sections and markers](Learn-live-song)
 
 **Chorus**: an effect that mixes in a slightly detuned, slightly delayed copy to thicken and widen a sound. → [Modulation: chorus, flanger, phaser and tremolo](Learn-live-mix)
@@ -210,6 +222,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Combo socket**: an input that accepts both an XLR plug and a quarter-inch jack. → [The audio interface](Learn-live-gear)
 
+**Common tone**: a note two chords share. Voice leading holds it instead of playing it again. → [Pads and voice leading](Learn-live-create)
+
 **Comp list**: a list of which take to use for each section when building one best performance. → [When a take is good enough, and keeping your takes](Learn-live-record)
 
 **Comp list**: a list of which take you use for each section of a part. → [Choosing takes and comping](Learn-live-editing)
@@ -228,6 +242,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Consonant**: the short, sharp start of a word, like the 'b' in 'baby' or the 's' in 'sorrow'. Easily cut off by a fade. → [Cuts, fades and crossfades: why cuts click](Learn-live-editing)
 
+**Contour**: the shape of a line: rising, falling, an arch, a wave. → [Hooks and counter-melodies](Learn-live-create)
+
 **Controller (CC)**: a MIDI message that moves a value over time, such as a sustain pedal or a mod wheel. → [MIDI basics: notes, velocity and virtual instruments](Learn-live-song)
 
 **Converter**: the circuit that turns sound into numbers (analogue to digital) or numbers into sound (digital to analogue). → [The audio interface](Learn-live-gear)
@@ -235,6 +251,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Convolution reverb**: a reverb built from a recording of a real space or device. → [Reverb kinds and pre-delay](Learn-live-mix)
 
 **Copyright**: the legal right of the maker of a song or a recording to decide how it is copied, shared and sold. → [Copyright, splits and samples](Learn-live-release)
+
+**Counter-melody**: a second line that moves against the main one, often answering it. → [Hooks and counter-melodies](Learn-live-create)
 
 **Cover art**: the square picture that represents a song or release on services and stores. → [Cover art sizes](Learn-live-release)
 
@@ -252,6 +270,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 ## D
 
+**Damping**: how much sooner the high frequencies die than the middle ones in a tail. → [Space: reverb and echo in time](Learn-live-create)
+
 **dB (decibel)**: how loud. 0 dBFS is the very top of the digital scale; going over it distorts. A change of 1 dB is small, 6 dB is a lot. → [Where the sound goes](Learn-live-words)
 
 **dB SPL**: decibels of real sound pressure in the air, measured with a sound-level meter. → [Loudness and decibels](Learn-live-sound)
@@ -267,6 +287,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Deadline**: a time you decide in advance when the mixing stops. → [When is a mix finished?](Learn-live-mix)
 
 **Decay**: how long the room rings. → [Reverb on a send: a shared space](Learn-live-mix)
+
+**Decay**: how long a reverb tail takes to fall 60 decibels. → [Space: reverb and echo in time](Learn-live-create)
 
 **Decibel (dB)**: a ratio between two levels. Six dB up doubles the amplitude. → [Loudness and decibels](Learn-live-sound)
 
@@ -298,6 +320,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Dotted note**: a note one and a half times as long as the plain note. A dotted eighth is 0.75 of a quarter note. → [Cheat sheet: reverb and delay times from the tempo](Learn-live-cheats)
 
+**Dotted note**: a note one and a half times as long as the plain note: a dotted eighth is three sixteenths. → [Space: reverb and echo in time](Learn-live-create)
+
 **Double**: a second recording of the same part, played again, mixed with the first to thicken it. → [Doubling a part](Learn-live-record)
 
 **Double**: the lead line sung a second time, panned out to the side to thicken it. → [Lead vocal and harmonies: stacks, levels and width](Learn-live-mix)
@@ -305,6 +329,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Double monitoring**: hearing the same sound twice: once straight from the interface and once from the DAW, which arrives a little later. → [An echo or delay while recording](Learn-live-trouble)
 
 **Double-tracking**: playing the same part twice on two separate tracks, panned left and right, for a wide sound. → [Guitars](Learn-live-mix)
+
+**Draft**: a lead sheet read from a recording that nobody has checked yet. → [What a lead sheet is](Learn-live-create)
 
 **Driver**: the program that lets the DAW talk to your interface. → [Buffer size and latency](Learn-live-digital)
 
@@ -332,6 +358,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Ear fatigue**: the temporary loss of sensitivity (especially to highs) after long or loud listening. → [Ear fatigue, breaks and a fresh listen](Learn-live-mix)
 
+**Energy**: how hard a section plays, from 0 to 1, taken from its loudness, how many notes start and its brightness. → [What a lead sheet is](Learn-live-create)
+
 **Equaliser (EQ)**: an effect that turns some frequencies up or down: the low thump, the middle body, the high air. → [EQ: shape the tone](Learn-live-mix)
 
 **Equilateral triangle**: a triangle with three equal sides: here, the distance between the speakers equals the distance from each one to you. → [Speaker placement and where to sit](Learn-live-gear)
@@ -352,15 +380,21 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Feedback**: how much of the echo is fed back in, which sets how many repeats you hear. → [Delay kinds and throws](Learn-live-mix)
 
+**Feedback**: how much of each repeat goes round again. Below 1 the repeats fade; at 1 or more they would never stop. → [Space: reverb and echo in time](Learn-live-create)
+
 **Feedback loop**: a signal that goes from a mic to a speaker and back to the mic, getting louder each time. → [Feedback](Learn-live-trouble)
 
 **Feel**: the small, human timing differences that make a part sound played. → [Quantise, and why not to overdo it](Learn-live-song)
 
 **Feel**: the small, human timing pushes and lay-backs that make a performance groove. → [Timing: nudging and stretching without losing the feel](Learn-live-editing)
 
+**Feel**: a groove measured in milliseconds, per instrument and per place in the beat. → [Groove and feel: why copied feel beats a grid](Learn-live-create)
+
 **Figure-eight**: a pattern that hears the front and the back and rejects the sides. → [Pickup patterns and phantom power](Learn-live-gear)
 
 **Fill**: a short, busier bar of drums that leads into a new section. → [Programming a drum part that breathes](Learn-live-song)
+
+**Fill**: a short change at the end of a phrase or before a new section. → [A drum part](Learn-live-create)
 
 **Fizz**: harsh high frequencies on a distorted guitar, roughly above 5-6 kHz. → [Guitars](Learn-live-mix)
 
@@ -383,6 +417,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Formant**: the resonances of the throat and mouth that make a vowel sound like itself. Pitch tools that ignore them make a voice sound unnatural. → [Tuning a voice gently](Learn-live-editing)
 
 **Freeze**: turning a track and its plug-ins into audio to save processing, with a way to undo it. → [The computer can't keep up](Learn-live-trouble)
+
+**Freeze**: holding one moment of a sound so it can last as long as you like. → [Textures: granular and chopping](Learn-live-create)
 
 **Frequency**: how many times a vibration repeats each second. → [Frequency and pitch](Learn-live-sound)
 
@@ -410,15 +446,21 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Ghost note**: a very quiet extra hit, often on the snare, that adds feel without being heard as a beat. → [Programming a drum part that breathes](Learn-live-song)
 
+**Ghost note**: a very quiet note between the main hits, which gives a beat its shuffle. → [A drum part](Learn-live-create)
+
 **Glue**: the feeling that separate parts belong to one performance, usually from a gentle compressor on a group. → [Parallel compression and compressing a group](Learn-live-mix)
 
 **Glue compression**: light compression on a group, 2-4 dB, that makes the parts sound like one. → [Overheads, room mics and the drum group](Learn-live-mix)
 
 **Glue compressor**: a gentle compressor on the whole mix, at a low ratio and a small amount of gain reduction, that makes the parts feel together. → [The mix bus: light touches on the master](Learn-live-mix)
 
+**Grain**: a very short slice of audio with a smooth fade in and out, used by the thousand. → [Textures: granular and chopping](Learn-live-create)
+
 **Grid**: the evenly spaced beat positions notes can snap to: quarters, eighths, sixteenths. → [Quantise, and why not to overdo it](Learn-live-song)
 
 **Groove**: the drums and bass together: the rhythmic floor of the song. → [Arrangement: every part has a job](Learn-live-song)
+
+**Groove**: the repeatable way a player sits around the beat: behind, ahead, swung. → [Groove and feel: why copied feel beats a grid](Learn-live-create)
 
 **Ground lift**: a switch on a DI box that disconnects the earth wire between two devices to break a ground loop. → [Hum and buzz](Learn-live-trouble)
 
@@ -431,6 +473,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Group (of tracks)**: tracks gathered under one parent track, so they can be moved, soloed or faded together. → [Tidying, consolidating and grouping tracks](Learn-live-editing)
 
 ## H
+
+**Half bar**: the shortest stretch a chord may hold unless you ask for a change on every beat. → [Reading and correcting chords](Learn-live-create)
 
 **Hall**: a large reverb with a long, smooth tail. → [Reverb kinds and pre-delay](Learn-live-mix)
 
@@ -478,6 +522,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Hook**: the catchy part people remember: a vocal line or a short instrumental riff. → [Arrangement: every part has a job](Learn-live-song)
 
+**Hook**: the short, memorable line of a song. → [Hooks and counter-melodies](Learn-live-create)
+
 **Hum**: a steady low tone, often 50 or 60 Hz and its multiples, from electrical interference. → [Breaths, noise and the silence between phrases](Learn-live-editing)
 
 **Hum**: a steady low tone at the mains frequency, 50 or 60 Hz, with harmonics above it. → [Hum and buzz](Learn-live-trouble)
@@ -512,6 +558,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Intro**: the opening section, before the first verse. → [Song sections and markers](Learn-live-song)
 
+**Inversion**: a chord with a note other than its root at the bottom. → [Pads and voice leading](Learn-live-create)
+
 **I/O**: where each track's sound comes from and goes to (View → In/Out). You choose the interface input here. → [A tour of Live's screen](Learn-live-words)
 
 **Isolation pad**: a foam or rubber pad under a speaker that stops it vibrating the desk or stand. → [Speaker placement and where to sit](Learn-live-gear)
@@ -519,6 +567,10 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **ISRC**: the code that identifies one recording. Issued to you by your distributor or a national agency; it stays with that recording for good. → [Titles, credits and other metadata](Learn-live-release)
 
 **Item and take**: a recording on a track is an item; record over it again and each pass is a take inside the item. → [A tour of REAPER's screen](Learn-reaper-words)
+
+## J
+
+**Jitter**: small independent random offsets, one per note. White jitter has no pattern and no drift. → [Groove and feel: why copied feel beats a grid](Learn-live-create)
 
 ## K
 
@@ -536,6 +588,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 ## L
 
+**Land**: put a chosen part where you work, as new files and new switched-off tracks. → [Taste: variation, restraint and keeping it human](Learn-live-create)
+
 **Latency**: the delay between a sound going in and coming out. Roughly buffer divided by sample rate. → [Buffer size and latency](Learn-live-digital)
 
 **Latency**: the delay between a sound going in and coming back out of your headphones. Smaller is better while recording. → [Monitoring and latency](Learn-live-record)
@@ -545,6 +599,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Layer**: an extra part playing the same job to make it fuller. → [Arrangement: every part has a job](Learn-live-song)
 
 **Lead guitar**: the guitar that plays the solos and the melodic lines. → [Guitars](Learn-live-mix)
+
+**Lead sheet**: a song on one page: bars, tempo, key, chords and sections. In HypnoMix it also holds how the players sit against the beat. → [What a lead sheet is](Learn-live-create)
 
 **Lead time**: the time between uploading a release and its release day. → [What a distributor does](Learn-live-release)
 
@@ -570,6 +626,10 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Locate**: telling the DAW where a missing file now is. → [A project that won't open, or has missing files](Learn-live-trouble)
 
+**Lock**: keeping chosen bars of an earlier take while the others are made again. → [Taste: variation, restraint and keeping it human](Learn-live-create)
+
+**Locked**: sharing the same rhythm and timing: here, bass notes placed on the kick's hits. → [A bass that locks to the kick](Learn-live-create)
+
 **Lookahead**: the compressor sees the signal a few milliseconds before it acts, so it can catch a peak from the very start. It adds a little delay. → [Compression in depth](Learn-live-mix)
 
 **Lookahead**: the limiter looks a moment ahead, so it can turn down smoothly before a peak arrives. → [The limiter in depth](Learn-live-master)
@@ -579,6 +639,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Loop**: a clip or region that repeats. → [A drum beat to play over (optional)](Learn-live-record)
 
 **Loop recording**: recording while a section repeats, so each pass makes a new take. → [Punching in, loop recording and takes](Learn-live-record)
+
+**Looseness**: what is left of a player's timing after the habits are taken out, in milliseconds. → [Groove and feel: why copied feel beats a grid](Learn-live-create)
 
 **Lossless**: compression that loses nothing: the original can be rebuilt exactly. → [File types: WAV, AIFF, FLAC, MP3 and AAC](Learn-live-digital)
 
@@ -676,6 +738,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Mono compatibility**: how well a stereo mix still sounds when it is summed to mono. → [Mono and stereo](Learn-live-sound)
 
+**Motif**: a short musical idea, one or two bars, that is repeated and varied. → [Hooks and counter-melodies](Learn-live-create)
+
 **MP3**: a lossy compressed file. Small, with some detail permanently removed. → [File types: WAV, AIFF, FLAC, MP3 and AAC](Learn-live-digital)
 
 **Mud**: a buildup of low-mid energy that makes the sound boxy or unclear. → [The frequency map, by instrument](Learn-live-mix)
@@ -714,6 +778,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **One-shot**: a single sound that plays once when triggered, such as a kick or a clap. → [Loops and samples, and checking you may use them](Learn-live-song)
 
+**Open voicing**: a chord with its notes spread wide, with gaps between them. → [Pads and voice leading](Learn-live-create)
+
 **Open-back headphones**: headphones that let sound pass through the cups. They sound more natural but leak. Good for mixing. → [Headphones against speakers](Learn-live-gear)
 
 **Output device**: the interface (or the computer's own speakers) that the DAW sends its sound to. → [No sound](Learn-live-trouble)
@@ -750,6 +816,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Peak meter**: shows the loudest instant of the signal, which is what decides whether it clips. → [Gain staging and headroom](Learn-live-mix)
 
+**Pentatonic scale**: a five-note scale that fits most melodies in a key without clashing. → [Hooks and counter-melodies](Learn-live-create)
+
 **Perceived loudness**: how loud a song feels to the ear, which the meter only estimates. → [Mastering an EP or an album](Learn-live-master)
 
 **Phantom power (+48 V)**: power sent down the microphone cable from the interface, which most condenser microphones need. → [Pickup patterns and phantom power](Learn-live-gear)
@@ -761,6 +829,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Phaser**: an effect that sweeps notches through the sound for a soft, swirling movement. → [Modulation: chorus, flanger, phaser and tremolo](Learn-live-mix)
 
 **Piano roll**: the grid where you see and edit MIDI notes, pitch up the side and time along the bottom. → [MIDI basics: notes, velocity and virtual instruments](Learn-live-song)
+
+**Pick-up**: a short note just before a beat that leads into it. → [A bass that locks to the kick](Learn-live-create)
 
 **Pickup pattern**: the shape of where a microphone hears: its sensitivity around it. Also called the polar pattern. → [Pickup patterns and phantom power](Learn-live-gear)
 
@@ -798,6 +868,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Pre-delay**: a short gap before the room starts, which keeps the words clear. → [Reverb on a send: a shared space](Learn-live-mix)
 
+**Pre-delay**: the silence between a sound and the start of its reverb. → [Space: reverb and echo in time](Learn-live-create)
+
 **Pre-fader / post-fader**: a send taken before or after the track's fader. → [Sends, returns and groups](Learn-live-mix)
 
 **Pre-roll**: playing the song for a bar or two before the punch in, so you feel the music before you record. → [Punching in, loop recording and takes](Learn-live-record)
@@ -832,6 +904,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Quantise**: moving notes onto a grid. Used fully, it removes the feel. → [Timing: nudging and stretching without losing the feel](Learn-live-editing)
 
+**Quantise**: move notes onto a grid. HypnoMix never does it to a part you played. → [Groove and feel: why copied feel beats a grid](Learn-live-create)
+
 ## R
 
 **Rate**: how fast the modulation moves. → [Modulation: chorus, flanger, phaser and tremolo](Learn-live-mix)
@@ -856,7 +930,13 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Region**: a piece of recording on a track. → [A tour of HypnoMix Studio's screen](Learn-HypnoMix-DAW-words)
 
+**Register**: the range of notes a part plays in: a bass sits low so small speakers can still hear the song's weight. → [A bass that locks to the kick](Learn-live-create)
+
+**Relative key**: the major and minor keys that share their notes, like C major and A minor. The chords decide between them. → [Reading and correcting chords](Learn-live-create)
+
 **Release**: how quickly the limiter lets go after a peak. Slower is smoother; faster is louder but can distort bass. → [The limiter in depth](Learn-live-master)
+
+**Restraint**: leaving out what the song does not need. → [Taste: variation, restraint and keeping it human](Learn-live-create)
 
 **Return (aux track)**: a track that receives sends and carries an effect, usually 100% wet. → [Sends, returns and groups](Learn-live-mix)
 
@@ -884,6 +964,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Room tone**: the quiet sound of a room when nobody is playing. → [Breaths, noise and the silence between phrases](Learn-live-editing)
 
+**Root**: the note a chord is named for: A in Am. → [A bass that locks to the kick](Learn-live-create)
+
 **Round-trip latency**: the full delay from input to headphones, including the converters and the driver. → [Buffer size and latency](Learn-live-digital)
 
 **Royalties**: the money paid when a song is played or sold. → [What a distributor does](Learn-live-release)
@@ -902,6 +984,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Sample rate**: how many samples are taken each second, in kHz. 44.1 kHz and 48 kHz are the usual choices. → [Sample rate and bit depth](Learn-live-digital)
 
+**Sampler**: an instrument made from a recording, played by notes. → [Textures: granular and chopping](Learn-live-create)
+
 **Saturation**: gentle distortion that adds harmonics, so a sound feels warmer, thicker or closer. → [Saturation: warmth and weight](Learn-live-mix)
 
 **Sawtooth wave (saw)**: a bright, full waveform with every harmonic. → [Waveforms: sine, triangle, square, saw and noise](Learn-live-sound)
@@ -911,6 +995,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Scene**: one row of clips, launched together. → [Sketch ideas in Session View](Learn-live-record)
 
 **Section (of a comp)**: the stretch you choose one take for: usually a line or a phrase. → [Choosing takes and comping](Learn-live-editing)
+
+**Seed**: the number that picks which random draw a tool makes. The same seed gives the same file. → [Taste: variation, restraint and keeping it human](Learn-live-create)
 
 **Send**: a knob on a track that sends a copy of it to a return track. → [Reverb on a send: a shared space](Learn-live-mix)
 
@@ -936,11 +1022,19 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Single-coil pickup**: a guitar pickup with one coil. It sounds bright and clear and picks up hum from screens and lights. → [Recording guitar and bass: DI and amp](Learn-live-record)
 
+**Sketch**: a plain synthesised audition of a part. It shows notes and timing; it is not your instrument. → [A drum part](Learn-live-create)
+
 **Slap**: a single short echo, about 60 to 120 ms late, used to thicken rather than to echo. → [Delay kinds and throws](Learn-live-mix)
 
 **Slap delay**: a single short echo, about 60-120 ms, that thickens a sound without a clear repeat. → [A vocal chain, step by step](Learn-live-mix)
 
+**Slash chord**: a chord over a different bass note, written C/E: a C chord with an E in the bass. → [Reading and correcting chords](Learn-live-create)
+
+**Slice**: a piece of a recording cut at one of its hits. → [Textures: granular and chopping](Learn-live-create)
+
 **Slope**: how steeply the cut falls, in dB per octave. 12 dB per octave is gentle; 48 dB is steep. → [Low cuts: clear the mud first](Learn-live-mix)
+
+**Slot**: a place inside the beat: a sixteenth, or a triplet step in a bar the sheet marks as triplet. → [Groove and feel: why copied feel beats a grid](Learn-live-create)
 
 **Small-diaphragm / large-diaphragm**: the size of a condenser's diaphragm. Small is more even; large is fuller and warmer. → [Microphone kinds: dynamic, condenser and ribbon](Learn-live-gear)
 
@@ -1002,6 +1096,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Studio monitors**: speakers made for listening to a mix as it is, not for flattering it. → [Headphones against speakers](Learn-live-gear)
 
+**Style**: a set of weighted step chances per piece of the kit, not one fixed pattern. → [A drum part](Learn-live-create)
+
 **Sub**: the lowest zone, below about 60 Hz. You feel it as much as you hear it. → [The frequency map: where voices and instruments sit](Learn-live-sound)
 
 **Sub**: the deepest bass, below about 60-80 Hz, felt as much as heard. → [Bass and kick together](Learn-live-mix)
@@ -1014,11 +1110,15 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Swing**: pushing every second note a little late, to give a shuffling feel. → [Quantise, and why not to overdo it](Learn-live-song)
 
+**Swing**: where the off-beat eighth falls inside the beat: 50 percent is straight, about 67 percent is a triplet feel. → [Groove and feel: why copied feel beats a grid](Learn-live-create)
+
 ## T
 
 **Tail**: the ring-out at the end of a song, before silence. → [Mastering an EP or an album](Learn-live-master)
 
 **Take**: one pass of recording. → [Record a take](Learn-live-record)
+
+**Take**: one variant of a part. Several takes are made so you can choose. → [Taste: variation, restraint and keeping it human](Learn-live-create)
 
 **Take lane**: a row under the track that shows each take, so you can compare them and choose between them. → [Punching in, loop recording and takes](Learn-live-record)
 
@@ -1035,6 +1135,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **Tempo**: the speed of the music, counted in beats per minute (BPM). → [Choose a tempo](Learn-live-record)
 
 **Tempo-synced delay**: a delay whose time follows the song's tempo, in note values. → [Delay kinds and throws](Learn-live-mix)
+
+**Texture**: sound whose interest is its colour and movement rather than a tune. → [Textures: granular and chopping](Learn-live-create)
 
 **Threshold**: the level where it starts turning down. → [Compression: even out the loud and quiet](Learn-live-mix)
 
@@ -1124,6 +1226,10 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 
 **Vocal chain**: the effects on a vocal track, in the order the sound passes through them. → [A vocal chain, step by step](Learn-live-mix)
 
+**Voice leading**: choosing each chord's notes so every voice moves as little as possible to the next chord. → [Pads and voice leading](Learn-live-create)
+
+**Voicing**: how a chord's notes are spread over the keyboard. → [Pads and voice leading](Learn-live-create)
+
 ## W
 
 **Warp marker**: a pin on a clip's waveform that fixes one moment to a position in time, so the audio between pins stretches. → [Timing: nudging and stretching without losing the feel](Learn-live-editing)
@@ -1131,6 +1237,8 @@ Every word the lessons teach, A to Z, with the lesson that explains it. In the a
 **WAV**: the standard uncompressed audio file. Big, exact, and read everywhere. → [File types: WAV, AIFF, FLAC, MP3 and AAC](Learn-live-digital)
 
 **Waveform**: the shape of a vibration drawn over time. → [Waveforms: sine, triangle, square, saw and noise](Learn-live-sound)
+
+**Wet**: the processed sound alone, with none of the dry source. → [Space: reverb and echo in time](Learn-live-create)
 
 **Wet / dry**: the effect alone, or the original alone. → [Reverb on a send: a shared space](Learn-live-mix)
 

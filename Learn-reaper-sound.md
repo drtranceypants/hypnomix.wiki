@@ -381,7 +381,7 @@ So **check in mono**. Switch the mix to mono now and then, and listen: do the vo
 
 **In REAPER**
 
-1. Click the master track's **FX** button and add the stock 'JS: Channel Mixer', leaving its four mix sliders at their default -6 dB: it then plays the left and right channels mixed equally into both sides, which is mono. Or use the Mono button on the master strip in the Mixer if your layout shows one. Switch it on and off to compare, and take it off before you export.
+1. Click the master track's **FX** button and add the stock 'JS: Channel Mixer', leaving its four mix sliders at their default -6 dB: it then plays the left and right channels mixed equally into both sides, which is mono. Or use the Mono button on the master strip in the Mixer if your layout shows one.
 2. Switch it on and off to compare, and remove it before you export.
 
 > **Listen:** In the demo, the same mix is heard in mono and then wide. Listen for parts that become quieter or thinner when summed to mono, and for the centre getting stronger.

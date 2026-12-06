@@ -4,6 +4,10 @@
 
 Four tools work together here. HypnoMix Turnaround runs live in Ableton Live (Max for Live), REAPER (JSFX) and HypnoMix Studio (a bundled plug-in), `hypnomix turnaround` renders the same fills offline for any DAW, and `loopedges` and `loopset` prepare loop material (with Live Session set building).
 
+## The fill timeline in HypnoMix Studio
+
+In HypnoMix Studio the Turnaround device shows its own timeline: a strip of 16 bars with the loop region shaded, a block where each fill lands (the last **Where** steps of every **Phrase**, after the **Offset**; with **Grow** on, every second fill is twice as long and every fourth four times, and the block is taller) and a playhead that moves while the song plays. Picking a preset moves the blocks to that preset's phrase and fill length. The strip follows the loop when one is on, and pages along as the song plays.
+
 ## Where it runs
 
 | Platform | Format | Install / Usage |

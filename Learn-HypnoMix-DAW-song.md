@@ -106,7 +106,7 @@ Put **markers** (some DAWs call them **locators**) at the start of each section 
 
 **In HypnoMix Studio**
 
-1. Window → Locations (Alt+L) opens the Locations window, where you can add and name markers.
+1. Window → Locations (Control+L; Alt+L on Windows or Linux) opens the Locations window, where you can add and name markers.
 2. You can also add a marker from the ruler's right-click menu at the playhead, and rename it by double-clicking it.
 
 > **Listen:** Play from one marker to the next. Each section should feel like one idea, and the jump into the next should feel like a change.

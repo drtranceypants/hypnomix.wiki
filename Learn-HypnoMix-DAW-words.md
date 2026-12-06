@@ -50,7 +50,7 @@ Answer: One lane that holds one sound. A track holds one source, such as a vocal
 
 ## A tour of HypnoMix Studio's screen
 
-HypnoMix Studio has two main windows: the **Editor** (the timeline, with tracks top to bottom) and the **Mixer** (Alt+M switches between them). A song is a \*session\*: a folder with the session file and every recording.
+HypnoMix Studio has two main windows: the **Editor** (the timeline, with tracks top to bottom) and the **Mixer** (Control+M switches between them; Alt+M on Windows or Linux). A song is a \*session\*: a folder with the session file and every recording.
 
 - **Region**: a piece of recording on a track.
 - **Bus**: a track with no recordings of its own, that other tracks feed: used for groups and effects.
@@ -60,7 +60,7 @@ HypnoMix Studio has two main windows: the **Editor** (the timeline, with tracks 
 
 1. Start HypnoMix Studio, choose your audio interface in the Audio/MIDI Setup window, and make a new session.
 2. Track → Add Track, Bus or VCA… adds tracks.
-3. Alt+M shows the Mixer; Alt+E goes back to the Editor.
+3. Control+M shows the Mixer; press it again to go back to the Editor (Alt+M on Windows or Linux).
 
 ## Where the sound goes
 

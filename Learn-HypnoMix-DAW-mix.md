@@ -30,7 +30,7 @@ Set the level into a plug-in with the track's **clip gain** or a trim control, n
 
 **In HypnoMix Studio**
 
-1. Use the **trim** knob at the top of each mixer strip (Alt+M for the Mixer) to set the level going into the plug-ins.
+1. Use the **trim** knob at the top of each mixer strip (Control+M for the Mixer) to set the level going into the plug-ins.
 2. Watch each strip's peak display while the loudest part plays, and keep the master fader at 0 dB.
 
 > **Listen:** Turn each plug-in on and off and check the level does not jump. Then play the loudest part of the song and look at the master's peak: it should sit near -6 dBFS with no red.
@@ -83,7 +83,7 @@ Leave the master fader at 0 and keep the master's peaks around -6 dB: if it's ho
 
 **In HypnoMix Studio**
 
-1. The faders and pan are in the Mixer window (Alt+M).
+1. The faders and pan are in the Mixer window (Control+M).
 
 **Common mistakes**
 
@@ -139,7 +139,7 @@ Start with the most important part. In most songs that is the lead vocal, or the
 
 **In HypnoMix Studio**
 
-1. Open the Mixer (Alt+M), pull every fader down and bring them up one at a time, with plug-ins bypassed.
+1. Open the Mixer (Control+M), pull every fader down and bring them up one at a time, with plug-ins bypassed.
 2. For the mono check, use a mono-sum tool on the master bus, or your monitor's mono switch if you have one.
 
 > **Listen:** Play the chorus quietly. You should hear every part you care about and the main one clearly. If a part only shows when you turn the volume up, raise it a little.
@@ -202,7 +202,7 @@ Reverb makes things sound wide, but it is not the same as width. Real width come
 
 **In HypnoMix Studio**
 
-1. The pan control is in each strip of the Mixer (Alt+M), below the plug-in box.
+1. The pan control is in each strip of the Mixer (Control+M), below the plug-in box.
 2. Drag it left or right to place the sound.
 
 > **Listen:** Close your eyes and picture where each part sits. You should be able to point to each one, and the middle should still feel clear. Then check in mono: nothing should vanish.
@@ -1898,7 +1898,7 @@ When you switch the bus compressor on and off, match the level first. Turn the m
 
 **In HypnoMix Studio**
 
-1. In the Mixer (Alt+M), find the **Master** strip's plug-in box and add **ACE Compressor**; ratio 2:1, threshold for 1-2 dB of reduction.
+1. In the Mixer (Control+M), find the **Master** strip's plug-in box and add **ACE Compressor**; ratio 2:1, threshold for 1-2 dB of reduction.
 
 > **Listen:** Switch the bus compressor in and out with the makeup gain set so the loudness is the same. It should feel a bit more together, not louder or squashed. If you can't hear a difference, leave it out.
 
