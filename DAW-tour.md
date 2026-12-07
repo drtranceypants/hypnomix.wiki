@@ -8,7 +8,7 @@ A DAW has a lot of buttons, and a manual is hard to follow while you look at the
 
 ## It is optional
 
-- The first time the DAW opens, a small card at the bottom left offers **Show me around** or **Not now**. It does not take the keyboard from what you are doing, and once you answer it never comes back. Both answers are remembered, in your browser and in the app.
+- The first time the DAW opens, a small card at the bottom right (clear of the Library) offers **Show me around** or **Not now**. It does not take the keyboard from what you are doing, pressing **Escape** or **Not now** dismisses it, and once you answer it never comes back. Both answers are remembered, in your browser and in the app.
 - The **Tour** button in the top bar opens the list of tours at any time. In a narrow window the top bar scrolls sideways and the button may be out of sight: press `?` on the keyboard, and choose **Take a tour** in the shortcuts list. The **Teacher** tab has a card, **Take the tour inside HypnoMix Studio**, that opens the same list; it shows only where the DAW view is available.
 - Each card has **Back**, **Next** and **Skip this tour**, and says "Step 3 of 9". **Escape** ends the tour. What you finished is remembered (a tour ended on its last step counts as finished), and so is the step you left a tour at: the list offers **Continue**. If you reload the page in the middle of a tour, it carries on where it was.
 

@@ -22,8 +22,9 @@ Every audio track you can hear (not muted, not under a muted folder) is rendered
 | Chords (12-note chroma of the instruments) | Whether two sections share the same progression |
 | The vocal's syllable rhythm (16th-note grid) | Whether two sections share the same lyric phrasing, so a Verse and a Chorus over the same chords stay apart |
 | Where many regions start on the same bar, and where the singing starts or stops | Likely section boundaries |
+| Your session's timeline markers | Section boundaries and the names given to those scenes |
 
-Sections that repeat (Chorus 1, Chorus 2, …) become **one** scene. Each scene is named from where it falls and how it sounds: **Intro**, **Verse 1**, **Pre-Chorus**, **Chorus**, **Post-Chorus**, **Bridge**, **Outro**, with its length in bars, for example **Chorus (8b)**. A section that repeats with a different ending gets its own scene (**Chorus (End)**). Up to 12 scenes are made.
+Sections that repeat (Chorus 1, Chorus 2, …) become **one** scene. When your song has timeline markers (such as **Intro**, **Build**, **Drop**, **Breakdown**, or **Guitar Solo**), Auto Scenes uses those marker names to label the matching scenes (system markers like session range, Loop, and Punch are ignored, and repeated names across distinct sections are numbered cleanly). Any section without a marker is named from where it falls and how it sounds: **Intro**, **Verse 1**, **Pre-Chorus**, **Chorus**, **Post-Chorus**, **Bridge**, **Outro**, with its length in bars, for example **Chorus (8b)**. A section that repeats with a different ending gets its own scene (**Chorus (End)**). Up to 12 scenes are made.
 
 A track named like a vocal (Vox, Lead, Harmony, BGV, Choir…) counts as the singing, unless it plays through the whole song (a pad or drone with a vocal name) or its name says it is an instrument (Strings inside a Vocals folder stays an instrument).
 

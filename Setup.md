@@ -25,6 +25,8 @@ Everything below works with the DAW you have.
 
 **New to HypnoMix, or to audio?** Choose your DAW in the app's guided setup and turn on [teacher mode](Teacher): a tour of HypnoMix and its devices in your DAW, a 101 crash course from an empty song to a master, or the complete course from what sound is to releasing a song. The app's Wiki then shows your DAW's pages first.
 
+**First launch in HypnoMix Studio:** the guided setup starts as a non-blocking corner prompt instead of covering the workspace, so Studio and its dialogs stay usable right away. Click **Start setup** (or open **Help → Guided Setup Wizard…** any time) for the full walkthrough; press **Escape**, click **×**, or click outside the box to close it, and if a Studio dialog opens while setup is open, setup steps aside automatically.
+
 ## 2 · How you drive it
 
 | way | you need | cost | good for | read |
