@@ -1,6 +1,6 @@
 # Command reference
 
-*all 130 commands, by group, in one line each*
+*all 131 commands, by group, in one line each*
 
 Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full options and examples. Commands that change a Live set or a REAPER project always write a new one next to the original.
 
@@ -78,6 +78,7 @@ Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full optio
 | command | what it does |
 | --- | --- |
 | `reaper` | talk to the REAPER that is open: start the bridge, tracks, installed plug-ins, parameters, mixer snapshots, loop takes and one-change A/Bs, diagnose, probes, the A/B review panel, the Align panel |
+| `logic` | beta: read the open .logicx project live (tracks, fader, pan, mute, inserts, tempo, markers) beside the saved file, disagreements flagged; make small approved fader, pan and mute moves, each read back (State A / B / C); needs the separately built logic-pro-mcp server and macOS permissions |
 | `preflight` | sanity of the files before any work: mixed sample rates or bit depths, stems of different length, duplicates, fake stereo, silent or clipped files, lossy sources, missing files, names that will not travel; report first |
 | `project` | look inside a REAPER, HypnoMix Studio or Live project (tracks, folders, items, takes, plug-ins, automation) and render its tracks |
 | `import` | import a project from another DAW into a NEW HypnoMix Studio session: .als, .logicx, .dawproject, .rpp, .mid (MPE kept), or .ptx and .aaf (with the HypnoMix Studio add-on, Apple-silicon Macs only so far); audio copied in, the project only read, what was left out listed; --stems DIR adds Live audio exports for MPE tracks (every MPE track also gets a muted plain copy) |

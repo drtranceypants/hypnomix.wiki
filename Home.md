@@ -1,6 +1,6 @@
 # HypnoMix wiki
 
-This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 166 pages, in the site's order, each with the start of what it says.
+This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 167 pages, in the site's order, each with the start of what it says.
 
 ## Start here
 
@@ -201,6 +201,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 - [Workshop: the developer and agent reference](Create-doc): The Workshop tools make new material (parts, textures, spaces) for a song, from the song's own facts. This page is for people who change the code and for agents that drive it.
 - [Lessons: the mistakes behind the rules](Lessons): HypnoMix was built while mixing real songs with an AI agent, and most of its rules exist because something went wrong once. If you are an agent, read this as a list of traps you will walk into too. Each entry: what happened, why, and what to do instead. Where the tools now enforce the lesson, it says so.
 - [Learn my style: the library scan](Library): hypnomix taste --library is the first-run scan of everything you have made in Ableton Live. It studies your sets and the finished bounces next to them, describes how you mix (YOUR STYLE), and lists a few measured, gentle suggestions (WHERE YOU COULD IMPROVE).
+- [The open .logicx project: live readback and small moves (beta)](Logic): hypnomix logic reads the project that is open in the DAW whose projects are .logicx packages (a commercial DAW for Mac), live, and makes small approved mixer moves in it. It is a beta: built and unit-tested, with the limits below.
 - [Mastering with HypnoMix](Mastering): hypnomix master turns a finished stereo mix into a release master with free DSP written in this repo. The classic chain (sub clean-up, optional reference tone match, glue, mono low end, width, warmth, limiter to a loudness target, codec-safe ceiling, top and tail) is described in hypnomix master -h.
 - [Rendering through your plug-ins](Plugins-doc): hypnomix plugrender plays the tracks of a saved Live set through their real plug-in chains, offline and faster than real time, without opening Live. Each VST3 and Audio Unit plug-in on a track is loaded with the settings Live saved in the set, the track's audio runs through the chain in order, then through its fader and pan.
 - [Roadmap](Roadmap): What is built, what comes next in order, what comes later, and what is not planned. The aim stays the same: help an independent artist get from recordings to a release quickly, with free tools, and with the person deciding every change.
@@ -212,7 +213,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 - [What it takes off your plate](Chores): What stays yours: the playing, the sounds, the effects, the arrangement and every taste call. HypnoMix asks before anything that changes how the song feels, shows what is deliberate (your automation, your long reverb tail) on every review so nobody "fixes" it, and never overwrites a file.
 - [What it can do](Features): Every HypnoMix command, grouped the way you'll use them: the first pass, clean-up in the set, vocals and recordings, tempo and feel, the engineer and the release, making new parts and textures, measuring, and working inside Live.
 - [What's next](Next): What comes next is opening everything the newest release added in real DAWs and on real songs. After that: colour for HypnoMix Studio, checking Windows parity on Windows, a private access token for shared computers, then readers for more DAWs.
-- [Command reference](Commands): All 130 HypnoMix commands, by group, in one line each.
+- [Command reference](Commands): All 131 HypnoMix commands, by group, in one line each.
 - [Glossary](Glossary): Every word the lessons teach, A to Z, with the lesson that explains it. In the app, the Teacher tab has the same list with a filter.
 
 ## FAQ

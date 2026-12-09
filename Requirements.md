@@ -2,7 +2,7 @@
 
 *free tools, plus the DAW you already use*
 
-**With the installer** ([download page](https://hypnomix.bradfieldenterprises.org/download/)) you need only a Mac running macOS 12 or newer, or a Windows 10/11 PC (64-bit), plus Live for the Live features: Python and ffmpeg come inside it. The table is for the source install. The app's [Teacher](Teacher) tab, the free course in your own DAW, needs nothing more than the app, and no AI.
+**With the installer** ([download page](https://hypnomix.bradfieldenterprises.org/download/)) you need only a Mac (Apple silicon or Intel) running macOS 12 Monterey (including 12.7.6) or newer, or a Windows 10/11 PC (64-bit), plus Live for the Live features: Python and ffmpeg come inside it. The table is for the source install. The app's [Teacher](Teacher) tab, the free course in your own DAW, needs nothing more than the app, and no AI.
 
 | app | needed for | get it |
 | --- | --- | --- |

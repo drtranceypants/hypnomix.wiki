@@ -227,6 +227,7 @@
 - [Workshop: the developer and agent reference](Create-doc)
 - [Lessons: the mistakes behind the rules](Lessons)
 - [Learn my style: the library scan](Library)
+- [The open .logicx project: live readback and small moves (beta)](Logic)
 - [Mastering with HypnoMix](Mastering)
 - [Rendering through your plug-ins](Plugins-doc)
 - [Roadmap](Roadmap)

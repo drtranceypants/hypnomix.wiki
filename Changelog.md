@@ -5,6 +5,50 @@
 All notable changes to HypnoMix are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the version numbers follow [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-12-08
+
+Brings a clean-room Eurorack **HypnoMix Modular Rack**, photorealistic studio hardware craft + **P31 Phosphor CRT**
+metering across Studio synth/FX cards and **DJ Mode**, live `.logicx` DAW readback/control (beta), and **Intel macOS
+12.7.6 (Monterey)** WKWebView compatibility.
+
+### Added
+
+- **HypnoMix Modular Rack** (`Studio → Modular` / `⌘8`, `Create → Open Modular Rack…`, and `Workshop → Open Modular Rack →`):
+  a self-contained clean-room Eurorack modular synthesizer (`daw/js/modular_audio.js`, `daw/js/modular_cables.js`,
+  `daw/js/modular_rack.js`, `daw/css/modular_rack.css`) with 22-node Verlet physics braided patch cables (color-coded
+  live signal-flow pulses for audio/CV/gate, drag jack-to-jack, right-click or double-click unplug, 50-step undo/redo),
+  10 core modules arranged in a compact proportional 20-track Eurorack grid (Unison VCO + Sub + FM, LFO, ADSR Envelope,
+  24dB/12dB Filter with live frequency response curve, Analog Drum Synth, Ping-Pong Tape Delay, Chamber Reverb, 4-Ch
+  Mixer, P31 Phosphor CRT Monitor with Scope/FFT/VU, and a full-width horizontal 16-step Sequencer going left-to-right),
+  native MIDI/tempo/preset wiring, 5 built-in presets, and JSON preset import/export.
+- **Photorealistic Hardware Craft & P31 CRT Metering** (`daw/js/crt_meters.js`, `daw/css/hardware_craft.css`,
+  `daw/assets/hw/*.webp` — 9 original clean-room WebP sprites totaling 79.6 KB): upgrades Studio's synth and FX device
+  cards with brushed anodized aluminum faceplates, oiled walnut accent cheeks, rotating CNC knurled knobs, 3.5mm patch
+  jack badges, jeweled amber pilot lamps, and live P31 green phosphor CRT scope/FFT/VU widgets while preserving
+  `--ui-scale` (70%–130% zoom) and zero-clipping layout invariants across all themes.
+- **DJ Mode Hardware Console** (`daw/js/dj_hardware.js`, `daw/css/dj_hardware.css`): upgrades DJ Mode with brushed
+  aluminum & walnut deck/mixer faceplates, dual machined jog wheels with live illuminated platter rings, backlit
+  Play/Cue/Sync and 4× Hot-Cue pads per deck, CNC knurled EQ/filter/FX knobs, machined channel faders and crossfader,
+  and warm LED + P31 CRT stereo metering.
+- `hypnomix logic status | read | set` (beta): a live link to the project open in the DAW whose projects are `.logicx`
+  packages. `read` lists tracks (fader in dB, pan, mute, solo), tempo and markers, optionally each track's inserts and
+  the readable stock plug-in parameters, beside HypnoMix's own read of the saved package, with every disagreement
+  flagged. `set` makes one fader, pan or mute move: previewed, approved, written, read back, and reported as State A
+  (written and read back), B (not verified) or C (failed); a fader move is at most 3 dB and a pan move 0.25 per run, the
+  value before is re-checked, nothing is saved, and each run prints the command that puts it back. It runs the
+  logic-pro-mcp server (MIT, built separately, not shipped) and needs Accessibility and Automation permissions. dB use
+  the DAW's fader law measured step by step on a live project; pan reads as the DAW shows it (C at centre); live
+  tracks pair with the saved file by position when names repeat, with internal objects listed apart. Operations that
+  can fall back to keystrokes (mute) are refused unless the DAW is the app in front, and HypnoMix never brings it
+  forward or saves. Checked live: fader and pan moves written, read back and put back; see [`docs/LOGIC.md`](Logic).
+- Roadmap: live control for that DAW is in progress (beta), and a new later entry for a pattern-based DAW driven
+  through the flstudio-mcp controller script.
+- Intel macOS 12.7.6 (Monterey) compatibility: replaced Studio JS RegExp lookbehinds that failed to parse in macOS 12's
+  system WKWebView (Safari 15.6.1), precomputed `--glass-pop` theme tokens, added Safari 15.6.1 fallbacks for every
+  `color-mix()` rule, `-webkit-backdrop-filter` prefixes on modal overlays, and `@supports not (container-type: inline-size)`
+  responsive layout fallbacks. Added `packaging/mac/check_minos.py` to `packaging/mac/build_dmg.sh` so Mac installers fail
+  the build if any Mach-O exceeds `minos 12.0` or lacks the target architecture slice.
+
 ## [1.1.1] - 2026-12-07
 
 Fixes the four known issues from 1.1.0, makes clip launching feel instant, and polishes how Studio looks, feels and
