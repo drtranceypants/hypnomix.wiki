@@ -40,7 +40,7 @@
 | Ableton Live | Max for Live audio effect (`HypnoMix Entrancer.amxd`) | Verified in Live 12 (2026-11-30). `hypnomix entrancerdevice` builds and installs into Live's User Library. Exposes 13 controls (Filter, Reverb, Delay Mode/Div/Mix, Washout, Drop, Phaser, Width, Pump, Warmth, Mix, Keep Lows); Trance Amount (1.0), Filter Resonance (0.25), Filter Drift (0), base Reverb Size (0.7), and base Delay Feedback (0.45) are fixed internals to keep the Live bar compact. |
 | REAPER | JSFX (`hypnomix_entrancer.jsfx`) | Verified in REAPER 7.86 (2026-11-30). `hypnomix reaper probes install` (or **Setup → Extras**) copies it into REAPER's `Effects/hypnomix/` folder. The REAPER build is a smaller twin, not a port: a 2-pole DJ filter, a 4-comb reverb (not the 8-line Hall, Plate and Shimmer reverb), 3 delay modes and 3 divisions, one phaser, width, pump and warmth; no isolator, kills or distortion, and its defaults and ranges differ. Its reverb is scaled so it never adds gain at any size, and its output has a soft ceiling: untouched below -1 dBFS, then a smooth knee that never passes 0 dBFS. Bar lengths follow the project's time signature. |
 
-All real-time ports use 20 ms one-pole parameter smoothing to prevent zipper noise and flush denormals out of the reverb and delay tails.
+All real-time ports use 20 ms one-pole parameter smoothing to prevent zipper noise and flush denormals out of the reverb and delay tails. In HypnoMix Studio the Entrancer sounds the same at any audio buffer size.
 
 ---
 

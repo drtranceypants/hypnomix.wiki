@@ -23,8 +23,22 @@ numpy, scipy (BSD) · soundfile (BSD) · sounddevice (MIT) · pyloudnorm (MIT) �
 matplotlib (PSF-based) · python-osc (Unlicense) · noisereduce (MIT).
 
 Optional extras install separately and keep their own licences: matchering (GPL-3.0),
-audio-separator (MIT), basic-pitch (Apache-2.0),
-pedalboard (GPL-3.0; the `plugins` extra, used by `hypnomix plugrender` to host VST3 and AU plug-ins).
+audio-separator / BS-RoFormer (MIT; optional `ml` extra for vocal/instrumental and stem separation, alongside Demucs, MIT, when used for 4-/6-stem separation),
+basic-pitch (Apache-2.0; Spotify Audio Intelligence Lab, optional `ml` extra for audio-to-MIDI transcription),
+pedalboard (GPL-3.0; Spotify Audio Intelligence Lab, optional `plugins` extra used by `hypnomix plugrender` to host VST3 and AU plug-ins).
+
+External and companion open-source audio tools and standards supported by HypnoMix (installed separately by the user or bundled in the Studio engine kit under their own licences):
+- [Rubber Band Library](https://breakfastquay.com/rubberband/) (GPL-2.0 or later) — time-stretching and pitch-shifting (`tune`, `vocalign`, warp rendering)
+- [sfizz](https://sfz.tools/sfizz/) (BSD-2-Clause) — SFZ instrument sampler (`sfizz.lv2` in the Studio engine kit)
+- [Dragonfly Reverb](https://michaelwillis.github.io/dragonfly-reverb/) (GPL-3.0) — open-source Hall, Room, Plate and Early Reflections reverb suite
+- [Ableton Link](https://ableton.github.io/link/) (GPL-2.0 or later) — local network tempo, beat and phase sync
+- [CLAP](https://github.com/free-audio/clap) (MIT) — open audio plug-in standard
+
+## Embedded HypnoJam: Magenta RealTime 3 & Apple MLX (optional Apple Silicon sidecar)
+HypnoMix Studio's embedded **HypnoJam** live accompaniment mode (`hypnomix/app/daw_hypnojam.py`) talks over local loopback HTTP to an optional local sidecar (`hypnomix-mrt3d`, kept outside this MIT repository) that runs open-weights **Magenta RealTime 3 (MRT3)** locally on Apple Silicon:
+- **Magenta RealTime 3 (MRT3)** by the Google DeepMind Magenta Team — code under the **Apache License 2.0**, open model weights under **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. Model card, code, and paper: https://magenta.withgoogle.com/mrt3 · https://github.com/magenta/magenta-realtime · https://arxiv.org/abs/2508.04651.
+- **Apple MLX** by Apple ML Research (`ml-explore`) — **MIT licence**, local Apple Silicon array/inference runtime: https://github.com/ml-explore/mlx.
+- Neither the MRT3 model weights nor the MLX binary are checked into this repository; HypnoMix itself stays **MIT** and only supervises a locally installed sidecar when the person opens HypnoJam.
 
 ## In the installers (packaging/)
 The Mac .dmg and Windows setup .exe also carry, unchanged, each under its own licence:
@@ -41,27 +55,30 @@ The Mac .dmg and Windows setup .exe also carry, unchanged, each under its own li
 - DejaVu fonts (Bitstream Vera licence, with DejaVu's additions in the public domain), shipped in matplotlib's `mpl-data`
 - pip (MIT), so Setup's extras install with the app's own Python
 
-## HypnoMix Studio: built on Ardour (the add-on; engine 0.4.0, Apple-silicon Macs only)
+## HypnoMix Studio: built on Ardour (DAW installer & Standalone add-on)
 HypnoMix Studio is HypnoMix's own DAW, built on **Ardour** (https://ardour.org), a free open-source DAW under the GNU General
-Public License. This is the notice of that origin and of its licence. HypnoMix Studio is an add-on to the one HypnoMix app,
-not a second download: its engine is published as an archive of its own and added from Setup on a click. The engine is a
-separate program, a rebranded fork of Ardour, under the **GNU General Public License, version 2 or later** (plus the
-licences of the libraries in its kit, GPL and LGPL ones among them). HypnoMix itself stays **MIT**.
+Public License. This is the notice of that origin and of its licence. HypnoMix ships two separate installers per platform:
+**HypnoMix** (which bundles the verified engine kit inside the app alongside its `COPYING` and `SOURCE.txt` so Studio opens
+immediately) and **HypnoMix Standalone** (pure MIT, with no engine bundled — Studio remains available on demand from Setup).
+The engine is a separate program, a rebranded fork of Ardour, under the **GNU General Public License, version 2 or later**
+(plus the licences of the libraries in its kit, GPL and LGPL ones among them). HypnoMix itself stays **MIT**.
 
 - It is a program of its own, started by the app as a separate process and spoken to over a local connection (MCP over
   HTTP on this computer, loopback only). HypnoMix contains none of the engine's code and none of its libraries, and
-  nothing of HypnoMix is linked into it. The installer does not carry it. `hypnomix/app/engine_addon.py` fetches it
-  (https, a size limit and a deadline, only from the address and with the SHA-256 in the manifest shipped inside the app,
-  checked before anything is unpacked), unpacks it safely and puts it under `engine/<version>/` in HypnoMix's own folder (`~/.hypnomix` unless `HYPNOMIX_HOME` says otherwise);
-  `hypnomix/app/daw.py` only starts, watches and stops it.
+  nothing of HypnoMix is linked into it. The Standalone installer does not carry it; the DAW installer bundles the verified
+  kit as a separate program alongside `COPYING` and `SOURCE.txt`. `hypnomix/app/engine_addon.py` fetches it on demand in
+  Standalone installs (https, a size limit and a deadline, only from the address and with the SHA-256 in the manifest shipped
+  inside the app, checked before anything is unpacked), unpacks it safely and puts it under `engine/<version>/` in HypnoMix's
+  own folder (`~/.hypnomix` unless `HYPNOMIX_HOME` says otherwise); `hypnomix/app/daw.py` only starts, watches and stops it.
 - The kit is built in the engine's own source tree (`tools/osx_build --hypnomix`, which writes `HypnomixEngine`).
-  `packaging/mac/build_engine_archive.sh` refuses to package it unless the kit carries its licence text (`COPYING`) and a
-  source notice (`SOURCE.txt`), and refuses a kit with the builder's home path or login name inside it; the app checks the
-  licence text and the source notice again on what it downloaded, and does not put the engine in place without them.
+  `packaging/mac/build_engine_archive.sh` and `packaging/fetch_engine_kit.py` refuse to package or bundle a kit unless it
+  carries its licence text (`COPYING`) and a source notice (`SOURCE.txt`), and refuse a kit with the builder's home path or
+  login name inside it; the app checks the licence text and the source notice again on what it downloaded, and does not put
+  the engine in place without them.
 - **Source:** the engine's source is public at https://github.com/drtranceypants/hypnomix-daw (GNU General Public
-  License, version 2 or later). The archive, engine 0.4.0, is on the HypnoMix release page for Apple-silicon Macs
-  (`mac-arm64`) only; there is no engine for Intel Macs, Windows or Linux yet. Its `SOURCE.txt` says where the exact
-  source of that build is.
+  License, version 2 or later). The archives — engine 0.5.2 for Apple-silicon Macs (`mac-arm64`) and 0.5.1 beta for Intel Macs
+  (`mac-intel`) and Windows (`windows-x64`) — are on the HypnoMix release page; there is no engine for Linux yet. Each
+  archive's `SOURCE.txt` says where the exact source of that build is.
 - Not checked yet, and said so in the docs: playback and recording through a real sound card, real MPE controllers, signing and
   notarising the engine, and Intel Macs.
 
