@@ -66,6 +66,10 @@ Both run on your computer only. Nothing about your songs is sent anywhere unless
 
 For a Live set, REAPER project or HypnoMix Studio session, the first pass also lists the plug-ins you have, saves that list in your preferences (`hypnomix plugins --save`: the one thing it writes outside the scan folder) and then, for each track and for Main, works out what could still help. The Review page shows it in a collapsed **Plug-ins to consider** section after the findings. It only advises: HypnoMix never writes a plug-in of someone else's into your set. For each job it names what you already have first (paid ones included), then your DAW's own device, then a free item from the Store when you have nothing for it, with a button to the Store tab. A folder of recordings skips this step. For a Live set (**Live devices**), a REAPER project (**REAPER plug-ins**), or a HypnoMix Studio session (**HypnoMix Studio plug-ins**), the advice also counts the HypnoMix devices the first pass puts into a new copy on every track and Main (only when that copy was really written).
 
+## Recommended plug-ins (HypnoMix's own)
+
+For a Live set or REAPER project, the review also shows a checklist of HypnoMix's own plug-ins, one card per track with Main last: a de-esser on a vocal, a light compressor, a Saturator at a low drive where the scan finds a thin or dull sound, a Utility where it finds a phase or width problem, and a limiter on Main. Each has a tick and one plain line about why, and everything starts ticked. **Tick all** / **Untick all** switches every box, and your choice is kept for that scan. It is advice only: **Write N plug-ins to the handoff list** saves the ticked list as `PLUGINS-TO-ADD.md` and `plugins-to-add.json` in the scan's handoff folder, and nothing is added to your Live set or REAPER project. In HypnoMix Studio the same list can be applied for you after a Quick Mix & Master scan.
+
 ## The screens
 
 [![Songs screen: choose a Live set or a folder, an optional bounce, and Start the first pass](https://hypnomix.bradfieldenterprises.org/wiki/assets/songs.jpg)](https://hypnomix.bradfieldenterprises.org/wiki/assets/songs.jpg)

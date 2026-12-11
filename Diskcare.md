@@ -14,7 +14,7 @@ On a Mac it sends a notification only when the news is worth hearing: it freed m
 
 | what | when |
 | --- | --- |
-| **Render cache** (`~/.hypnomix/cache/render`) | unused for 7 days (1 day when the disk is nearly full). Each render also keeps the cache under 2 GB, removing the least recently used clips first (set `HYPNOMIX_RENDER_CACHE_MB` to change the cap, or `HYPNOMIX_NO_CACHE=1` to turn the cache off). The pitch cache only when the disk is nearly full. |
+| **Render cache** (`~/.hypnomix/cache/render`) | unused for 7 days (1 day when the disk is nearly full). Each render also keeps the cache under 6 GB (2 GB when the disk has under 24 GB free), removing the least recently used clips first (set `HYPNOMIX_RENDER_CACHE_MB` to change the cap, or `HYPNOMIX_NO_CACHE=1` to turn the cache off). The pitch cache only when the disk is nearly full. |
 | **Audio in old scans**: A/B clips and renders | once the whole scan has been untouched for 14 days. The findings, your decisions and the reports stay, so the review still opens; **Make A/B clips** builds the clips again. |
 | **Audio in hypnomix-out** | unused for 14 days |
 | **HypnoMix's own temporary folders** (`hypnomix-render-…`, `hypnomix-work-…`, in `~/.hypnomix/cache/tmp` and the system temp folder) | untouched for 1 day. A command that needs a scratch copy of your tracks (`devices`, `duck`, `cliplevel`, `tidy`, `alignset`) removes its folder when it ends, even after an error or Ctrl-C, so these are only what a crash, a power cut or a forced quit left. Only folders with these names are cleaned. |
