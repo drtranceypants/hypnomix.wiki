@@ -6,6 +6,10 @@
 
 The **Store** tab in the app is a short, checked list of free plug-ins and sounds, each downloaded from its publisher's own page or GitHub releases. Search it, filter it by kind (effect, instrument, synth, drum kit, sample pack, SFZ instrument), format (VST3, AU, CLAP, LV2, VST, SFZ, WAV, FLAC) and licence, (the counts beside each plug-in type follow the other filters and the search, so they say how many each type would show), open an item's **Details** to read its licence and see exactly where it comes from, then press **Install**. In the DAW view, the browser's **Store** place opens it too.
 
+## Made by HypnoMix
+
+At the top of the Store in HypnoMix Studio, a **Made by HypnoMix** section shows our own plug-ins, the nine Hypno Suite effects and instruments. They are free and come with HypnoMix, so their cards have no download button: each says **Included with HypnoMix**, and **Open in Setup → Extras** opens the Guided Setup straight on its Extras step, where optional parts are installed. Each card shows the first sentence of what the plug-in does. The Store's plug-in type filter applies to this section as well (pick Synth and only first-party synths stay). The Store's search covers them too (try a plug-in name, "guitar" or "VST3"), and the section hides itself when nothing in it matches. They are not counted among the free plug-ins from other makers below.
+
 ## What is new
 
 - **More items**: the Store now lists 69 (24 effects, 12 synths, 6 instruments, 13 SFZ instruments, 13 drum kits and 1 sample pack; 68 open source and 1 freeware). The additions are instruments that play per-note expression, small free percussion sets, and gap-filling effects: an equaliser, a compressor, a mastering chain, noise reduction and a pitch shifter.
