@@ -219,7 +219,7 @@
 
 <details><summary><b>Docs</b></summary>
 
-- [HypnoMix (README)](README)
+- [HypnoDAW & HypnoMix (README)](README)
 - [The HypnoMix guide](Guide)
 - [Contributing: bug reports, ideas, and building with your AI agent](Contributing)
 - [Third-party code](Third-party)

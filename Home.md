@@ -193,7 +193,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 
 ## Docs
 
-- [HypnoMix (README)](README): A free, open-source mixing and mastering assistant for Mac and Windows. Work in its own built-in DAW, or use it as plug-ins inside Ableton Live and REAPER.
+- [HypnoDAW & HypnoMix (README)](README): HypnoDAW is a free, open-source desktop DAW for Mac and Windows with HypnoMix — our AI mixing and mastering suite — built in. Or use HypnoMix standalone with Ableton Live, REAPER, Logic Pro, and GarageBand.
 - [The HypnoMix guide](Guide): How to get from a recording to a released song, the craft behind each step, and which command does it. Read it top to bottom once; after that, jump to the section you need.
 - [Contributing: bug reports, ideas, and building with your AI agent](Contributing): HypnoMix gets better when musicians who use it send back what broke, what was confusing and what they wish it did. You don't need to be a programmer. If you use an AI coding agent (Claude Code, Codex, Cursor, Aider, OpenCode or another), it can do the programming with you while you test on your own songs.
 - [Third-party code](Third-party): hypnomix/remote_script/AbletonOSC is AbletonOSC by its contributors, MIT licence (its copyright notice and licence are in its LICENSE.md, which stays with it). It includes python-osc (Unlicense).
