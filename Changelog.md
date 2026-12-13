@@ -7,13 +7,113 @@ and the version numbers follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-13
+
+`2.0.0` is a major milestone release adding a full Song Remixer (Remix Mode), Universal Right-Click "Ask AI About Selection", File Menu `Open Recent` & `Autosaved & Recovery Sessions` (macOS native + in-app), Mixer Console Instant Role Filter Pills, HypnoBass Dubstep Mode + Push 3 Remote Controls, The Hypnotizer DJ Dubstep Audio FX, Polyrhythmic Step Sequencer, Loudness-Matched Reference Track A/B Deck, Master Analyzer & Loudness Studio, Chromatic Tuner & Signal Generator, Delay & Reverb BPM Calculator, Arrangement Sections Track, VCA Faders & Gain Staging, MIDI Humanize & Strum, Mix Notes, Track Freeze Manager, Strip Silence, Streaming Loudness & File-Size Preview Export, 13-theme WCAG contrast polish, uniform button corners across every DAW layout, and a broader real-browser CI suite (continuing to bundle **Engine `0.6.0`**).
+
+### Added
+- **Bon Iver Workshop Presets & Live Clip/Loop → 16-Pad Push 3 Sampler Instrument (`hypnomix/create/pad_sampler.py`, `slice_midi.js`, `looper_view.js`):** right-click any audio clip or click **Slice → Pads** in the Live Looper to slice audio into a record-armed 16-pad `HypnoMix Sampler` track (`C1–D#2`) with 6 signature sampler flavors (*OP-1 Varispeed, Messina Pads, Cavern Delay, Broken Tape, Micro-Stutter, Clean Chops*) and instant Push 3 pad mode; added 6 Bon Iver Workshop presets across `chop`, `degrade`, and `granulate`.
+- **191+ Track Arrange Viewport-Capped Scroll & Chord-Aware Harmonic-Gravity Vocal Tuning:** capped Arrange View's lane canvas backing store to the visible viewport (`~8 MB` vs `~278 MB` on 191-track Retina sessions) with `content-visibility: auto` headers for silky 60fps vertical scrolling; upgraded Tune & Align with chord-tone harmonic gravity, half-step collision guards, and plain-English review callouts.
+- **File Menu `Open Recent` & `Autosaved & Recovery Sessions` (macOS Native + In-App) & Crash-Safe Session Sync:** added live-updating `Open Recent` and `Autosaved & Recovery Sessions` menus to both the native macOS `File` menu bar (`Hypnomix.swift`) and the in-app `File ▾` dropdown, scanning `~/Music/HypnoMix/` and `daw.json` for recent sets, `.pending` crash-recovery files, `.ardour.bak`/`.autosave.ardour` autosaves, and snapshots with 12-hour timestamps and safe non-destructive restore (`POST /api/daw/recovery-restore`); `session_save_as` and snapshot switches now immediately persist `last` & `recent` in `daw.json`; added a `track_add_send` MIDI↔Audio media-type guard to prevent engine crashes.
+- **Mixer Console Instant Role Filter Pills & Arrange Clear-Filter Pill:** added compact 1-click `All | Vox | Drums | Bass | Gtr | Keys | Bus` filter pills in the Mixer toolbar (and `⇧⌘P` Command Palette) with an automatic Arrange active-filter clear badge (`Filter: Vox ×`) and automatic reset on session switch.
+- **Export Dialog Live Output Size Preview (`⇧⌘R`):** displays live estimated output size across WAV/FLAC/MP3, mono/stereo, sample rate, bit depth, tail seconds, and multi-track stem counts.
+- **Idle CPU & Battery Optimization:** eliminated idle 60fps `requestAnimationFrame` loops in Chromatic Tuner and Master Analyzer when stopped/inactive (waking cleanly on `meter-frame`, transport, resize, and theme changes) and RAF-coalesced Gain Staging repaints.
+- **HypnoBass Dubstep Mode & Native Push 3 Remote Controls:** added 27 Dubstep Mode parameters (`120` total, 100% backwards-compatible) with 7 bass modes (*Brostep Growl, Trench Riddim, Tearout Gun, Colour Bass, Neuro Reese, Deep 140, Live Morph*), beat-quantized Feel Lock, 10 MSEG wobble curves, multiband distortion, Hilbert Bode frequency shifter, Riddim Room & Crystal Colour Bass resonator, MIDI Auto-Express for standard non-MPE tracks, 6-bank `CLAP_EXT_REMOTE_CONTROLS` Push 3 mapping, a 2-tab flagship UI (`DUBSTEP / PUSH 3` | `FULL SYNTH`), `177` synth presets, and `25` DJ FX chains.
+- **The Hypnotizer DJ Dubstep Audio FX (Cross-Version Parity):** added 7 parameters (`47` total, bit-exact default bypass) introducing a 6-style DJ Dubstep Audio FX deck (*Classic LP, Vowel Yoi, Riddim Comb, Tearout Shift, Neuro Notch, Colour Chord*) with 6 MSEG wobble curves, Feel Lock, 8-stage TPT Disperser, Hilbert Bode Metal Shift, Yoi SR Crush, phase-coherent 3-band LR4 OTT preserving mono `<135 Hz` kick+sub, 2-page Push 3 Remote Controls, and 4 new DJ presets — synced across the native CLAP/VST3/AU plugin, Max for Live device (`The Hypnotizer.amxd`), and Web Portal.
+- **MIDI Humanize, Strum & Scale-Snap (`Options ▾ → MIDI Humanize, Strum & Scale…` · `⌥⇧Z`):** micro-timing & velocity humanization, up/down guitar & piano chord strumming, 1-click Song Key & Scale quantize, Staccato/Legato gate shaping, and `-1/+1` octave transpose — all 1-step undoable and directly accessible from the MIDI clip right-click menu.
+- **Gain Staging & Headroom Assistant (`Options ▾ → Gain Staging & Headroom…` · `⌥⇧W`):** live per-track peak & fader headroom bars against `-6 dB / -12 dB / -18 dB` targets, hot/quiet track flags, per-track `-3/+3 dB` trims, and 1-click proportional mix-preserving headroom trim (`All -3 dB`, `Balance to Target`, `Zero All`) in one undoable `HX.commit` step.
+- **Tap Tempo & Metronome Pattern Studio (`Options ▾ → Tap Tempo & Metronome Studio…` · `⌥⇧J`):** tactile tap-tempo pad with live jitter readout (`±ms`), ½×/2× time buttons, lookahead-scheduled WebAudio click audition (Woodblock / Studio Beep / Soft Rim across 4/4, 3/4, 6/8, 5/4, 7/8 and 1/4–1/8T subdivisions), and explicit **Apply BPM**.
+- **Chord Pads & Progression Builder (`Options ▾ → Chord Pads & Progression Builder…` · `⌥⇧C`):** 8 key-locked tactile chord pads with live warm WebAudio audition, Triad/7th/9th/Open Spread voicings, 1-click hit progression presets, and 1-click **Insert to MIDI Track**.
+- **Universal Right-Click "Ask AI About Selection" (`ask_ai_selection.js`):** right-click any clip, multi-clip selection, highlighted timeline section, track header, or mixer channel strip and pick **`✦ Ask AI…`** to open a context-aware prompt modal with tailored quick ideas and dispatch edits straight to the bottom AI Assistant.
+- **Remix Mode (`Remix` in the top bar · `⌘8`):** full Song Remixer studio with Step-1 Song Cleanup & Track Audit, Per-Track Override Table & Inline Rename, 3-tier Speed & Quality modes (`Fast · Live` / `Medium · Studio` / `Slow · Deep Craft`) plus an optional Extreme End-to-End Mix & Master pass, Sample-Flip Only vs. Hybrid vs. Full Generative policies, granular Allowed New Instrument toggles, Non-Destructive Editable Tracks copy (`region_copy_to_bbt`, zero shared-bus bleed) + real editable MIDI companion instruments (`HypnoBass` / `HypnoMix Synth`), Companion Balance (`Tucked` / `Balanced` / `Replace`), Custom Vibe Direction + Reference Track steering, **8 Selective Structure-Aware DJ & Transition FX** (Washout Riser, LP/HP Filter Sweep, Stutter Gate Fill, Tape Brake Stop, Dub Delay Throws, Breakdown Shimmer, Drop Drive Swell, DJ Wobble Fill — applied strictly inside scheduled build-ups, breakdowns & turnarounds with hard dry cuts on drops), parallel multi-core sample-flip DSP, 16-pad Drum Rack kit auto-load, Remix A/B compare, side-by-side stacking (`Remix #1, #2, #3…`), and bar-exact Session View scene slicing.
+- **Ultra-Condensed Mixer Bus Knobs & Always-Available `A REV` / `B DLY` Sends:** collapsed each mixer send onto a single compact row and compacted Master's `Solo | Mono | Dim` monitor strip to double fader height while keeping 0 dB unity alignment razor-flat across every track, return, and Master; sessions with no Return buses yet still display ready-to-use virtual `A REV` and `B DLY` knobs that lazily create the Reverb/Delay return bus, plugin, and send on first drag.
+- **Send & Sidechain Routing Matrix (`Options ▾ → Send & Sidechain Matrix…` · `⌥⇧Y`):** compact console grid of Track → Return sends with undoable dB sliders, Pre/Post fader toggles, 1-click Sidechain Ducking presets (`Kick → Bass`, `Vocal → Keys`, `Vocal → Reverb`), and batch `All Post-Fader` / `Reset Sends`.
+- **Session Diagnostics & Latency Manager (`Options ▾ → Session Diagnostics & Latency…` · `⌥⇧I`):** live per-track overview of clip counts, active/bypassed plugins, latency (ms/samples), solo/mute hygiene, sortable track table, and 1-click Low-Latency Mode & Clear Solos actions.
+- **Modular Rack as a Standard Plug-in + Compact Eurorack Layout + Top-Bar `Remix` Tab:** Modular Rack is now a standard built-in instrument plug-in (accessible from Library → Instruments, Device Picker, `Tools ▾`, and `Create ▾`) that opens full-screen with compact modules showing both main rows at once and can be dragged down (or toggled) to dock in the lower half of the screen. The top bar now reserves `Remix` (`⌘8`) in its place.
+- **Polyrhythmic Step Sequencer (`Steps` in the status bar · `⌥⇧Q`):** tactile 8-row drum & synth pattern grid with
+  per-row polyrhythmic step lengths (4–32 steps), per-step Velocity, Probability (%), and Ratchet (1×/2×/3×/4×),
+  per-row Euclidean rhythm generator, Swing, 8 genre presets, zero-latency WebAudio drum preview, and 1-click
+  **Print to MIDI Clip**.
+- **Reference Track A/B Deck (`Options ▾ → Reference Track A/B Deck…` · `⌥⇧R`):** load up to 4 local reference tracks
+  (or built-in Pink Noise tonal calibration), auto-match loudness to target LUFS, instant-toggle Mix ↔ Reference
+  (automatically muting the mix while auditioning the reference), store and jump between 4 section cue points
+  (Intro / Verse / Chorus / Drop), and view a live Reference FFT Spectrum.
+- **Master Analyzer & Loudness Studio (`Options ▾ → Master Analyzer & Loudness Studio…` · `⌥⇧M`):** real-time
+  48-band log-frequency spectrum with genre tonal target curves (Modern Pop, EDM/Club, Hip-Hop/Trap, Modern Rock,
+  Acoustic/Jazz, Pink Noise), Lissajous stereo vectorscope (M/S field), phase correlation bar, Momentary/Short-Term/True-Peak
+  KPIs, Freeze/Reset, and a 60-second rolling LUFS history graph.
+- **Chromatic Tuner & Calibration Signal Generator (`Options ▾ → Chromatic Tuner & Signal Generator…` · `⌥⇧U`):**
+  sub-cent YIN pitch detector supporting 44.1 / 48 / 96 kHz down to low bass E1, A4 calibration (432–444 Hz),
+  Guitar/Drop-D/Bass/Ukulele reference string auditioning, and a click-free safety-limited (-6 dBFS max) Sine / Pink /
+  White noise generator.
+- **Delay, Reverb & Pitch-BPM Sync Calculator (`Options ▾ → Delay & Reverb BPM Calculator…` · `⌥⇧D`):** live-synced
+  to the session tempo with 1-click copyable Straight, Dotted, and Triplet ms & Hz LFO values, tempo-locked reverb
+  pre-delay/decay presets, and a Sample Pitch ↔ BPM stretch converter.
+- **Camelot Wheel & Harmonic Compass (`Options ▾ → Camelot Wheel & Harmonic Compass…` · `⌥⇧K`):** interactive 24-key
+  SVG harmonic mixing wheel highlighting Energy Up (+1), Energy Down (-1), Relative Major/Minor, and Energy Boost (+2)
+  transitions, with 1-click WebAudio diatonic chord auditioning and Sync to Song Key.
+- **Arrangement Sections Track (`⌥⇧A`) & Timeline Right-Click Section / Scene Capture:** color-coded song structure bar
+  (Intro, Verse, Pre-Chorus, Chorus, Bridge, Outro) with song templates, bar-accurate playhead jump & auto-loop, section
+  reorder/duplicate tools, and timeline-range right-click to **Create & Name Song Section** or **Add Range to Session
+  View Scene** in one click.
+- **BPM Speed Trainer & Practice Loop (`Options ▾ → BPM Speed Trainer…` · `⌥⇧B`):** gradually ramp session tempo from a
+  starting percentage (e.g. 60%) to 100% by configurable step increments every N loops for nailing tight takes.
+- **Mix Snapshots A/B/C/D (`Options ▾ → Mix Snapshots A/B/C/D…` · `⌥⇧X`):** store and instantly recall up to 4
+  complete mixer states (Faders, Pan, Mute/Solo with scope toggles) as a single ⌘Z-undoable commit with live track diff
+  and max dB delta readouts.
+- **Interactive Frequency & EQ Reference (`Options ▾ → Frequency & EQ Reference…` · `⌥⇧E`):** visual 7-band mixing
+  frequency chart with per-instrument EQ cheat sheets (Vocals, Kick & Bass, Drums, Guitars/Keys, Master Bus) and
+  click-free band-pass pink-noise auditioning.
+- **Monitor Translation & Mono Check (`Options ▾ → Monitor Translation & Mono…` · `⌥⇧L`):** 1-click Master Mono Sum and
+  Studio Dim (`-12 / -18 / -24 dB`) wired to `HX.cueMon`, plus 6 real-world speaker translation profiles (Flat Studio,
+  Laptop, Phone, Car Stereo, Club Sub, Small Single-Cone Cube) with live log-frequency response curves, translation
+  checklists, and click-free calibration audition.
+- **Review User-Edit Protection:** any manual mix or plugin adjustment you make after applying a review is automatically
+  tracked and protected — subsequent reviews never overwrite your manual changes via default **Apply All**, instead
+  showing a clear protection banner asking whether to **Allow AI Override** or **Keep My Edits**.
+- **VCA Faders & Gain Staging (`⌥⇧G`):** 4-bank VCA fader desk (Drums, Bass, Vocals, Synths) with auto-assignment,
+  1-click -6 dB Mix Headroom Trim, pre-VCA mute preservation, and undoable level edits.
+- **Mix Notes & Timestamped Markers (`⌥⇧N`), Track Freeze Manager (`⌥⇧F`) & Track Auto-Organizer (`⌥⇧O`):** persistent
+  revision checklists that jump the playhead to exact bars/beats, per-track recall notepads, centralized undoable
+  Track Freeze, and 1-click Auto-Color by Role + Clear Solos / Unmute All / Disarm All session hygiene.
+- **Strip Silence & Dynamic Split (`⌃X` or Command Palette):** analyze selected audio clips with live waveform
+  threshold preview, adjustable Threshold (dB), Min Silence (ms), Pre/Post Pad (ms), Min Clip Length, and Auto Fade
+  In/Out (beats), advancing each kept slice's source offset cleanly.
+- **Streaming Loudness Targets & Release Metadata in Export Audio (`⇧⌘R`):** master exports now support ITU-R BS.1770
+  K-weighted loudness targets (`-14 LUFS` streaming, `-16 LUFS` podcast/streaming, `-9 LUFS` Club/EDM, `-23 LUFS`
+  Broadcast) with a 4× oversampled true-peak ceiling guard (`-1.0 / -0.5 / -0.1 dBTP`), plus optional release metadata
+  tagging (Title, Artist, Album, BPM, Key, ISRC).
+- **Expanded Real-Browser & Static CI Pipeline:** added permanent Playwright Chromium gates for all 13 themes' WCAG
+  contrast (`test_theme_contrast_browser.py`), button corner consistency across all 7 DAW layouts
+  (`test_button_corners.py`), Step Sequencer / Reference Deck / Strip Silence (`test_step_sequencer_browser.py`),
+  Arrangement Sections / VCA / Mix Notes (`test_arranger_vca_notes_browser.py`), Chromatic Tuner & Signal Generator
+  (`test_tuner_gen_browser.py`), Master Analyzer (`test_master_analyzer_browser.py`), Delay/Reverb BPM Calculator
+  (`test_tempo_calc_browser.py`), full 7-view × 8-menu `elementFromPoint` hit-testing (`test_full_app_7views_8menus_browser.py`),
+  Review User-Edit Protection (`test_review_user_edit_protection_browser.py`), interactive menu/modal/DOM hygiene
+  (`test_interactive_controls_ci_v180.py`), and Node JS syntax + Option+Shift shortcut collision detection
+  (`test_shortcuts_and_js_hygiene.py`).
+
 ### Changed
+- Tune & Align: playing the same preview again (switching Original/Tuned, replaying a note) answers at once from
+  the last render instead of rendering it again; any change to the notes, the span, the options or the file renders anew.
 - Faster releases: the release commit is tested on a `release/X.Y.Z` branch before it is tagged (`tools/release_preflight.sh`,
   which also runs the browser layout tests with Playwright's own Chromium as CI does: `tools/browser_ci_check.py`). Tag
   pushes and Dependabot branch pushes no longer run the tests, a commit that already passed is not tested again, and the
   release gate accepts any successful test run for the tag's commit. Python 3.9 on the Mac runs nightly only. Dependabot
   groups its updates into one pull request per week per ecosystem. The light Mac jobs can run on our own Mac (`MAC_RUNNER`),
   for pushes only, never for pull requests.
+
+### Fixed
+- **13-Theme WCAG Contrast:** fixed low-contrast controls across Light, Paper, Session-Classic, and High-Contrast themes
+  (DJ knob On buttons, Looper wheel hub labels, Modular Rack toolbar native-load button, Paper automation/monitor pills,
+  and High-Contrast active toolbar & silver Eurorack jack labels).
+- Every button has the same rounded corners in every view and DAW layout. Before, several DAW emulator
+  layouts drew many buttons square, Demo, Simple, Ask AI and the Assistant's suggestions were pills, and Mute, Solo and
+  Arm were round, next to buttons rounded anywhere from 1 to 7 px. Circles drawn on purpose (the Looper's record wheel,
+  the microphone button, lights) stay round.
+- Mixer track names that do not fit are shortened in the middle, so the end that tells similar tracks apart stays:
+  "1-Fly Situation Kit (Stem)" shows as "1-Fly…(Stem)" instead of "1-Fly Si…", the same as the kit next to it, and
+  "Harmony 4 CLEAN" keeps its "4 CLEAN". Hover for the whole name; widening the strips shows it again.
 
 ## [1.7.0] - 2026-12-12
 
