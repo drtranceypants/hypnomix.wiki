@@ -67,7 +67,7 @@ The figures are of that stretch, not the whole song, and the bounce starts cold,
 
 **Your moves stand.** If you move a fader, pan, mute or solo after the Assistant has read it, it does not propose a change over yours: it is told what the value is now and has to decide again. And if what a card would change moves while the card is waiting, **Approve** does nothing and says why.
 
-**Voice Mode (talk to the Assistant).** Click the microphone button inside the Assistant input box (or press **⌥⇧V** on Mac / **Alt+Shift+V** on Windows) in either Studio or the Standalone Assistant tab to speak instead of typing. Inside the macOS app, HypnoMix uses Apple's native Speech Recognition; in browsers it uses the Web Speech API. Your words stream live into the box and send automatically when you pause (or click the mic again). Toggle the speaker button to hear the Assistant's replies read aloud; starting to speak immediately interrupts playback. Voice Mode never runs a change on its own — every mutating card still waits for an explicit click on **Approve**.
+**Voice Mode (talk to the Assistant).** Click the microphone button inside the Assistant input box (or press **⌥⇧V** on Mac / **Alt+Shift+V** on Windows) in either HypnoDAW or the HypnoMix Assistant tab to speak instead of typing. Inside the macOS app, HypnoMix uses Apple's native Speech Recognition; in browsers it uses the Web Speech API. Your words stream live into the box and send automatically when you pause (or click the mic again). Toggle the speaker button to hear the Assistant's replies read aloud; starting to speak immediately interrupts playback. Voice Mode never runs a change on its own — every mutating card still waits for an explicit click on **Approve**.
 
 ## Without the app
 
