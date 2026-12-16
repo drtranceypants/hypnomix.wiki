@@ -28,6 +28,15 @@ prep pass (clicks, clipping, plosives, breaths, noise, silence, fades) …
 → My Song (automix).wav · My Song (master).wav · MIX NOTES.md · recipe.json
 ```
 
+## What's new in v2.0.8
+
+`v2.0.8` separates Pitch Tuning and Timing Alignment into the dedicated per-track **Tune & Align** workflow, hardens Review **Apply All** partial-success and applied-state tracking, and prevents macOS startup conflicts when port 8791 is busy (see [CHANGELOG.md](Changelog)):
+
+- **Pitch & Timing Separated from Review Apply All (`dawreview.py`, `review.js`):** **Apply All** now runs Mix, Cleanup & Audio Repair fixes only — never batch-tuning or time-warping takes. Pitch and timing cards in Review open straight into **Tune & Align** per track with a 1-click **Open in Tune & Align…** button.
+- **Balanced Start Screen, Project Loading Screen & Large-Session Playback Relief (`live.css`, `app.js`, `live.js`):** fixed the Start screen 3-button layout, added an immediate animated loading screen while opening/creating projects, and scaled HTTP meter/state polling on `24+`-track sessions to prevent WebKit/engine CPU spikes during playback.
+- **macOS Auto-Fallback Port (`macapp/Hypnomix.swift`):** if another app holds port 8791, HypnoDAW automatically picks the next free local port instead of failing to start.
+- **Clean Partial-Success Apply All & Persistent Applied State (`review.js`, `dawreview.py`, `daw_tune_align.py`):** partial-success snapshots still offer **Open snapshot** and mark all succeeded fixes applied, `applied_ids()` tracks audio repairs and tuned vocals across snapshots, and isolated harmony tracks like `Gvoxharmony` are no longer blocked from tuning.
+
 ## What's new in v2.0.7
 
 `v2.0.7` delivers **0 WCAG AA text-contrast violations across all 4 themes**, **0.0 fps stopped idle across all 7 views**, major DSP/analysis RAM & CPU speedups, macOS ARM64 DMG `codesign` & `SIGTERM` fixes, and 200+ deep stability fixes across the DAW, importers, updater, Live Help, and CLI engines (see [CHANGELOG.md](Changelog)):
