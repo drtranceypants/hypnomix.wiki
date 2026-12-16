@@ -1,12 +1,12 @@
 # Auto Scenes: the song's sections as Session scenes
 
-*HypnoMix Studio listens to your song, finds its distinct sections and fills the Session view with one scene per section, every clip the same length*
+*HypnoDAW listens to your song, finds its distinct sections and fills the Session view with one scene per section, every clip the same length*
 
 Auto Scenes turns a finished arrangement into a Session view you can perform from. One click finds the song's distinct sections, cuts every track at the same bar lines, and puts each section on its own scene row, so a scene launch plays the vocals and the instruments of that section together and in time.
 
 ## How to use it
 
-1. Open the song in HypnoMix Studio and **save it** (⌘S). Auto Scenes reads the saved session file, so edits you have not saved are not in the slices; when the session has unsaved changes the message at the end says so.
+1. Open the song in HypnoDAW and **save it** (⌘S). Auto Scenes reads the saved session file, so edits you have not saved are not in the slices; when the session has unsaved changes the message at the end says so.
 2. Press **Tab** (or click **Session**) and click **✦ Auto Scenes** in the Session toolbar.
 3. If any clip slots are already filled, it asks first: **Replace** clears those slots and fills new scenes, **Cancel** leaves everything as it is. Your Arrangement and its recordings are never changed.
 4. The button shows its progress (**Listening…**, then **Filling 12/136…**). A four-minute song with 25 tracks takes about half a minute; a second run on the same saved session is quicker, because the slices are kept.

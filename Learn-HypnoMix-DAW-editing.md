@@ -1,8 +1,8 @@
 # Editing
 
-*teacher mode · HypnoMix Studio · 7 lessons*
+*teacher mode · HypnoDAW · 7 lessons*
 
-Takes, cuts and fades, clip gain, timing, tuning and tidying. 7 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+Takes, cuts and fades, clip gain, timing, tuning and tidying. 7 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## Choosing takes and comping
 
@@ -24,7 +24,7 @@ Keep the joins where nothing important is happening: in a breath, a gap or the s
 | Join position | in a breath, a gap or just before a word | a join inside a held note or a word can be heard |
 | Takes to compare | 3 to 6 | fewer and you have no choice; more and you lose the thread |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Each pass is a region on the track (or a playlist of the track). Make the take layers visible in the track's context menu, in its Layers options (stacked).
 2. Split the regions at your joins and keep the best one on top for each section.
@@ -86,7 +86,7 @@ The risk goes the other way too. A fade-in that is too long eats the first conso
 | Fade-in before a word | keep under 10-20 ms | the first consonant is only a few tens of ms long |
 | Fade-out at a clip's end | 5-30 ms; longer for a deliberate tail | a clean stop; a long fade-out on a note's tail is a taste choice |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Drag the small fade handle at a region's top-left or top-right corner to set its fade in or out.
 2. Zoom in on the join to check the shape by eye.
@@ -159,7 +159,7 @@ So the order is: fix the big differences by hand with clip gain, then let the co
 | Whispers and quiet endings | raise 2-6 dB, listen for the noise coming up | raising also raises the room noise in the clip |
 | Changes per word | a few dB at a time, then listen | large jumps cause a different problem; keep them natural |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Right-click the region and use its gain options (Gain → Boost Gain / Cut Gain, or Normalize) to change its level.
 2. Split a region (**S**) around a word to change only that word.
@@ -221,7 +221,7 @@ Never snap everything to the grid. A song where every hit is rigidly on the grid
 | Which hits to fix | only the ones that bother you on the first listen | the others are part of the feel |
 | Compare against | the kick and snare or the click | they set the pulse; everyone else lines up to them |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Set the grid mode to **No Grid**, then drag the region a little with the Grab tool.
 2. To change a phrase's length, use HypnoMix Studio's stretch or time-stretch option on the region.
@@ -284,7 +284,7 @@ Keep the slides, scoops and vibrato: they are the singer. A fully hard-tuned, st
 | Largest move | about 25 cents | no note becomes a different note |
 | Vibrato and slides | leave as sung | they are the expression |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. HypnoMix Studio has no stock pitch corrector. Use `hypnomix tune`, which makes a new file, and import it.
 
@@ -348,7 +348,7 @@ Fix noise before it reaches the mix if you can: a quieter room, a mic closer to 
 | Gate release | 100-300 ms | lets tails and room tone die away naturally |
 | Noise reduction | as little as does the job | heavy reduction adds a watery, underwater sound |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Split the region around the breath (**S**) and use the region's Cut Gain to lower it a few dB.
 2. Add **ACE Expander** (or a gate) to the track and set it gently.
@@ -411,7 +411,7 @@ Three HypnoMix commands help with a Live set. `hypnomix name` proposes a name fo
 | Names | what it is (Lead Vocal, Harmony 1, Kick), not Audio 7 | you can see the song at a glance |
 | Removal | only after an archive copy | nothing is lost for good |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Rename a track: double-click its name.
 2. Group tracks with the track groups button, or by selecting them and using the Group menu in the track header.

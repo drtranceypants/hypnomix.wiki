@@ -32,7 +32,7 @@ The commands
 
 **The song on one page**
 
-- `leadsheet`: the whole song on one page, read from a recording, a Live set, a REAPER project or a HypnoMix Studio session, or made from typed lines, for you to correct and approve. `--show` prints the chart and the questions, `--set` and `--answer` correct into a new sheet, `--approve` says you checked it, `--click` plays the bar lines and chord roots over your song.
+- `leadsheet`: the whole song on one page, read from a recording, a Live set, a REAPER project or a HypnoDAW session, or made from typed lines, for you to correct and approve. `--show` prints the chart and the questions, `--set` and `--answer` correct into a new sheet, `--approve` says you checked it, `--click` plays the bar lines and chord roots over your song.
 - [`chords`](Chords): read the chords of the song bar by bar, each with how sure it is, as the first page of a lead sheet.
 - [`feel`](Feel): measure how your own players sit against the grid, per instrument and slot, with swing and velocity habits.
 - [`humanise`](Humanise): give a part made elsewhere the feel measured from your song; never moves a part you played.

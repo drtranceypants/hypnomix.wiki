@@ -35,7 +35,7 @@ $ hypnomix prefs                                                    # once: targ
 $ hypnomix preflight "raw takes/"                                    # first: are the files in good shape? (changes nothing)
 $ hypnomix scan "Song.als" --mix "Song mix.wav" --key "F# major"   # read-only → REVIEW.md
 $ hypnomix scan "Song.rpp"                                          # or a REAPER project
-$ hypnomix scan "Song/"                                             # or a HypnoMix Studio session folder
+$ hypnomix scan "Song/"                                             # or a HypnoDAW session folder
 $ hypnomix scan "raw takes/"                                        # or a folder from any DAW
 $ hypnomix ab "hypnomix-out/scan/Song"                              # before/after clips, level-matched (clips, tuning, timing, device changes it can model)
 $ hypnomix review "hypnomix-out/scan/Song" --serve                  # a page: play A, play B, click
@@ -53,6 +53,10 @@ $ hypnomix live db "Lead Vox" -3.5
 $ hypnomix live paramd "Lead Vox" "EQ Eight" "1 Frequency A" 2500
 $ hypnomix loop --bar 49 --bars 8 --ab "db Bass -1.5" --revert   # the A/B habit
 ```
+
+Take the snapshot first: it prints where it saved the file, and `hypnomix live restore` with that file puts every fader, pan and send back. Name a track by its name, or by the number at the start of its line in `hypnomix live tracks`.
+
+Three safeguards keep a change on the track you meant. **Two tracks with the same name:** a command that names them stops, says how many tracks share the name and gives their numbers, and changes nothing; run it again with the number. **master is always the Master track**, even when another track is also named "Master" (reach that one by its number). **A restore carries on past a deleted track:** the rest is still put back, and the tracks it left alone are listed at the end. A snapshot remembers each track by its position in the set, so restore before you add, delete or reorder tracks.
 
 ## 6 · Recording a part
 

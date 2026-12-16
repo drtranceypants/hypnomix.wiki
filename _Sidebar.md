@@ -4,8 +4,8 @@
 
 - [What it is](What)
 - [The app and the Live device](App)
-- [A guided tour inside HypnoMix Studio](DAW-tour)
-- [DAW mode: HypnoMix Studio in the app](DAW)
+- [A guided tour inside HypnoDAW](DAW-tour)
+- [DAW mode: HypnoDAW in the app](DAW)
 - [Disk care](Diskcare)
 - [Reporting a problem](Reporting)
 - [Choose your setup](Setup)
@@ -70,8 +70,8 @@
 - [Chain Library: ready-made effect chains](Fx-chains)
 - [Chord Track: the song's chords on the timeline](Chord-track)
 - [Tune & Align: gentle pitch and level fixes for a clip](Tune-align)
-- [The complete course: make a song from scratch in HypnoMix Studio](Learn-HypnoMix-DAW)
-- [Guided tour: HypnoMix Studio](Tour-HypnoMix-DAW)
+- [The complete course: make a song from scratch in HypnoDAW](Learn-HypnoMix-DAW)
+- [Guided tour: HypnoDAW](Tour-HypnoMix-DAW)
 - [Sound and hearing](Learn-HypnoMix-DAW-sound)
 - [Digital audio](Learn-HypnoMix-DAW-digital)
 - [Your room and your gear](Learn-HypnoMix-DAW-gear)
@@ -84,7 +84,7 @@
 - [Releasing](Learn-HypnoMix-DAW-release)
 - [When something goes wrong](Learn-HypnoMix-DAW-trouble)
 - [Cheat sheets](Learn-HypnoMix-DAW-cheats)
-- [HypnoMix Studio](Learn-HypnoMix-DAW-hypnomix)
+- [HypnoDAW](Learn-HypnoMix-DAW-hypnomix)
 - [The Workshop: making new parts with HypnoMix](Learn-HypnoMix-DAW-create)
 
 </details>

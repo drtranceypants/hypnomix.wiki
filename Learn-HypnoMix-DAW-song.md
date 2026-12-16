@@ -1,8 +1,8 @@
 # The song before you record
 
-*teacher mode · HypnoMix Studio · 7 lessons*
+*teacher mode · HypnoDAW · 7 lessons*
 
-Tempo, key, sections, arrangement, MIDI and loops. 7 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+Tempo, key, sections, arrangement, MIDI and loops. 7 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## Tempo, time signature and key
 
@@ -30,7 +30,7 @@ Settle the key before you record vocals. Sing a part in one key, change the key 
 | Time signature | 4/4 unless the song counts differently | most popular music is in four; use 3/4 or 6/8 only if the song truly swings in threes |
 | Key for a singer | check the highest and lowest notes in a comfortable run | a key that suits the voice sounds easy; one that strains will not |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Double-click the tempo marker at the start of the Tempo ruler to set the BPM; the meter marker beside it sets the time signature.
 
@@ -104,7 +104,7 @@ Put **markers** (some DAWs call them **locators**) at the start of each section 
 | Chorus | 8 bars | short enough to stay a hook, long enough to sing along |
 | Bridge | 4-8 bars | a short change of scene before the last chorus |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Window → Locations (Control+L; Alt+L on Windows or Linux) opens the Locations window, where you can add and name markers.
 2. You can also add a marker from the ruler's right-click menu at the playhead, and rename it by double-clicking it.
@@ -234,7 +234,7 @@ You do not need to buy anything. Live has the **Drum Rack** and **Simpler**, and
 | Velocity | 60-110 for most parts | lets you shape loud and soft; 127 on everything sounds flat and fake |
 | Instrument for a first try | a piano or a drum kit | you hear at once whether the notes are right |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Track → Add Track, Bus or VCA…, and add a **MIDI** track with **ACE Fluid Synth** as its instrument.
 2. In the synth's window, load a soundfont file you have downloaded.
@@ -310,7 +310,7 @@ Humanise with **velocity**, not by moving every note off the grid. Random timing
 | Ghost notes | velocity 20-45 | heard as feel, not as notes |
 | Change every | 2-4 bars | stops the loop sounding copy-and-pasted |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Add a MIDI track with a drum instrument, open the region, and draw notes in the piano roll.
 2. Edit velocities by selecting notes in the piano roll (its velocity controls are in the MIDI editor).
@@ -383,7 +383,7 @@ HypnoMix's `tighten` works this way for a recorded take. Its help (`hypnomix tig
 | Grid | eighths for a straight pop/rock part; sixteenths only if the part has sixteenth-note hits | a grid finer than the part moves notes to the wrong place |
 | Swing | start small and listen | too much sounds like a different style |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Right-click a MIDI region and look for its Quantize option; choose the grid and lower the strength, if the dialog offers one.
 
@@ -457,7 +457,7 @@ This is not legal advice. For anything you are unsure about, ask a qualified per
 | Key match | transpose by up to a few semitones | a large pitch shift changes the character of the sound |
 | Licence check | before the release, not after | fixing it later can mean replacing a part |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Import the file (Session → Import), and use the region's options for stretching and pitch shifting to match the project, if you need them.
 

@@ -1,8 +1,8 @@
 # Record mode
 
-*one input per track, big clock, meter bridge, soundcheck and virtual soundcheck in HypnoMix Studio*
+*one input per track, big clock, meter bridge, soundcheck and virtual soundcheck in HypnoDAW*
 
-Open **Record** in the top bar of HypnoMix Studio (or press `⌘5`) when you are tracking a band or a live show. It puts the controls you need during a take on one screen without changing your existing session settings.
+Open **Record** in the top bar of HypnoDAW (or press `⌘5`) when you are tracking a band or a live show. It puts the controls you need during a take on one screen without changing your existing session settings.
 
 ## Set up from inputs
 
@@ -18,7 +18,7 @@ Every armed track appears in one horizontal meter bridge with peak-hold readouts
 
 ## Soundcheck
 
-Click **Check level** on any track while playing or singing the loudest part. HypnoMix Studio runs the same level rules as `hypnomix soundcheck` on the live input meter and gives plain gain advice (for example, how many dB to turn the preamp up or down, or if the noise floor is high). When nothing reaches the input at all it says **No signal** and what to check (cable, input, preamp gain, phantom power), instead of a gain change.
+Click **Check level** on any track while playing or singing the loudest part. HypnoDAW runs the same level rules as `hypnomix soundcheck` on the live input meter and gives plain gain advice (for example, how many dB to turn the preamp up or down, or if the noise floor is high). When nothing reaches the input at all it says **No signal** and what to check (cable, input, preamp gain, phantom power), instead of a gain change.
 
 ## Recording format
 

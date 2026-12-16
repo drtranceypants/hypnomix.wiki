@@ -1,8 +1,8 @@
 # Sound and hearing
 
-*teacher mode · HypnoMix Studio · 9 lessons*
+*teacher mode · HypnoDAW · 9 lessons*
 
-What sound is, how we hear it, and the numbers that describe it. 9 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes. [What HypnoMix Studio is, and where to get it](HypnoMix-DAW).
+What sound is, how we hear it, and the numbers that describe it. 9 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes. [What HypnoDAW is, and where to get it](HypnoMix-DAW).
 
 ## What sound is
 
@@ -135,7 +135,7 @@ Your ear's rules of thumb: a change of about 1 dB is barely noticeable. About 3 
 - **Clipping**: when a signal tries to go above the maximum and gets flattened off, which sounds harsh.
 - **Headroom**: the room left below the maximum level before clipping.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Play the loudest part of a song.
 2. Watch the peak display above the mixer strip's meter. Click it to reset it.
@@ -313,7 +313,7 @@ It bites in two common places. **Two mics on one source**, like a pair on a guit
 - **Cancellation**: two signals that are opposite each other adding to nothing, or less than either alone.
 - **Comb filtering**: a hollow, notched sound caused by mixing a signal with a delayed copy of itself.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. On the second mic's mixer strip, click the polarity button (marked with a circle and a diagonal line).
 2. Click it on and off while both mics play, and keep the fuller sound.
@@ -379,7 +379,7 @@ So **check in mono**. Switch the mix to mono now and then, and listen: do the vo
 - **Pan**: placing a sound between left and right.
 - **Mono compatibility**: how well a stereo mix still sounds when it is summed to mono.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Turn on the monitor section (Session > Properties > Monitoring > 'Use monitor section in this session'), then press its **Mono** button to hear the mix in mono. Press it again to go back to stereo. It only changes what you hear, so there is nothing to remove before you export.
 

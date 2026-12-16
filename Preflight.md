@@ -6,11 +6,11 @@ Half of "my mix sounds wrong" is a file problem: one stem at 48 kHz in a 44.1 kH
 
 ```
 $ hypnomix preflight "Song stems/"
-$ hypnomix preflight "Song.rpp"                # or Song.als, Song.ardour, a HypnoMix Studio session folder
+$ hypnomix preflight "Song.rpp"                # or Song.als, Song.ardour, a HypnoDAW session folder
 $ hypnomix preflight "Song stems/" --plan   # the same findings, in a scan folder for the normal review
 ```
 
-For a folder it reads every audio file in it (`--recursive` for the folders inside). For a set or project it reads every source file the project plays, through the shared project model, so Live, REAPER and HypnoMix Studio work the same way.
+For a folder it reads every audio file in it (`--recursive` for the folders inside). For a set or project it reads every source file the project plays, through the shared project model, so Live, REAPER and HypnoDAW work the same way.
 
 ## What it looks for
 

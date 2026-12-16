@@ -1,8 +1,8 @@
-# The complete course: make a song from scratch in HypnoMix Studio
+# The complete course: make a song from scratch in HypnoDAW
 
 *teacher mode · sound, gear, recording, editing, mixing, mastering, releasing*
 
-The complete course, A to Z: from what sound is to releasing your song, with HypnoMix Studio as your DAW. 148 short lessons in 14 chapters, with audio examples, exercises and quizzes. In the app, the **Teacher** tab teaches the same course and keeps your place; the [Glossary](Glossary) lists every word. New and short of time? The **101 crash course** (29 steps for HypnoMix Studio) is inside it: the words and the screen, your first recording, mixing one effect at a time, mastering, then the HypnoMix tour.
+The complete course, A to Z: from what sound is to releasing your song, with HypnoDAW as your DAW. 148 short lessons in 14 chapters, with audio examples, exercises and quizzes. In the app, the **Teacher** tab teaches the same course and keeps your place; the [Glossary](Glossary) lists every word. New and short of time? The **101 crash course** (29 steps for HypnoDAW) is inside it: the words and the screen, your first recording, mixing one effect at a time, mastering, then the HypnoMix tour.
 
 1. [**Sound and hearing**](Learn-HypnoMix-DAW-sound): what sound is, how we hear it, and the numbers that describe it (9 lessons)
 2. [**Digital audio**](Learn-HypnoMix-DAW-digital): sample rate, bit depth, headroom, latency, file types and backups (5 lessons)
@@ -16,10 +16,10 @@ The complete course, A to Z: from what sound is to releasing your song, with Hyp
 10. [**Releasing**](Learn-HypnoMix-DAW-release): the files, the metadata, the cover, a distributor, your rights and an archive (6 lessons)
 11. [**When something goes wrong**](Learn-HypnoMix-DAW-trouble): no sound, echoes, clicks, hum, feedback, distortion and missing files (8 lessons)
 12. [**Cheat sheets**](Learn-HypnoMix-DAW-cheats): the numbers and the checklists, one page each (8 lessons)
-13. [**HypnoMix Studio**](Learn-HypnoMix-DAW-hypnomix): the app, the devices, and the loop: scan, hear, decide, apply (9 lessons)
+13. [**HypnoDAW**](Learn-HypnoMix-DAW-hypnomix): the app, the devices, and the loop: scan, hear, decide, apply (9 lessons)
 14. [**The Workshop: making new parts with HypnoMix**](Learn-HypnoMix-DAW-create): a lead sheet, a drum, a bass, a pad, a hook, a texture and a space: made by rule from your own song, heard before you keep them (10 lessons)
 
-Already a working engineer? [The guided tour](Tour-HypnoMix-DAW) covers only HypnoMix Studio. [What HypnoMix Studio is, and where to get it](HypnoMix-DAW).
+Already a working engineer? [The guided tour](Tour-HypnoMix-DAW) covers only HypnoDAW. [What HypnoDAW is, and where to get it](HypnoMix-DAW).
 
 ---
 

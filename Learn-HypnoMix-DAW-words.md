@@ -1,8 +1,8 @@
 # The words and the screen
 
-*teacher mode · HypnoMix Studio · 6 lessons*
+*teacher mode · HypnoDAW · 6 lessons*
 
-What a DAW is, and the names for everything on it. 6 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+What a DAW is, and the names for everything on it. 6 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## What a DAW is
 
@@ -56,7 +56,7 @@ HypnoMix Studio has two main windows: the **Editor** (the timeline, with tracks 
 - **Bus**: a track with no recordings of its own, that other tracks feed: used for groups and effects.
 - **Strip**: one track's column in the Mixer: input, plug-ins, pan, fader.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Start HypnoMix Studio, choose your audio interface in the Audio/MIDI Setup window, and make a new session.
 2. Track → Add Track, Bus or VCA… adds tracks.
@@ -136,7 +136,7 @@ Then test it. Play a sound and watch the meter. If the meter moves and you hear 
 | First buffer size | 128 samples | low enough to record without a noticeable delay |
 | Buffer when mixing | 512 samples or more | gives the computer time for plug-ins |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Open Window → Audio/MIDI Setup.
 2. Choose your interface as both the input device and the output device, and set the sample rate and buffer size.
@@ -195,7 +195,7 @@ Save it with a clear name such as 'Template' and open a copy for each new song, 
 | Reverb and delay sends | one of each, levels low | the whole song shares one space, and each track just sends some |
 | Vocal track | input chosen, EQ and compressor loaded | the one you set up most; ready to record on |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Set up a session with your tracks, buses and click.
 2. HypnoMix Studio can save a session as a template (look in the Session menu), and offers your templates when you create a new session.
@@ -252,7 +252,7 @@ HypnoMix has a command that helps with the naming. `hypnomix name SET.als` is a 
 | Colour by family | drums one colour, vocals another, guitars another, bass another | finds the family at a glance |
 | When to name | as soon as you create the track | naming later never happens |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Double-click the track's name, type the new name, and press Enter.
 2. Click the track's name button to open its menu and choose Color...

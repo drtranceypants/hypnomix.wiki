@@ -1,8 +1,8 @@
 # Mixing, one effect at a time
 
-*teacher mode · HypnoMix Studio · 34 lessons*
+*teacher mode · HypnoDAW · 34 lessons*
 
-Balance first, then each effect: what it does, why, where to start. 34 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+Balance first, then each effect: what it does, why, where to start. 34 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## Gain staging and headroom
 
@@ -28,7 +28,7 @@ Set the level into a plug-in with the track's **clip gain** or a trim control, n
 | Plug-in input and output | output the same level as the input when the effect is on | so on versus off is a fair comparison |
 | Loud track fix | clip gain or trim down first, then use the fader | the plug-ins then see a sensible level |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Use the **trim** knob at the top of each mixer strip (Control+M for the Mixer) to set the level going into the plug-ins.
 2. Watch each strip's peak display while the loudest part plays, and keep the master fader at 0 dB.
@@ -81,7 +81,7 @@ Leave the master fader at 0 and keep the master's peaks around -6 dB: if it's ho
 | Two guitars or two keyboard parts | one left, one right (30-70%) | they make room for each other |
 | Master peaks | about -6 dBFS | headroom for mastering |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. The faders and pan are in the Mixer window (Control+M).
 
@@ -137,7 +137,7 @@ Start with the most important part. In most songs that is the lead vocal, or the
 | Mono check | once the balance is set, and again after changes | parts that vanish or jump in mono have a phase or balance problem |
 | Fader notes | write down the levels at the end | your notes keep the mix a story you can retell: vocal on top, bass under it, the rest around |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Open the Mixer (Control+M), pull every fader down and bring them up one at a time, with plug-ins bypassed.
 2. For the mono check, use a mono-sum tool on the master bus, or your monitor's mono switch if you have one.
@@ -200,7 +200,7 @@ Reverb makes things sound wide, but it is not the same as width. Real width come
 | Hi-hat and overheads | slightly off-centre or as recorded in stereo | follows where the kit sits |
 | Anything below about 150 Hz | centre | low frequencies take a lot of energy; keep it shared |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. The pan control is in each strip of the Mixer (Control+M), below the plug-in box.
 2. Drag it left or right to place the sound.
@@ -263,7 +263,7 @@ Leave the kick and the bass alone, or cut them only far below what a speaker can
 | Pads and keys | 60-100 Hz | leaves the bottom to the bass |
 | Kick and bass | 30-40 Hz at most | removes only what speakers can't play anyway |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Double-click in the strip's plug-in box → **ACE High/Low Pass Filter**; switch the high-pass on and set its frequency.
 
@@ -323,7 +323,7 @@ To find a problem frequency: make a narrow boost of about 6 dB, sweep it slowly 
 | Boost | +1 to +3 dB, wide (Q about 0.5-1) | a gentle lift that sounds natural |
 | Compare | EQ on and off at the same loudness | a boost fools you by being louder |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Double-click in the plug-in box → **ACE EQ**. Use a band's frequency, gain and bandwidth controls to sweep, then set a cut.
 2. For a spectrum display, add an analyser plug-in after it if your install has one.
@@ -394,7 +394,7 @@ Start with a **low cut** (high-pass): almost nothing but bass and kick needs the
 | Presence | 3-5 kHz, +1 to +2 dB, wide | brings the words forward |
 | Air | a shelf above 10 kHz, +1 to +2 dB | a little sparkle |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Double-click in the strip's plug-in box → **ACE EQ** (a-EQ in older versions).
 2. For the low cut, switch on its **High Pass** band and set High Pass Frequency to about 100 Hz (High Pass Slope 12 or 24 dB/oct); an older ACE EQ without that band: add **ACE High/Low Pass Filter** before it.
@@ -457,7 +457,7 @@ The table below is a map, not a recipe. Every voice, guitar and room is differen
 | Lead vocal | body 100-250 Hz; boxy 300-500 Hz; presence 2-5 kHz; S's 5-8 kHz; air 10-14 kHz | low cut at 80-120 Hz; cut boxy; add presence wide and gentle |
 | Cymbals | wash 300 Hz-1 kHz; shimmer 5-8 kHz; air 10-16 kHz | low cut at 200-300 Hz or higher; the shimmer is the point |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Use **ACE EQ**, and an analyser plug-in if you have one, to see where the energy sits.
 
@@ -518,7 +518,7 @@ HypnoMix can help find the fights. `hypnomix masking` reads a folder of stems an
 | Vocal and guitar | cut the guitar around 2-4 kHz | leaves the vocal's presence free |
 | Order of fixes | arrangement, pan, EQ carve, level | the cheapest fix for the sound comes first |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Use **ACE EQ** on the part that gives way: set a band to the clash frequency and cut 2-4 dB.
 
@@ -588,7 +588,7 @@ Set the **ratio** (how hard it turns down), then lower the **threshold** until t
 | Threshold | until the loudest words show 3-6 dB of gain reduction | control without squashing |
 | Makeup / output | the same loudness as bypassed | a fair comparison |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Plug-in box → **ACE Compressor**.
 2. Its **Auto Release** switch lets go faster after a short peak than after a long loud passage, as Live's Glue does on Auto; **Range** caps how far it can turn down (60 is off); **Mix** below 100% blends the dry signal back in (parallel compression).
@@ -655,7 +655,7 @@ Aim for the least gain reduction that does the job. A good compressor is one you
 | Knee | soft (a few dB wide) for a gentle, hidden effect; hard for a firmer, more obvious grip | a soft knee is the safer start |
 | Makeup gain | match the level with the compressor bypassed | so you judge the sound and not the loudness |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Plug-in box → **ACE Compressor**: set the attack, release, knee, ratio and threshold, then raise its make-up gain until the level matches the bypassed sound.
 
@@ -729,7 +729,7 @@ You build it in one of two ways. Either send the track to a return with a compre
 | Group (glue) compressor | ratio 2:1 or 4:1, attack 10-30 ms, release 0.2-0.4 s or matched to the groove, 1-3 dB | ties the parts together while the hits keep their punch |
 | Group release | short enough that the level is back before the next beat | avoids a sagging, pumping feel |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Make an Audio Bus (Track → Add Track, Bus or VCA…), send the tracks to it with an aux send (right-click the plug-in box → New Aux Send) and put **ACE Compressor** on the bus for parallel compression.
 2. For group compression, route the tracks' outputs to a bus and put **ACE Compressor** on that bus.
@@ -806,7 +806,7 @@ Be careful on vocals. A gate can cut quiet word endings and breaths, and the sin
 | Floor / range | start at about -10 to -20 dB, not fully off | a softer, less noticeable effect than a total cut |
 | Return (hysteresis) | a few dB | prevents chattering when the level hovers near the threshold |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Plug-in box → **ACE Expander**: set its threshold just above the noise and a ratio that turns the quiet parts down (a low ratio such as 2:1 is gentle, a very high one acts like a full gate), then adjust its attack and release. There is no separate floor control: the ratio does that job.
 
@@ -875,7 +875,7 @@ On a return, the reverb is set to 100% wet (only the room, none of the dry sound
 | Low cut / high cut on the reverb | 200 Hz / 8 kHz | a cleaner, darker room |
 | Send from the vocal | start around -15 dB | raise until you just hear it, then back off a little |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Make a bus (Track → Add Track, Bus or VCA…, an Audio Bus) with **ACE Reverb**.
 2. On each track's strip, right-click the plug-in box → New Aux Send → the reverb bus.
@@ -938,7 +938,7 @@ Three settings do most of the work. **Decay time** is how long the reverb rings.
 | Dry/Wet on a return | 100% wet | the track keeps its own dry sound; the send sets the amount |
 | EQ on the return | low cut at about 200 Hz, tame the highs above about 8 kHz | stops mud and harshness in the reverb |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. On a reverb bus, add **ACE Reverb** and set **Blend** fully wet. It has only two controls, **Room Size** (bigger means a longer tail) and Blend, and no pre-delay, so use Room Size in place of decay time and skip the pre-delay steps unless you have another reverb plug-in installed. Add **ACE EQ** or **ACE High/Low Pass Filter** after it to cut the lows.
 
@@ -1018,7 +1018,7 @@ To work out a time yourself: a quarter note in milliseconds is 60000 divided by 
 | Dry/Wet on a return | 100% wet | the send level sets the amount |
 | Throw | send turned all the way down (-inf) in general, raised only on the last word of a line | adds a moment of interest without clutter |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. On a bus add **ACE Delay**, set its time (in beats or milliseconds), feedback and filter, and send to it with an aux send; automate the send level for a throw.
 
@@ -1097,7 +1097,7 @@ Two settings run through all of these: **rate** (how fast the sweep goes) and **
 | Tremolo rate | 3-7 Hz or synced to a note value | synced to the beat, it becomes a rhythmic pulse |
 | Tremolo depth | 10-40% | a gentle pulse; 100% chops the sound on and off |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. HypnoMix Studio ships few modulation effects: search the Plugin Selector for any installed chorus, flanger or phaser plug-in (the LV2 or VST ones you have), and use the same settings: slow rate, small depth.
 
@@ -1169,7 +1169,7 @@ Set it up like this: put a compressor on the track to be ducked (the bass), swit
 | Gain reduction (dance pump) | 6 dB or more | an obvious pumping effect, only if you want it |
 | Vocal ducking a reverb or delay | about 3 dB, attack about 10 ms, release 200-400 ms | the tail steps back for the words and returns in the gaps |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Use a compressor plug-in that has a sidechain input (ACE Compressor does) and route the trigger track to that input with HypnoMix Studio's plug-in sidechain routing. The exact steps depend on the version, so check the manual of your version.
 
@@ -1242,7 +1242,7 @@ A **group** (a bus) is different. Several tracks are summed into one track, so y
 | Send level to start | low (around -15 to -20 dB for a vocal reverb), raise until you just hear it | most reverb is used too loudly |
 | Drums or backing vocals | put them in a group | one fader, shared processing, one place to treat them |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Make an Audio Bus (Track → Add Track, Bus or VCA…). On a track, right-click the plug-in box → New Aux Send → the bus.
 2. Whether a send is pre-fader or post-fader depends on where it sits in the plug-in box, above or below the fader. To group tracks, route their outputs to a bus.
@@ -1318,7 +1318,7 @@ Then build the chain one step at a time. Add one effect, set it, switch it on an
 | 7\. Sends | plate reverb 1.2-2 s, pre-delay 20-40 ms; slap or 1/8-note delay, 20-35% feedback; each with its own EQ (low cut about 200 Hz, high cut about 8 kHz) | the vocal sits in a space without getting muddy |
 | Optional: a second compressor | parallel, or a gentle one for glue | adds density only if the first pass left the line uneven |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Add an **ACE EQ**, an **ACE Compressor** and a second **ACE EQ** to the vocal strip's plug-in box. For the de-esser, use whatever de-esser or multiband compressor your HypnoMix Studio has, or de-ess by hand on the clip.
 2. Make buses for the reverb (**ACE Reverb**) and the delay (**ACE Delay**), and add aux sends from the vocal to each.
@@ -1394,7 +1394,7 @@ Keep it human. Gentle timing and tuning work on the stack is fine, but leave a l
 | Wide or narrow | narrow in a verse, wider in a chorus | the chorus opens up; check it in mono too |
 | Tuning and timing | gentle: only the notes that are clearly off, only partway | keeps the human feel |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Give each part its own track, set the faders against the lead, and pan in mirrored pairs on each strip's panner.
 2. To check mono, use the mono button in the Monitor section if it is switched on, or a mono-sum plug-in on the master.
@@ -1473,7 +1473,7 @@ If the drums are **samples** (a drum machine, a drum plug-in), they come clean: 
 | Toms | low cut 60-100 Hz; cut 200-400 Hz if boxy; gate if there is bleed | weight without the ring of the others |
 | Hi-hat | low cut 300-500 Hz; roll off above 12 kHz if it hisses; pan 20-40% | keeps it light, behind the snare |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Add an **ACE EQ** to each drum strip, and an **ACE Compressor** to the snare.
 2. Pan on the strip's panner. For two snare mics, press the polarity-invert (Ø) button on the bottom mic's strip and compare.
@@ -1549,7 +1549,7 @@ Send all the drum tracks to a **drum bus** (a group) and treat the kit as one in
 | Drum bus: saturation | a little, blended in | warmth and weight |
 | Parallel crush | a copy on a send, heavily compressed, blended in underneath | density with the punch kept |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Add a bus for the drums (Track → Add Track, Bus or VCA…), send each drum track to it, and put **ACE Compressor** and **ACE EQ** on the bus.
 2. Overheads: **ACE High/Low Pass Filter** at about 200 Hz. Room mics: **ACE Compressor** with a fast attack.
@@ -1614,7 +1614,7 @@ Also check the **phase** at the low end: two low sounds that are out of step can
 | Sidechain | bass ducked 2-4 dB on every kick, release timed to the next kick | kick and bass stop fighting without audible pumping |
 | Mono below | about 100-120 Hz | tight, powerful low end that survives any speaker |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Carving: add an **ACE EQ** to the bass and cut where the kick thumps.
 2. Sidechain: use **ACE Compressor**'s sidechain input, fed by a send from the kick strip (see its manual for the routing).
@@ -1692,7 +1692,7 @@ Guitars are often **double-tracked**: the same part played twice, then panned on
 | Double-tracked pair | one left, one right, 50-100% | wide, with the centre left clear |
 | Rhythm and lead | rhythm at the sides; lead nearer the centre or up in level for solos | each does its job |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. **ACE High/Low Pass Filter** or **ACE EQ** on each guitar track for the low cut and the high roll-off.
 2. Acoustic: **ACE Compressor**, with a send to a bus with **ACE Reverb**.
@@ -1756,7 +1756,7 @@ Put reverb on keys for space, but go easy on the pad, since many pads already ha
 | Reverb on keys | a short plate or room, quietly | space; none on a pad that has its own |
 | Level automation | up 1-2 dB in the chorus | the arrangement opens up |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. **ACE High/Low Pass Filter** or **ACE EQ** for the low cut and the carve.
 2. Sidechain to the vocal: use **ACE Compressor**'s sidechain input, fed from the vocal strip.
@@ -1833,7 +1833,7 @@ To see where a vocal needs rides, `hypnomix vocallevel -h` explains a check that
 | Guitar solo | up 1-3 dB for the solo, back at the end | the solo steps forward, then the band closes around it |
 | Fade of a move | a short ramp (tens of ms to a second), not a jump | a sudden step is heard as a click or a pump |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Click the track's **A** button (automation) and choose **Fader**. Set the automation mode, then add points on the line with the mouse.
 
@@ -1896,7 +1896,7 @@ When you switch the bus compressor on and off, match the level first. Turn the m
 | Bus compressor attack and release | attack 10-30 ms, release 100-300 ms or auto | lets the start of each hit through; recovers before the next beat |
 | Limiter on the master | off | save it for mastering |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. In the Mixer (Control+M), find the **Master** strip's plug-in box and add **ACE Compressor**; ratio 2:1, threshold for 1-2 dB of reduction.
 
@@ -1956,7 +1956,7 @@ HypnoMix can help. `hypnomix match -h` compares a mix with a reference at matche
 | Switching | short sections of the same part (a chorus against a chorus), a few seconds at a time | your ears forget quickly |
 | Plug-ins on the reference track | none | you want to hear it as it is |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Use Session → **Import** to add the file on a new track.
 2. Lower that track's fader until the loudness matches; add no plug-ins. To keep it out of the master's plug-ins, click the strip's output button (it reads Master), open its routing grid, untick Master, and tick the same interface output ports the Master bus uses.
@@ -2019,7 +2019,7 @@ You don't need to fix everything. The question is whether the song still works: 
 | Small speakers | a phone or laptop speaker, at a normal level | can you still hear the bass line and the words? |
 | Earbuds and car | a pair you know well; a drive if you can | tests harshness and low-end boom |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Use the Monitor section's mono button if your session has one turned on, or add a mono (sum to mono) plug-in at the end of the master's plug-in box. Switch it off before you bounce.
 
@@ -2144,7 +2144,7 @@ Two HypnoMix checks fit the end. `hypnomix scan -h` is a read-only review: it ru
 | Listening away from the screen | 2 or 3 plays, in different rooms | problems show when you're not looking at the waveform |
 | Deadline | a fixed day, or a fixed number of sessions | stops the loop |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Session → **Export** → Export to Audio File(s) to bounce; Session → **Save As...** for the version.
 

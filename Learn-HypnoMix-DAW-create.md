@@ -1,8 +1,8 @@
 # The Workshop: making new parts with HypnoMix
 
-*teacher mode · HypnoMix Studio · 10 lessons*
+*teacher mode · HypnoDAW · 10 lessons*
 
-A lead sheet, a drum, a bass, a pad, a hook, a texture and a space: made by rule from your own song, heard before you keep them. 10 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+A lead sheet, a drum, a bass, a pad, a hook, a texture and a space: made by rule from your own song, heard before you keep them. 10 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## What a lead sheet is
 
@@ -27,7 +27,7 @@ Nothing is built on a sheet you have not looked at. A sheet read from a recordin
 | Form | \`intro 4, verse 8, chorus 8\` | the names set a starting energy; \`chorus 8@0.9\` sets it yourself |
 | Questions | answer every one: a chord, a key, or \`ok\` for "I checked" | an unanswered question is something the reader was not sure of |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Save the session. `hypnomix leadsheet "Song/" --out lead` reads the session folder.
 2. Or bounce the mix, the drums and the lead vocal and give those files.
@@ -99,7 +99,7 @@ You correct in plain words. `--set "5: Am"` makes bar 5 an Am; `--set "6.3: F/C"
 | --sure | 0.6 | a chord under this confidence becomes a question |
 | --bpm | 0: find it | give the tempo when the beat is followed at half or double speed |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Session, Import, `click-with-song.wav` as a new track, and play it against the session's bars.
 
@@ -174,7 +174,7 @@ Where nothing was measured (a song from nothing, or an instrument with too few h
 | --jitter | 0.6 | the share of the song's own scatter added as white jitter; it can never exceed the song's own |
 | --anchor (feel) | auto | what offsets are measured from; a whole-kit shift of 12 ms or more is taken out as a recording delay |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Zoom a drum region into one bar with the grid showing. A snare just behind the grid line is what `feel` reports, in milliseconds.
 
@@ -249,7 +249,7 @@ You get `take-N.mid` (General MIDI drum notes, editable in any DAW) and `take-N-
 | --vary | 4 | every 4th bar of a section is drawn again so the groove breathes; 0 loops it |
 | --takes | 4 | how many variants to hear before you choose |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Session, Import: choose the `.mid`, Add files as new tracks, Insert at Session start.
 2. Put a drum instrument plug-in on the new MIDI track.
@@ -324,7 +324,7 @@ The report counts what it did: how many notes sit on a kick, how many strong-bea
 | --complexity | 0.3 | passing notes, pick-ups and syncopation |
 | --unsure | safe | what to play under a chord the reader was under 35 percent sure of: safe (roots and fifths), rest or trust |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Session, Import the `.mid` as a new track, put a bass instrument on it, and solo it with the kick.
 
@@ -398,7 +398,7 @@ A **pad** holds the chords under a song. What separates a good one from a clumsy
 | --avoid-vocal | 1 | how firmly the notes keep 3 semitones from the singer's range |
 | --role | pad | comp for rhythmic chords, arp for a running pattern |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Import the `.mid` as a new track, put a pad instrument on it, and loop the bars around a chord change.
 
@@ -473,7 +473,7 @@ These are rule-made tunes, so they are plain. The report measures them (what sha
 | --contour | arch | rise, fall, wave or free |
 | --range | the role's own | the register, as note names like C4-E5 |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Import the `.mid` as a new track, put a lead instrument on it, and play it against the vocal.
 
@@ -548,7 +548,7 @@ A **texture** is sound with no tune to follow: a slow bloom behind a chorus, dus
 | --chaos (chop) | 25 | 0 returns the original; 100 moves almost everything |
 | --bars | the whole file | work on some bars only, like 9-12; an audio take then belongs at that bar |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Session, Import the `.wav` as a new track, Insert at the playhead after placing it at the bar the file name says.
 
@@ -623,7 +623,7 @@ In your DAW the same job is done live with the DAW's own reverb and delay on a s
 | echo --feedback | 0.4 | 0 is one repeat; never above 0.95 |
 | --mix | wet only | a number blends the effect with the untouched source |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Import the wet-only file as a new track under the source, or use ACE Reverb or ACE Delay on a send.
 
@@ -697,7 +697,7 @@ Keep it human. Do not quantise what you played. Edit the notes the tools made: t
 | hear --level | -6 dB | how far under the song's own loudness the part sits |
 | hear --bars | the part's first section | which bars to audition, at most 16 to start |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. HypnoMix Studio gets the files and `import-notes.txt`: Session, Import, Add files as new tracks, Insert at Session start for MIDI.
 

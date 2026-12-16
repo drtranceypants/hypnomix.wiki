@@ -1,8 +1,8 @@
 # Remote control and timecode
 
-*hardware control surfaces (OSC, Mackie Control, Push, generic MIDI) and external sync (LTC, MTC, MMC, MIDI clock) in HypnoMix Studio*
+*hardware control surfaces (OSC, Mackie Control, Push, generic MIDI) and external sync (LTC, MTC, MMC, MIDI clock) in HypnoDAW*
 
-HypnoMix Studio's audio engine can be driven by external hardware controllers, tablet apps, and studio sync clocks. You do not need any of these to record, edit, or mix in the app, but they are there if you want physical faders or need to lock playback to video gear, drum machines, or another recorder.
+HypnoDAW's audio engine can be driven by external hardware controllers, tablet apps, and studio sync clocks. You do not need any of these to record, edit, or mix in the app, but they are there if you want physical faders or need to lock playback to video gear, drum machines, or another recorder.
 
 Right now, switches for control surfaces and sync are **not in Setup yet**. The engine itself already supports them, so today they are turned on through the engine's own configuration files. Setup will show switches for them in a later version.
 
@@ -25,11 +25,11 @@ A control surface lets you press Play and Record, move faders, and toggle mute, 
 - **Push surface:** `<Protocol name="Ableton Push 2" active="1" config=""/>` (the name must be written exactly like this; the pads are detected over USB and MIDI).
 - **Generic MIDI:** `<Protocol name="Generic MIDI" active="1" config="<device>"/>` where `<device>` is the name given inside one of the `.map` files in the engine's `midi_maps` folder.
 
-The engine loads active surfaces automatically the next time HypnoMix Studio opens a session.
+The engine loads active surfaces automatically the next time HypnoDAW opens a session.
 
 ## 2 · Timecode and clock sync
 
-Timecode and clock sync keep two machines playing at the same place and speed. HypnoMix Studio can either **send** timing out to external gear, or **chase** (follow) timing coming in from another device.
+Timecode and clock sync keep two machines playing at the same place and speed. HypnoDAW can either **send** timing out to external gear, or **chase** (follow) timing coming in from another device.
 
 | Option | What it is for | Send or chase |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ Timecode and clock sync keep two machines playing at the same place and speed. H
 
 - **Setup page switches:** Turning control surfaces and sync on or off, picking a sync source or frame rate, and wiring the dedicated sync ports (`LTC-Out`, MTC, MMC, MIDI Clock) are not in Setup yet. They will appear in Setup in a later version.
 - **Interactive MIDI Learn:** Binding a knob or fader by clicking a control and turning hardware is not in the app yet; Generic MIDI uses `.map` files for now.
-- **Hardware checks:** These options are built into the engine, but have not yet been tested end to end in HypnoMix Studio with physical control surfaces or external timecode hardware.
+- **Hardware checks:** These options are built into the engine, but have not yet been tested end to end in HypnoDAW with physical control surfaces or external timecode hardware.
 
 Back to [Choose your setup](Setup) or [DAW mode](DAW).
 

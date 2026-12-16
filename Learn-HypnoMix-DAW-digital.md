@@ -1,8 +1,8 @@
 # Digital audio
 
-*teacher mode · HypnoMix Studio · 5 lessons*
+*teacher mode · HypnoDAW · 5 lessons*
 
-Sample rate, bit depth, headroom, latency, file types and backups. 5 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+Sample rate, bit depth, headroom, latency, file types and backups. 5 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## Sample rate and bit depth
 
@@ -26,7 +26,7 @@ Choose once and leave it. Start the project at 48 kHz (or 44.1 kHz if the song i
 | Bit depth, final CD-style file | 16 bit, with dither | only the last export, never the working files |
 | 96 kHz and above | not needed to start | bigger files and a heavier load for a difference few people can hear |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. The session's sample rate is chosen when you make it, and the interface's rate is in Window → Audio/MIDI Setup: keep them the same.
 2. The session's recording format (for example 24 bit) is in the session's properties, under Media.
@@ -160,7 +160,7 @@ So change the buffer to suit the job. **Recording**: small, around 64 to 128 sam
 | If you hear crackles | raise the buffer one step | the computer needs more time per batch |
 | If recording feels late | lower the buffer one step | less delay, at the cost of more load |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Open Window → Audio/MIDI Setup.
 2. Choose your interface and set the **Buffer size** (and the sample rate).
@@ -305,7 +305,7 @@ For backups, use the **3-2-1 rule**: keep **three** copies of the song, on **two
 | When to save a new version | start of a stage, before a big change, end of the day | gives you a safe place to return to |
 | Backups | 3 copies, 2 kinds of storage, 1 somewhere else | survives a broken drive, a theft or a fire |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Use the Session menu's Save As and Snapshot commands to keep a numbered version.
 2. A HypnoMix Studio session is already a folder with its recordings inside, so copy that whole folder when you back up.

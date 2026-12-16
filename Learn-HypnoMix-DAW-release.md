@@ -1,8 +1,8 @@
 # Releasing
 
-*teacher mode · HypnoMix Studio · 6 lessons*
+*teacher mode · HypnoDAW · 6 lessons*
 
-The files, the metadata, the cover, a distributor, your rights and an archive. 6 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+The files, the metadata, the cover, a distributor, your rights and an archive. 6 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## The files you need
 
@@ -27,7 +27,7 @@ Before you send anything, run `hypnomix qc` on the master. Its help describes it
 | File names | Artist - Title (Master).wav | the same pattern for every file, so nothing is mistaken for another version |
 | Folder | one release folder with Master, Instrumental, Preview, Art and Lyrics inside | everything in one place when you upload |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Session → Export → **Export to Audio File(s)**: WAV, the bit depth and sample rate the distributor asks for.
 2. For the instrumental, mute the vocal tracks and export again with a new file name.
@@ -329,7 +329,7 @@ Add a text file noting the **tempo**, the **key**, the **DAW name and version**,
 | Copies | two, on two kinds of storage, in different places | one drive failing should not lose the song |
 | Check | once a year: open it, play it | a backup you never opened may be broken |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. A HypnoMix Studio session is a self-contained folder, with its audio inside it, so copying the whole session folder is the archive.
 2. For stems: Session → Export → **Stem Export...**, WAV, 24-bit.

@@ -1,8 +1,8 @@
 # Mastering
 
-*teacher mode · HypnoMix Studio · 13 lessons*
+*teacher mode · HypnoDAW · 13 lessons*
 
-What it is, and a good chain to start from. 13 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+What it is, and a good chain to start from. 13 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## What mastering is
 
@@ -72,7 +72,7 @@ No single number tells the whole story. Two songs can both read -14 LUFS and sou
 | True peak | -1 dBTP or lower | leaves room for encoders and cheap converters |
 | Loudness range | often about 4-8 LU for pop and rock, more for acoustic or quiet music | no right answer: it is the shape of your song |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Use HypnoMix Studio's **loudness analysis** (the Loudness step shows where) or a loudness meter plug-in on the master strip. Play the whole song, then read integrated.
 2. Or export the song and run `hypnomix measure` on the file.
@@ -134,7 +134,7 @@ A sensible aim for most pop, rock and acoustic songs is between **-14 and -9 LUF
 | True-peak ceiling | -1 dBTP | safe after the service's own encoding (next lessons) |
 | Apple Music first | about -16 LUFS | Sound Check's reference |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Adjust the master's limiter, then use the loudness analysis or `hypnomix measure` to read the integrated loudness.
 
@@ -178,7 +178,7 @@ Answer: A quiet solo piano piece. Dynamic music loses its shape when it is pushe
 
 Take off anything you put on the master while mixing to make it loud, check the master peaks around -6 dB, and export the whole song as a **24-bit WAV** from the very start to the end of the last ring-out. That bounce is what you master (or what HypnoMix masters for you).
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Session → Export → Export to Audio File(s): WAV, 24-bit, Normalize off.
 
@@ -217,7 +217,7 @@ HypnoMix can build that chain from your DAW's own plug-ins, every gain starting 
 | Limiter ceiling | -1 dBTP | safe after MP3 / AAC |
 | Limiter gain | until about -14 LUFS (streaming) | no more than about 3 dB of limiting on average |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. On the master strip: ACE EQ, ACE Compressor, and a limiter plug-in last (for example the free x42 Digital Peak Limiter, if it is installed on your system).
 2. Or let HypnoMix master the exported WAV: the next step.
@@ -281,7 +281,7 @@ A limiter is not the same as **clipping**. Clipping cuts the tops of the peaks o
 | Release | automatic, or start around 50-200 ms and adjust | too fast distorts bass; too slow smears the beat |
 | Number of limiters | one, last | stacked limiters add distortion |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. On the master strip add a limiter last in the chain (x42 Digital Peak Limiter, if you have it). Set the ceiling to -1 dB and push it while the loudest part plays. If it has a true-peak mode, switch it on.
 
@@ -338,7 +338,7 @@ Turn the limiter's gain up while the loudest part plays until the master reads a
 
 Play a song you love next to yours, also level-matched, and listen for the low end, the brightness and how wide it feels. HypnoMix's `match` lists the differences for you.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Use a loudness meter on the master (HypnoMix Studio's loudness analysis, in its Session menu), or master the WAV with HypnoMix.
 
@@ -442,7 +442,7 @@ Never dither twice. Dither on top of dither adds noise for no gain, so turn it o
 | Sample-rate conversion | do it before dither | dither belongs at the very end |
 | A copy you will process again | dither off | dither only on the final file |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Session → **Export → Export to Audio File(s)**. In the format's settings choose a 16-bit sample format and a dithering type (triangular); for 24-bit choose none.
 
@@ -588,7 +588,7 @@ If you only have a finished stereo file, `hypnomix rebalance` can turn the vocal
 | File name | Song Title (Version).wav | anyone can tell what's inside |
 | Rescue with rebalance | vocals down 1-3 dB at most as a first try | bigger moves also move leakage and artefacts |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Mute all the vocal tracks, then Session → **Export → Export to Audio File(s)** with the master chain on and the main version's settings.
 

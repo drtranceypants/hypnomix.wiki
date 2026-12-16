@@ -37,7 +37,7 @@ When a command is about to write more than about 1 GB of temporary audio, it say
 
 ## What it never touches
 
-- Any audio file a Live, REAPER or HypnoMix Studio project on this computer uses. Projects under Music, Documents, Desktop and the folders you added are read to check.
+- Any audio file a Live, REAPER or HypnoDAW project on this computer uses. Projects under Music, Documents, Desktop and the folders you added are read to check.
 - Files with "final" or "master" in their name, on the Desktop and in Downloads.
 - Anything changed in the last hour, and anything while a job is running.
 - A folder in the temp folder that does not carry a HypnoMix name, unless you click **Clear them** on the list above.

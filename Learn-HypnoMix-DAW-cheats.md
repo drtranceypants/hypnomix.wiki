@@ -1,8 +1,8 @@
 # Cheat sheets
 
-*teacher mode · HypnoMix Studio · 8 lessons*
+*teacher mode · HypnoDAW · 8 lessons*
 
-The numbers and the checklists, one page each. 8 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+The numbers and the checklists, one page each. 8 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## Cheat sheet: the frequency map
 

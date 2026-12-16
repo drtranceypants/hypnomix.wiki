@@ -1,8 +1,8 @@
 # HypnoMix Simpler and Sampler
 
-*Two built-in instruments that play your own sound files · HypnoMix Studio*
+*Two built-in instruments that play your own sound files · HypnoDAW*
 
-HypnoMix Studio has two built-in instruments that play sound files. **HypnoMix Simpler** plays one sample. **HypnoMix Sampler** is the MPE multi-sampler. This page is about loading a sample and the Simpler's controls.
+HypnoDAW has two built-in instruments that play sound files. **HypnoMix Simpler** plays one sample. **HypnoMix Sampler** is the MPE multi-sampler. This page is about loading a sample and the Simpler's controls.
 
 ## Add one and load a sample
 

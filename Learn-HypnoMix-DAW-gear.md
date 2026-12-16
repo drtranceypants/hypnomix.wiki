@@ -1,8 +1,8 @@
 # Your room and your gear
 
-*teacher mode · HypnoMix Studio · 11 lessons*
+*teacher mode · HypnoDAW · 11 lessons*
 
-The interface, microphones, cables, headphones, speakers and the room. 11 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+The interface, microphones, cables, headphones, speakers and the room. 11 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## The audio interface
 
@@ -29,7 +29,7 @@ For a first one, look for: as many inputs as the sources you will record at the 
 | Phantom power | a switch for +48 V (see the pickup patterns lesson) | most condenser microphones need it |
 | Headphone output | its own volume knob; start with it low | headphones can be much louder than speakers |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Open **Window → Audio/MIDI Setup**. Choose the audio system, your interface as the device for input and output, then start the engine.
 

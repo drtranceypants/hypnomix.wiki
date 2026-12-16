@@ -1,6 +1,6 @@
 # Tune & Align: gentle pitch and level fixes for a clip
 
-*HypnoMix Studio listens to a sung clip, shows every note on a pitch grid and suggests small, human-sounding fixes. You can also drag, split, join and nudge notes yourself*
+*HypnoDAW listens to a sung clip, shows every note on a pitch grid and suggests small, human-sounding fixes. You can also drag, split, join and nudge notes yourself*
 
 Tune & Align is for the small stuff: a note that is a touch sharp, a word that is a little quieter than the rest. It keeps the singer's vibrato, slides and feel. It never snaps notes to a grid, and it never changes your original recording.
 

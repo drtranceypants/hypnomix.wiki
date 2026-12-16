@@ -1,8 +1,8 @@
 # When something goes wrong
 
-*teacher mode · HypnoMix Studio · 8 lessons*
+*teacher mode · HypnoDAW · 8 lessons*
 
-No sound, echoes, clicks, hum, feedback, distortion and missing files. 8 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+No sound, echoes, clicks, hum, feedback, distortion and missing files. 8 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## No sound
 
@@ -29,7 +29,7 @@ HypnoMix has a command for its own setup: `hypnomix doctor` checks Python packag
 | 7\. Cables and speakers | Each cable end, the speaker's power switch and volume, the headphone socket | Plug the headphones straight into the interface. If sound appears, the cable or speakers were the fault. |
 | 8\. Sample rate and restart | The sample rate in the DAW against the one the interface uses; then restart the audio engine | A mismatch can give silence or errors. Setting both the same, then toggling the audio engine, clears many odd cases. |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Window → **Audio/MIDI Setup**: choose the device and check its sample rate and buffer.
 2. Look at each track's mute and solo buttons, and at the output button at the bottom of the strip: it should go to the master bus.
@@ -87,7 +87,7 @@ Find the cause by elimination. Mute the interface's direct monitor and see if th
 | Plug-ins on the monitored track | None while recording | Add reverb and pitch correction after the take. A plug-in with latency adds to the delay you hear. |
 | Mic and speakers | Headphones on, speakers off or turned down | Closed-back headphones stop playback from reaching the mic. |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. On the track's strip, the monitoring buttons (**In** and **Disk**): turn the **In** button off if you monitor directly at the interface.
 2. Window → **Audio/MIDI Setup**: reduce the buffer size.
@@ -150,7 +150,7 @@ Two HypnoMix commands help you find them. `hypnomix clicks` finds clicks and cra
 | USB port | Another port, and no hub | A weak or shared port can starve the interface. A direct, powered connection is the most stable. |
 | Background apps and wireless | Close browsers and syncing apps; turn off Wi-Fi and Bluetooth for a session if clicks continue | These steal processing time and can add interference. |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Window → **Audio/MIDI Setup**: raise the buffer size.
 2. For edits, drag the fade handle at the top corners of a region to add a short fade.
@@ -213,7 +213,7 @@ If a recording already has hum and you can't record it again, two HypnoMix comma
 | Unplug to find it | Unplug devices one at a time while you listen | When the hum stops, the last device you unplugged is the cause or part of it. |
 | De-hum last | A narrow notch at the hum frequency and its harmonics, or a tool | This removes the hum but also a little of the music near those frequencies. |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. If you must treat it in the mix: **ACE EQ**, narrow cuts at 50 or 60 Hz and the multiples above it.
 2. Fix it at the source first, before you reach for the EQ.
@@ -272,7 +272,7 @@ Stop it by breaking the loop. Turn the speakers down or turn them off and use he
 | Gain | Keep the mic gain as low as the sound allows | The howl starts when the loop's gain reaches one. Lower gain keeps you safe. |
 | Cut the ringing frequency | A narrow EQ cut where it rings (live sound) | A last resort in a live setting. In a studio, use headphones. |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Turn off the track's input monitoring (the **In** button) while a live mic is on and speakers are playing.
 2. Lower the master fader before you arm a mic.
@@ -336,7 +336,7 @@ Find it by elimination. Look at the meters from the source to the end. The first
 | Plug-ins that add drive | Check amp, saturation, overdrive and clipper plug-ins; bypass them one by one | Drive makes distortion by design. If it is unwanted, turn it down or off. |
 | The file you are listening to | Compare with the original WAV, not an MP3 or streaming copy | A lossy file adds its own harshness. Listen to the lossless original first. |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Watch each strip's meter and the master meter, which show peaks.
 2. Bypass plug-ins one at a time by switching off each plug-in in the processor box while the loud part plays.
@@ -398,7 +398,7 @@ Each fix costs something. A bigger buffer adds delay, so raise it for mixing and
 | Project sample rate | Keep it at 44.1 or 48 kHz unless you have a reason | Doubling the rate roughly doubles the work for most plug-ins. |
 | Disk speed | Work from an internal SSD, not a slow external drive | Many tracks of audio need a disk that can read them all at once. |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. The toolbar shows the DSP load; the xrun counter counts the dropouts.
 2. Right-click a region and choose a **Bounce** option that includes the track's plug-ins; the result is a new audio region.
@@ -461,7 +461,7 @@ Two HypnoMix commands check sets without opening them in Live. `hypnomix refs` c
 | 5\. Offline plug-ins | Install the plug-in again, or replace it with a similar one | The settings may not carry over to a different plug-in. |
 | 6\. Look for backups | The project's backup or autosave folder | An older copy of the project file may open when the latest one won't. |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. HypnoMix Studio keeps backup copies of the session file in the session folder; use one if the session won't open.
 2. Keep the session's **interchange** folder with it, because that is where its audio is stored.

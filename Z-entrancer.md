@@ -1,6 +1,6 @@
 # The Entrancer
 
-*Slow, hypnotic, section-aware bus movement & DJ Mode Slow-Mo · HypnoMix Studio, Ableton Live, and REAPER*
+*Slow, hypnotic, section-aware bus movement & DJ Mode Slow-Mo · HypnoDAW, Ableton Live, and REAPER*
 
 **The Entrancer** is HypnoMix's master and group-bus song-evolution processor. Where *Turnaround* adds short, punchy bar-end fills, The Entrancer adds slow, hypnotic movement across sections so static loops and arrangements breathe over time.
 
@@ -22,7 +22,7 @@
 | Keep Lows (120 Hz) | Splits the bass below 120 Hz around the processor so kick and sub stay solid |
 | Wet/Dry Mix | Blends the processed bus against the dry signal |
 
-## DJ Mode performance rack & Slow-Mo (HypnoMix Studio)
+## DJ Mode performance rack & Slow-Mo (HypnoDAW)
 
 - **Streamlined 1-row top knobs & 1-row bottom faders** (`⌘6`): mounts The Entrancer live on Master or a Drums / Music / Vocals group bus with all 13 performance knobs arranged in one horizontal row at the top, 8 momentary Release FX pads in the middle, and all 7 Isolator, Sub, and Master faders unified in one horizontal row at the bottom, backed by **30 genre-organized presets**.
 - **`Slow-Mo` poly-phrased evolution**: click **Slow-Mo** in the DJ Mode bar to engage slow, tempo-synced poly-phrased knob automations where multiple effects swell in and recede together across sections — sweeping up to 80–90% of max travel without ever pegging knobs at 100%. Choose from **6 musical presets** (*Dream Drift*, *Velvet Tide*, *Gentle Pulse*, *Cosmic Shimmer*, *Dub Currents*, and *Subtle Breathe*) and tempo-synced phrase rates from **`1` to `64` bars** (`1`, `2`, `4`, `8`, `16`, `32`, or `64` bars). Turning a knob by hand biases its evolving range smoothly around your move.
@@ -36,11 +36,11 @@
 
 | Platform | Format | Install / Usage |
 | --- | --- | --- |
-| HypnoMix Studio | Bundled plug-in (`hypnomix_entrancer.lua`) + DJ Mode + offline CLI (`hypnomix entrancer`) | Ships bundled with HypnoMix Studio: open **Plug-ins → HypnoMix Entrancer** on any bus or track, synced to Studio's transport. **DJ Mode** (`⌘6`) drives it live on Master or a Drums/Music/Vocals group bus with 30 genre-organized presets, **Slow-Mo** (6 presets across 1–64 bars), per-knob **On**/**Off** bypass and **Auto** toggles, 3-band live Isolator & kills, **Keep Lows** (120 Hz), full-width Washout **Drop on Beat**, 8 momentary Release FX pads (`Keys 1–8`), one-click **Fill: Master** / **Fill: Drums**, and MIDI Learn (variable Sub Hz shapes the offline render; on an older \<28-port engine plug-in, Isolator and kills shape the offline render only). Offline CLI: `hypnomix entrancer IN.wav --bpm 120 --preset trance_drift`. |
+| HypnoDAW | Bundled plug-in (`hypnomix_entrancer.lua`) + DJ Mode + offline CLI (`hypnomix entrancer`) | Ships bundled with HypnoDAW: open **Plug-ins → HypnoMix Entrancer** on any bus or track, synced to Studio's transport. **DJ Mode** (`⌘6`) drives it live on Master or a Drums/Music/Vocals group bus with 30 genre-organized presets, **Slow-Mo** (6 presets across 1–64 bars), per-knob **On**/**Off** bypass and **Auto** toggles, 3-band live Isolator & kills, **Keep Lows** (120 Hz), full-width Washout **Drop on Beat**, 8 momentary Release FX pads (`Keys 1–8`), one-click **Fill: Master** / **Fill: Drums**, and MIDI Learn (variable Sub Hz shapes the offline render; on an older \<28-port engine plug-in, Isolator and kills shape the offline render only). Offline CLI: `hypnomix entrancer IN.wav --bpm 120 --preset trance_drift`. |
 | Ableton Live | Max for Live audio effect (`HypnoMix Entrancer.amxd`) | Verified in Live 12 (2026-12-10). `hypnomix entrancerdevice` builds and installs into Live's User Library. Exposes 13 controls (Filter, Reverb, Delay Mode/Div/Mix, Washout, Drop, Phaser, Width, Pump, Warmth, Mix, Keep Lows); Trance Amount (1.0), Filter Resonance (0.25), Filter Drift (0), base Reverb Size (0.7), and base Delay Feedback (0.45) are fixed internals to keep the Live bar compact. |
 | REAPER | JSFX (`hypnomix_entrancer.jsfx`) | Verified in REAPER 7.86 (2026-12-10). `hypnomix reaper probes install` (or **Setup → Extras**) copies it into REAPER's `Effects/hypnomix/` folder. The REAPER build is a smaller twin, not a port: a 2-pole DJ filter, a 4-comb reverb (not the 8-line Hall, Plate and Shimmer reverb), 3 delay modes and 3 divisions, one phaser, width, pump and warmth; no isolator, kills or distortion, and its defaults and ranges differ. Its reverb is scaled so it never adds gain at any size, and its output has a soft ceiling: untouched below -1 dBFS, then a smooth knee that never passes 0 dBFS. Bar lengths follow the project's time signature. |
 
-All real-time ports use 20 ms one-pole parameter smoothing to prevent zipper noise and flush denormals out of the reverb and delay tails. In HypnoMix Studio the Entrancer sounds the same at any audio buffer size. Tape and Warm saturation (and Warmth with either) run at twice the sample rate there and in the Live device, so heavy drive adds little false tone (aliasing); Tube keeps its original sound. Warmth in the REAPER build runs at twice the sample rate too.
+All real-time ports use 20 ms one-pole parameter smoothing to prevent zipper noise and flush denormals out of the reverb and delay tails. In HypnoDAW the Entrancer sounds the same at any audio buffer size. Tape and Warm saturation (and Warmth with either) run at twice the sample rate there and in the Live device, so heavy drive adds little false tone (aliasing); Tube keeps its original sound. Warmth in the REAPER build runs at twice the sample rate too.
 
 ---
 

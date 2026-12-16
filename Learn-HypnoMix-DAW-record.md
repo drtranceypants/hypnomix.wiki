@@ -1,8 +1,8 @@
 # Your first recording
 
-*teacher mode · HypnoMix Studio · 15 lessons*
+*teacher mode · HypnoDAW · 15 lessons*
 
-Tempo, the click, a beat to play over, a track that's ready, the right level. 15 lessons, in HypnoMix Studio. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
+Tempo, the click, a beat to play over, a track that's ready, the right level. 15 lessons, in HypnoDAW. In the app, the **Teacher** tab teaches the same lessons, with audio examples and quizzes.
 
 ## Choose a tempo
 
@@ -10,7 +10,7 @@ Before you record, give the song a tempo. Tap your foot to the song and count: m
 
 Not sure? Pick something close; you can change the tempo before you record, not easily after.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Double-click the tempo marker at the start of the Tempo ruler and type the BPM.
 
@@ -54,7 +54,7 @@ It doesn't make you a machine. Play with it, not \*at\* it: being a little ahead
 
 In your headphones, not the speakers: a click in the room ends up on the vocal mic.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Click the **Click** button in the toolbar so it lights up.
 2. In the Transport menu, choose **Record w/Count-In**: HypnoMix Studio clicks two bars before it starts recording.
@@ -103,7 +103,7 @@ HypnoMix can add a four-bar beat: kick, snare on 2 and 4, eighth-note hi-hats, w
 - **Velocity**: how hard a note is played, 1 to 127.
 - **Loop**: a clip or region that repeats.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Track → Add Track: a **MIDI track** with an instrument (ACE Reasonable Synth, or a drum plug-in you have).
 2. Draw a region with the Draw tool (D) and click notes in.
@@ -157,7 +157,7 @@ Use one path or the other, not both. If you hear a doubled, slightly echoing voi
 | Buffer size while mixing | 256 to 1024 samples | latency no longer matters, and plug-ins run more safely |
 | Round trip | about 10 ms or less | beyond this most players feel the delay |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. On the track's strip, use the input monitoring buttons (**In** and **Disk**) to choose whether you hear the live input or the recorded track.
 2. With direct monitoring on the interface, set the track so the DAW's own input monitoring is off.
@@ -215,7 +215,7 @@ Many DAWs and interfaces can send a different mix to the performer than the one 
 | Reverb on the voice | a little, in the headphones only | a touch of room feels better to sing into |
 | Overall headphone level | comfortable and well below pain, never loud | loud headphones leak into the mic and damage hearing |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Make a bus and send each track to it with an aux send, then route the bus to the headphone output of your interface.
 
@@ -271,7 +271,7 @@ Use a **tuner**, not the ear alone. Your DAW has a tuner of its own (see below),
 | How close to be | within about 5 cents on every string | a few cents is hard to hear; about 30 cents sounds sour |
 | Re-tune | at the start of each session and between takes | strings drift as they warm, and bends move them |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Add a tuner plug-in to the strip if you have one, or use a tuner app or clip-on tuner, and play one string at a time.
 
@@ -321,7 +321,7 @@ Then **arm** it: the red record button on the track. Only armed tracks record. *
 - **Monitoring**: hearing the input through the track while you play.
 - **Mono / stereo**: one mic or one guitar is mono (one input). A keyboard's left and right outputs are stereo (two).
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Track → Add Track, Bus or VCA…: an Audio track, Mono, named Vocal.
 2. In the Mixer, the input button at the top of the strip: choose the interface input (capture_1).
@@ -373,7 +373,7 @@ HypnoMix can listen to your input for about 15 seconds while you sing or play yo
 | Recording format | 24-bit, 44.1 or 48 kHz | 24-bit keeps quiet parts clean at sensible levels |
 | Mic distance (vocal) | a hand's width, with a pop filter | closer is boomier, further is roomier |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. With the track armed, watch the strip's meter while you sing, and set the interface's knob.
 
@@ -426,7 +426,7 @@ Watch the level: it should peak around -12 to -6 dBFS on your loudest line, and 
 | Takes per section | three to five | enough to choose from without tiring the voice |
 | Warm-up | about ten minutes, easy and quiet | a cold voice strains; a warm one is steadier |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Arm the track, set the interface's gain while you sing the loudest line, and record whole takes.
 
@@ -483,7 +483,7 @@ No amp? An **amp-style plug-in** in your DAW is a fine way to hear a guitar soun
 | Bass tracks | a DI and an amp mic, kept as two tracks | blend them later; check they line up in time and polarity |
 | Strings | fresh, stretched in | old strings sound dull and drift out of tune |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. For both: arm two tracks on two inputs and record together.
 2. To hear an amp sound, add an amp-style plug-in to the track, and record the clean signal on a separate track or with the plug-in after the recording point.
@@ -533,7 +533,7 @@ When you're done, stop, unarm the track, and listen back once without touching a
 - **Comping**: building one best performance from the best parts of several takes.
 - **Punch in**: recording over just a few bars to fix one spot.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Shift+R enables the session's record, then Space starts it (or the big record and play buttons). Space again stops.
 2. Recording again over the same spot stacks a new region on top (Layers in the track's context menu).
@@ -583,7 +583,7 @@ Give yourself a bar or two before the part (a pre-roll) so you can feel the song
 - **Take lane**: a row under the track that shows each take, so you can compare them and choose between them.
 - **Pre-roll**: playing the song for a bar or two before the punch in, so you feel the music before you record.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Set the punch range around the part and switch on **Punch In** and **Punch Out**, then record: HypnoMix Studio records only inside the range.
 2. Each pass is a new region on a layer above the last; the track's context menu has the Layers options to show them.
@@ -640,7 +640,7 @@ Doubles and harmonies are as good as their timing: words that start together sou
 | Panning | a little left and right, or one wide | separates the two so they sound like two voices, not a louder one |
 | Harmonies | about 1.5 dB lower than the part they sit under | harmonies colour the melody; they should not cover it |
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Make a second track, record the same part again, and pan it with the strip's pan control.
 2. For tighter timing, export the parts from the same bar and use `hypnomix vocalign`.
@@ -690,7 +690,7 @@ Stop when a take has the right emotion. Singers and players get worse as they ti
 - **Comp list**: a list of which take to use for each section when building one best performance.
 - **Take naming**: a short label on each take (such as Vox_V1_T3) so you can find it later.
 
-**In HypnoMix Studio**
+**In HypnoDAW**
 
 1. Double-click a region's name to rename it, and keep older layers until the song is done.
 
@@ -766,7 +766,7 @@ Answer: Technical problems such as clicks, level jumps, drift, hum and hiss. It 
 
 **Read next:** `hypnomix takes` · [first-pass](First-pass) · [When a take is good enough, and keeping your takes](Learn-HypnoMix-DAW-record)
 
-> HypnoMix Studio gets the short version for now: HypnoMix can read and sca HypnoMix Studio sessions (`.ardour`), but the Teacher can't do the hands-on steps there yet, so every step here is done by hand.
+> HypnoDAW gets the short version for now: HypnoMix can read and scan HypnoDAW sessions (`.ardour`), but the Teacher can't do the hands-on steps there yet, so every step here is done by hand.
 
 ---
 

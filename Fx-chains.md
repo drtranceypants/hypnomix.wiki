@@ -14,7 +14,7 @@ An FX chain is a saved list of effects in order, with every setting. Instead of 
 
 Once a chain is loaded, a **Bypass chain** button appears at the top of the panel. Press it to switch all of that chain's devices off (the inserts stay), and again to switch them back on, so you can hear what the chain does. It forgets the chain if you change the inserts yourself.
 
-Loading needs the HypnoMix Studio engine to be running with a session open. **Just after installing**, the engine scans your plug-ins for a couple of minutes. If you load a chain during that scan, the panel says so ("Your plug-ins are still being scanned"), waits, tries again every two seconds and loads the chain when the scan finishes. Press **Cancel** to stop waiting; plug-ins that are still being scanned are never reported as missing.
+Loading needs the HypnoDAW engine to be running with a session open. **Just after installing**, the engine scans your plug-ins for a couple of minutes. If you load a chain during that scan, the panel says so ("Your plug-ins are still being scanned"), waits, tries again every two seconds and loads the chain when the scan finishes. Press **Cancel** to stop waiting; plug-ins that are still being scanned are never reported as missing.
 
 ## Find the right chain
 

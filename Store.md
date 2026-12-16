@@ -8,7 +8,7 @@ The **Store** tab in the app is a short, checked list of free plug-ins and sound
 
 ## Made by HypnoMix
 
-At the top of the Store in HypnoMix Studio, a **Made by HypnoMix** section shows our own plug-ins, the nine Hypno Suite effects and instruments. They are free and come with HypnoMix, so their cards have no download button: each says **Included with HypnoMix**, and **Open in Setup → Extras** opens the Guided Setup straight on its Extras step, where optional parts are installed. Each card shows the first sentence of what the plug-in does. The Store's plug-in type filter applies to this section as well (pick Synth and only first-party synths stay). The Store's search covers them too (try a plug-in name, "guitar" or "VST3"), and the section hides itself when nothing in it matches. They are not counted among the free plug-ins from other makers below.
+At the top of the Store in HypnoDAW, a **Made by HypnoMix** section shows our own plug-ins, the nine Hypno Suite effects and instruments. They are free and come with HypnoMix, so their cards have no download button: each says **Included with HypnoMix**, and **Open in Setup → Extras** opens the Guided Setup straight on its Extras step, where optional parts are installed. Each card shows the first sentence of what the plug-in does. The Store's plug-in type filter applies to this section as well (pick Synth and only first-party synths stay). The Store's search covers them too (try a plug-in name, "guitar" or "VST3"), and the section hides itself when nothing in it matches. They are not counted among the free plug-ins from other makers below.
 
 ## What is new
 
@@ -20,7 +20,7 @@ At the top of the Store in HypnoMix Studio, a **Made by HypnoMix** section shows
 
 MPE (MIDI Polyphonic Expression) lets every note you hold carry its own pitch bend, pressure and slide, instead of sharing one of each with all the other notes. It only does something when your controller sends it and the instrument has MPE switched on, which most instruments leave off until you turn it on.
 
-Items that work with MPE carry a small mark on their card (**MPE**, **MPE (partial)** or **MPE tool**, explained below), and the **MPE** box beside the other filters shows only the marked ones (in a terminal, `hypnomix store list --mpe`). Open **Details** and the MPE line says, in one sentence, what the maker documents and where it is switched on in that instrument. The mark means "the maker says so", not "heard here". There are three marks. **MPE**: the maker documents MPE and how to switch it on (7 items). **MPE (partial)**: the maker only hints at it, or you build the MPE part yourself (4 items: Dexed's release notes call its support "initial" and no page says how to switch it on; Vaporizer2's release notes mention MPE fixes only; plugdata and Cardinal are patching environments with an MPE input object or module and no ready-made MPE voice). **MPE tool**: not an instrument (1 item: a small MIDI plug-in that adds MPE to a keyboard that lacks it; your DAW has to pass its output on). The MPE box shows all three. None of them has been played in HypnoMix Studio yet.
+Items that work with MPE carry a small mark on their card (**MPE**, **MPE (partial)** or **MPE tool**, explained below), and the **MPE** box beside the other filters shows only the marked ones (in a terminal, `hypnomix store list --mpe`). Open **Details** and the MPE line says, in one sentence, what the maker documents and where it is switched on in that instrument. The mark means "the maker says so", not "heard here". There are three marks. **MPE**: the maker documents MPE and how to switch it on (7 items). **MPE (partial)**: the maker only hints at it, or you build the MPE part yourself (4 items: Dexed's release notes call its support "initial" and no page says how to switch it on; Vaporizer2's release notes mention MPE fixes only; plugdata and Cardinal are patching environments with an MPE input object or module and no ready-made MPE voice). **MPE tool**: not an instrument (1 item: a small MIDI plug-in that adds MPE to a keyboard that lacks it; your DAW has to pass its output on). The MPE box shows all three. None of them has been played in HypnoDAW yet.
 
 ## What happens when you press Install
 
@@ -60,7 +60,7 @@ Uninstall removes exactly the paths the app wrote down, and only if each is one 
 
 ## After installing
 
-Your DAW finds new plug-ins the next time it starts or rescans them. If HypnoMix Studio's engine is connected the store asks it to rescan, but its MCP surface has no rescan tool yet, so the app tells you to rescan in the DAW's Plugin Manager or restart it. SFZ instruments and drum kits play in **sfizz**, which is also in the store: load the `.sfz` file from the item's folder.
+Your DAW finds new plug-ins the next time it starts or rescans them. If HypnoDAW's engine is connected the store asks it to rescan, but its MCP surface has no rescan tool yet, so the app tells you to rescan in the DAW's Plugin Manager or restart it. SFZ instruments and drum kits play in **sfizz**, which is also in the store: load the `.sfz` file from the item's folder.
 
 ## Licences
 
