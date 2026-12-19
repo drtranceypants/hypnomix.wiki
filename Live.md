@@ -156,6 +156,28 @@ hypnomix inventory "Song.als" --json inventory.json --md inventory.md
 
 It reads every track (audio, MIDI, group, return, Main) in chain order: stock device parameters with automation flags, rack chains and 16 macro controls with mappings, Max for Live patch paths, and third-party plug-ins (format, vendor, VST3 class id, AU four-char codes, plain XML parameters, and opaque state blobs reported only as byte count and SHA-256).
 
+## 8. Companion Max for Live Suite Devices
+
+Four additional Max for Live Audio Effects integrate HypnoMix directly into Ableton Live's track strip (drag from **User Library -> Presets -> Audio Effects -> Max Audio Effect**):
+
+- **HypnoMix AI Chat** (`hypnomix chatdevice`): floating AI assistant chat window inside Live with 3-tier permissions and per-turn undo.
+- **HypnoMix AI Arranger** (`hypnomix arrangerdevice`): AI part generation and loop redo inside Live.
+- **HypnoRemix** (`hypnomix remixerdevice`): 19-control remix strip, autonomous critic ratchet, HypnoMaster export, and 64-pad micro-sample slicer. A new kit is built in a temporary folder and only then replaces the old pads, so a failed build leaves your last kit alone; sources longer than 15 minutes are skipped and listed.
+- **HypnoMix Snapshot A-B** (`hypnomix abdevice`): standalone A/B/C/D whole-set mix snapshots with loudness-matched trim. Press Store A (or B, C, D) to save the mix, then press a slot to bring it back. Recall follows each track by identity, so inserting a track in between is safe; a track that was deleted or renamed is skipped and counted. Snapshots last until the Live set is closed.
+
+### HypnoRemix in plain words
+
+- **Generate** adds new tracks named `[HypnoRemix] ...` and never touches your own clips. The first time you press Generate or Ratchet, HypnoRemix saves your mix (levels, pans, mutes). **Restore Mix** puts every track back to that saved mix, even if you have moved or deleted tracks since, and the next change saves a fresh copy.
+- **Ratchet** listens to a short capture, then nudges levels. Across all its passes a track never moves more than 3 dB from the saved mix, and pad or reverb moves only touch HypnoRemix's own tracks. If a vocal group and its tracks inside both match, only the group moves. Plain "Lead Guitar" or "Lead Synth" tracks are not treated as vocals.
+- **Capture first**: play the song while it captures. A silent capture is refused ("Capture was silent - play the song while capturing") instead of adding quiet stems.
+- **Master** captures the whole song (the loop region if looping is on), then runs HypnoMaster and shows the measured loudness and true peak. If HypnoMaster is not available it says "Quick master" and the file is named `..._QuickMaster`. The WAV and MP3 share one version number, nothing in `~/Desktop/HypnoMix/Ableton_Live_M4L/` is ever overwritten, and the MP3 is reported only if it really exists.
+- **Tuning** is gentle by default: 35 percent, only notes more than 20 cents off, never more than 25 cents of shift.
+- **Release Gate**: the report says how many checks really ran. Without the full Release Gate it says "2 basic checks passed - full Release Gate not installed".
+- **No Python?** The device tries its own Python, then `python3` on your PATH, and shows "Bridge: Offline - Python not found" instead of crashing Max.
+- **Safety**: HypnoRemix's helper only answers requests from this Mac (the device itself). Web pages can't send it commands, and it only opens audio files (WAV, AIFF, FLAC, MP3, M4A, OGG) up to 15 minutes long. Running it for another computer (`--allow-remote`) needs a shared password in `HYPNOREMIX_TOKEN`. When it copies a 64-pad kit into your kits folder, the old pads are replaced only after every new pad has been copied.
+- **Old device name**: installing or updating HypnoRemix moves a leftover `HypnoMix Remixer` folder (if it holds only HypnoMix's own files) into `~/.hypnomix/backups/`, so you do not see two devices.
+- The fader mapping (0 dB = 0.85, about 0.025 per dB from -18 dB up to +6 dB) has not yet been checked in a real Live set.
+
 ## Limits (to verify on your machine)
 
 - HypnoMix's list of tested versions is Live 11 and Live 12 (the checks on real sets so far were in Live 12). A set saved by a newer major version of Live is read with one warning line, and the tools that write a new set refuse it unless forced (`HYPNOMIX_FORCE_LIVE_VERSION=1`, or `--force-live-version` on a command that has it).

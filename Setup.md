@@ -14,6 +14,8 @@ Its engine is a separate program under the GNU General Public License (version 2
 
 Everything below works with the DAW you have.
 
+**HypnoMix's own plug-ins.** Setup's **Extras** step (and a question the first time the app opens after Setup) lists HypnoMix's plug-ins, which come inside the app: **Install all**, **Install chosen** or **Not now**. They are copied into your own plug-in folders, an older same-name plug-in is saved to `~/.hypnomix/plugin-backups/` first, in its own folder each time (two installs never share one), a plug-in you already have in a newer version is skipped, one that only partly installed is reported as partly installed, and the old copy stays put if the new one can't be moved in, and you restart your music program (or rescan plug-ins) afterwards. HypnoJam's AI engine and model (about 25 GB) is an optional download listed there, unticked, with progress, Cancel and a checksum. [Install](Install) has the details.
+
 ## 1 · Your DAW
 
 | DAW | reads the project | writes your approved fixes | works in the open DAW | read |

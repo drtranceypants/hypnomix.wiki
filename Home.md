@@ -1,6 +1,6 @@
 # HypnoMix wiki
 
-This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 172 pages, in the site's order, each with the start of what it says.
+This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 173 pages, in the site's order, each with the start of what it says.
 
 ## Start here
 
@@ -66,6 +66,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 - [Chain Library: ready-made effect chains](Fx-chains): The Chain Library button in the device rack opens a library of effect chains. Six starter chains (a vocal chain, a drum bus, an acoustic polish, a wide synth pad, a tight bass and a gentle master glue) come with HypnoMix. Load one and its devices are added to the selected track with their settings; save the selected track's inserts as your own chain; export your chains to a .json file and import someone else's.
 - [Chord Track: the song's chords on the timeline](Chord-track): The Chord Track is a lane at the top of the Arrangement where the song's chords sit as blocks (Am7, F/A, G…). Start from a genre's typical progression in your key, let HypnoDAW listen to an audio clip and write the chords it hears, edit any block, then send the chords to a new MIDI track, with the voicing and pattern you choose, to play them with any instrument, and see them as shading in the Piano Roll. The chords are saved with the session.
 - [Tune & Align: gentle pitch and level fixes for a clip](Tune-align): Right-click an audio clip and choose Tune & Align. The app reads each note, marks the ones that are a little out of tune, moves them only part of the way, and never touches a note that clashes with the chord until you say so. You hear the original and the tuned version, then Apply writes a new "(tuned)" file and leaves your original alone.
+- [AI Arranger](AI-arranger): The AI Arranger listens to the tracks you choose and writes one new part for them, such as a bass line, drums or strings, in the song's tempo and key. It can also rewrite a section of one track. Every result lands on a new track, so your own recordings are never changed.
 - [The complete course: make a song from scratch in HypnoDAW](Learn-HypnoMix-DAW): The complete course, A to Z: from what sound is to releasing your song, with HypnoDAW as your DAW. 148 short lessons in 14 chapters, with audio examples, exercises and quizzes. In the app, the Teacher tab teaches the same course and keeps your place; the Glossary lists every word. New and short of time?
 - [Guided tour: HypnoDAW](Tour-HypnoMix-DAW): For people who already record and mix: HypnoDAW, its devices, and the loop from scan to master. In the app, the Teacher tab walks you through the same steps, and can do the hands-on ones for you (it asks first). What HypnoDAW is, and where to get it.
 - [Sound and hearing](Learn-HypnoMix-DAW-sound): What sound is, how we hear it, and the numbers that describe it. 9 lessons, in HypnoDAW. In the app, the Teacher tab teaches the same lessons, with audio examples and quizzes. What HypnoDAW is, and where to get it.
@@ -218,7 +219,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 - [What it takes off your plate](Chores): What stays yours: the playing, the sounds, the effects, the arrangement and every taste call. HypnoMix asks before anything that changes how the song feels, shows what is deliberate (your automation, your long reverb tail) on every review so nobody "fixes" it, and never overwrites a file.
 - [What it can do](Features): Every HypnoMix command, grouped the way you'll use them: the first pass, clean-up in the set, vocals and recordings, tempo and feel, the engineer and the release, making new parts and textures, measuring, and working inside Live.
 - [What's next](Next): What comes next is opening everything the newest release added in real DAWs and on real songs. After that: colour for HypnoDAW, checking Windows parity on Windows, a private access token for shared computers, then readers for more DAWs.
-- [Command reference](Commands): All 135 HypnoMix commands, by group, in one line each.
+- [Command reference](Commands): All 138 HypnoMix commands, by group, in one line each.
 - [Glossary](Glossary): Every word the lessons teach, A to Z, with the lesson that explains it. In the app, the Teacher tab has the same list with a filter.
 
 ## FAQ

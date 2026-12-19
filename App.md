@@ -68,7 +68,7 @@ For a Live set, REAPER project or HypnoDAW session, the first pass also lists th
 
 ## Recommended plug-ins (HypnoMix's own)
 
-For a Live set or REAPER project, the review also shows a checklist of HypnoMix's own plug-ins, one card per track with Main last: a de-esser on a vocal, a light compressor, a Saturator at a low drive where the scan finds a thin or dull sound, a Utility where it finds a phase or width problem, and a limiter on Main. Each has a tick and one plain line about why, and everything starts ticked. **Tick all** / **Untick all** switches every box, and your choice is kept for that scan. It is advice only: **Write N plug-ins to the handoff list** saves the ticked list as `PLUGINS-TO-ADD.md` and `plugins-to-add.json` in the scan's handoff folder, and nothing is added to your Live set or REAPER project. In HypnoDAW the same list can be applied for you after a Quick Mix & Master scan.
+For a Live set or REAPER project, the review also shows a checklist of HypnoMix's own plug-ins, one card per track with Main last: a de-esser on a vocal, a light compressor, a Saturator at a low drive where the scan finds a thin or dull sound, a Utility where it finds a phase or width problem, and a limiter on Main. Each has a tick and one plain line about why, and everything starts ticked. **Tick all** / **Untick all** switches every box, and your choice is kept for that scan. It is advice only: **Write N plug-ins to the handoff list** saves the ticked list as `PLUGINS-TO-ADD.md` and `plugins-to-add.json` in the scan's handoff folder, and nothing is added to your Live set or REAPER project. In HypnoDAW the same list can be applied for you after any Review scan, together with Apply All.
 
 ## The screens
 

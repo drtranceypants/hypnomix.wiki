@@ -70,6 +70,7 @@
 - [Chain Library: ready-made effect chains](Fx-chains)
 - [Chord Track: the song's chords on the timeline](Chord-track)
 - [Tune & Align: gentle pitch and level fixes for a clip](Tune-align)
+- [AI Arranger](AI-arranger)
 - [The complete course: make a song from scratch in HypnoDAW](Learn-HypnoMix-DAW)
 - [Guided tour: HypnoDAW](Tour-HypnoMix-DAW)
 - [Sound and hearing](Learn-HypnoMix-DAW-sound)

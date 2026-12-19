@@ -1,6 +1,6 @@
 # Command reference
 
-*all 135 commands, by group, in one line each*
+*all 138 commands, by group, in one line each*
 
 Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full options and examples. Commands that change a Live set or a REAPER project always write a new one next to the original.
 
@@ -173,6 +173,9 @@ Run `hypnomix` for this list, `hypnomix <command> -h` for a command's full optio
 | `app` | the first pass in a window: choose a song, hear each fix, approve, apply (this computer only) |
 | `device` | make the Max for Live device: review from inside Live, and jump Live to each finding |
 | `chatdevice` | make the HypnoMix AI Chat device: floating AI assistant chat window inside Live |
+| `arrangerdevice` | make the HypnoMix AI Arranger device: AI part generation and loop redo inside Live |
+| `remixerdevice` | make the HypnoRemix device: AI song remixer, critic ratchet, HypnoMaster, and 64-pad micro-sample kit inside Live |
+| `abdevice` | make the HypnoMix Snapshot A-B device: whole-set A/B/C/D mix snapshots inside Live |
 | `aligndevice` | make the Hypnomix Align device: align a vocal stack from inside Live |
 | `turnarounddevice` | make the HypnoMix Turnaround device: turnarounds, glitches and fills at the end of every phrase, live in Live |
 | `entrancerdevice` | make the HypnoMix Entrancer device: bipolar filter, reverb wash, tempo delay, phaser, width, pump and warmth, live in Live |
