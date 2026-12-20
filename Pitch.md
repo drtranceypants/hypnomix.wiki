@@ -110,6 +110,7 @@ the parts that changed.
 | short notes left alone, partial fix up to 0.4 s | `--ornament 0 --full-length 0` |
 | confirmed notes fixed up to 45 cents off | `--confirmed-max 0` |
 | fast pitch tracking | `HYPNOMIX_TUNE_FAST_VITERBI=0` |
+| pitch candidates for all frames at once (same numbers) | `HYPNOMIX_FAST_PYIN=0` |
 
 The tuning guide: [Vocal production](Vocal-production).
 
