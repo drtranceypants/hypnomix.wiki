@@ -118,6 +118,7 @@
 - [Mixing in Live](Skill-live-mixing)
 - [Mastering engineer](Skill-mastering-engineer)
 - [Mix engineer](Skill-mix-engineer)
+- [Remix Production Playbook (HypnoDAW)](Skill-remix-production)
 - [Tracking session](Skill-tracking-session)
 - [Subagent: hypnomix-scanner](Agent-hypnomix-scanner)
 

@@ -1,6 +1,6 @@
 # HypnoMix wiki
 
-This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 173 pages, in the site's order, each with the start of what it says.
+This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfieldenterprises.org/wiki/), which is also the Wiki tab of the app. 174 pages, in the site's order, each with the start of what it says.
 
 ## Start here
 
@@ -106,6 +106,7 @@ This wiki is a copy of [the wiki on the HypnoMix site](https://hypnomix.bradfiel
 - [Mixing in Live](Skill-live-mixing): Mix inside the open Ableton Live set with HypnoMix through AbletonOSC: exact fader dB, sends, pans, any device or plug-in parameter (VST/AU, no mouse or screen control), looped A/B captures measured against the person's profile. Use when someone wants changes made in their Live session rather than on exported files.
 - [Mastering engineer](Skill-mastering-engineer): Master a stereo mix for release with HypnoMix (loudness target, reference matching, codec-safe peaks, QC), and explain the chain. Use when someone wants a song mastered, louder, "ready for Spotify", compared to a reference, or checked before release.
 - [Mix engineer](Skill-mix-engineer): Turn unmixed stems or rough demos into a finished, mastered song with HypnoMix, explaining every decision. Use when someone hands over stems, a multitrack export, or a demo and wants it mixed, cleaned up, balanced, or "made to sound like a real song".
+- [Remix Production Playbook (HypnoDAW)](Skill-remix-production): Non-destructive remixing, vocal & harmony preservation, short-section auditioning, and pre-flight bounce checks in HypnoDAW.
 - [Tracking session](Skill-tracking-session): Run a recording session for real instruments and vocals in Ableton Live with HypnoMix: set input gain, route and arm tracks, punch-record takes, pick and comp the best take, align doubles, even out clip levels. Use when someone is about to record, is recording, or has raw takes to sort out.
 - [Subagent: hypnomix-scanner](Agent-hypnomix-scanner): Runs ONE group of the HypnoMix first-pass scan (names, files, clips, timing, vocals, effects, devices, mix, noise, intent, structure or stems for a Live set; recordings or stems for a folder of audio; REAPER projects and HypnoMix Studio sessions have their own groups, see \`hypnomix scan -h\`) and returns a short plain-English summary. Read-only. Used by the first-pass skill, several at once, to scan a song in parallel.
 

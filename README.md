@@ -28,13 +28,26 @@ prep pass (clicks, clipping, plosives, breaths, noise, silence, fades) …
 → My Song (automix).wav · My Song (master).wav · MIX NOTES.md · recipe.json
 ```
 
+## What's new in v2.1.1
+
+`v2.1.1` adds the Release Gate and a HypnoRemix critic that learns from it, and fixes the Windows plug-ins and silent drum kits (see [CHANGELOG.md](Changelog)):
+
+- **Release Gate:** 10 checks on a finished mix or master (clicks, clipping, true peak, loudness, sudden jumps, tonal balance, compressor wobble, stereo and mono safety, vocal level, start and end), tuned on approved masters. What only an ear can judge comes back as times to listen to, not failures.
+- **A sharper Assistant:** it sees a map of your open session with every message, warns about a soloed track before a bounce, loads specialist playbooks such as remix production only when needed, and asks before it remembers a new preference. Long chats cost less, too.
+- **HypnoRemix critic:** each pass runs the Release Gate and nudges only your vocals and HypnoRemix's own layers, never more than 3 dB in total. It stops when only hand fixes are left, and **Master** checks the finished master and its MP3.
+- **All 12 plug-ins on Windows:** HypnoSampler, HypnoDrumGate and HypnoShimmer join the other nine in the Windows installers, and the build stops if any one is missing or fails to load.
+- **HypnoJam only where it can play:** its AI engine runs only on Apple-silicon Macs, so on Windows and Intel Macs Setup shows it greyed out instead of installing a plug-in that stays silent.
+- **Silent drum kits fixed:** older imported HypnoDAW sessions whose drum kit pointed at a missing file are repaired when you open them, with a backup.
+- **Faster lead sheet:** a 3-minute song takes about 2 seconds instead of 9, with the same chords.
+- **Smaller fixes:** Codex in the Assistant runs session tools, Voice Mode says when a permission prompt is hidden, and the Session view's Follow Action button is easier to click on Windows.
+
 ## What's new in v2.1.0
 
 `v2.1.0` includes everything from the unpublished `v2.0.9` and adds plug-in recommendations, a whole-song A | B and HypnoMix's own plug-ins in the Mac installers (see [CHANGELOG.md](Changelog)):
 
 - **Review recommends HypnoMix's own plug-ins on every track and Main:** HypnoVocal on vocals, HypnoChannel on instruments, a Drum Buss, Saturator or Multiband where the scan calls for one, and one limiter kept last on Main. Undo removes only what it added.
 - **Whole-song A | B in Arrange:** **Apply All** keeps a muted copy of your original next to every track it changed, and the **A | B** button flips the whole song between your original and the fixed mix while it plays.
-- **HypnoMix's plug-ins come inside the Mac installers:** HypnoBass, HypnoBoard, HypnoHarmony, HypnoJam, HypnoMaster, HypnoChannel, HypnoVocal, HypnoBalance and The Hypnotizer install from Setup in one click, with a backup of any copy you already have. The Windows installer doesn't include them yet; they still need porting to Microsoft's compiler.
+- **HypnoMix's plug-ins come inside the Mac and Windows installers:** HypnoBass, HypnoBoard, HypnoHarmony, HypnoJam, HypnoMaster, HypnoChannel, HypnoVocal, HypnoBalance and The Hypnotizer install from Setup in one click, with a backup of any copy you already have. On Windows (from `v2.1.1`) they are copied into your own `Programs\Common\CLAP` and `VST3` folders, so no admin password is needed.
 - **Faster analysis, same decisions:** vocal-stack warping, pad scoring and true peak are faster, with tests that check they decide exactly what the slower versions did.
 - **Live devices:** HypnoRemix and AI Chat follow Live's own fader curve below −18 dB, group tracks no longer fill Max's console with errors, and the devices check for a closed app every 4.5 seconds instead of every 0.9.
 - **Safer Undo, Assistant and installs:** Undo stops at the first step it can't undo, the Assistant asks first before opening sessions or importing audio, the HypnoRemix helper refuses requests from web pages, and a Windows update that stops on a busy file tries once more.
@@ -501,7 +514,7 @@ The engine's source is public at https://github.com/drtranceypants/hypnomix-daw.
 
 **The easy way: download an installer.** Every installer carries its own Python, ffmpeg and Rubber Band (the official GPL program, run on its own; its licence and source are in the app's `licenses/rubberband` folder and attached to every release), so there is nothing else to set up.
 
-**HypnoMix's own plug-ins come inside the app.** HypnoBass, HypnoBoard, HypnoHarmony, HypnoJam, HypnoMaster, HypnoChannel, HypnoVocal, HypnoBalance and The Hypnotizer (CLAP, VST3 and, on a Mac, Audio Unit; source in [`native/`](https://github.com/drtranceypants/hypnomix/blob/main/native)) are inside every installer. The first time the app opens after Setup it asks **Install the HypnoMix plug-ins (recommended)**: **Install all**, **Install chosen** or **Not now** (the same list is in Setup, Extras). They are copied into your own plug-in folders, so no password is needed, and anything with the same name is saved to `~/.hypnomix/plugin-backups/` first. Restart your music program afterwards so it finds them. HypnoJam's AI engine and model (about 25 GB) is not in the installer: it is an optional download in the same list. To build them yourself: `tools/build_native_plugins.sh` (Mac) or `tools\build_native_plugins.ps1` (Windows).
+**HypnoMix's own plug-ins come inside the app.** HypnoBass, HypnoBoard, HypnoHarmony, HypnoJam, HypnoMaster, HypnoChannel, HypnoVocal, HypnoBalance and The Hypnotizer (CLAP and VST3 on Mac and Windows, plus Audio Unit on a Mac; source in [`native/`](https://github.com/drtranceypants/hypnomix/blob/main/native)) are inside every installer. The first time the app opens after Setup it asks **Install the HypnoMix plug-ins (recommended)**: **Install all**, **Install chosen** or **Not now** (the same list is in Setup, Extras). They are copied into your own plug-in folders, so no password is needed, and anything with the same name is saved to `~/.hypnomix/plugin-backups/` first. Restart your music program afterwards so it finds them. HypnoJam's AI engine and model (about 25 GB) is not in the installer: it is an optional download in the same list. To build them yourself: `tools/build_native_plugins.sh` (Mac) or `tools\build_native_plugins.ps1` (Windows).
 
 | platform | **HypnoDAW** (Full Free Desktop DAW) | **HypnoMix** (Plugin Suite & DAW Companion, pure MIT) |
 |---|---|---|
@@ -554,7 +567,7 @@ Open the repo in Claude Code and ask for what you want:
 >
 > "Master this for Spotify and check it'll survive on a phone."
 
-Seven skills ship in `skills/`: **first-pass** (ask your preferences once, scan a whole song with parallel subagents, then review and apply fixes one at a time), **mix-engineer**, **mastering-engineer**, **tracking-session**, **live-mixing**, **create-parts** (build the lead sheet first, show its questions, make takes by rule, hear them before landing) and **harmony-balance** (`voices --learn` measures how far your harmonies sit under the lead and from each other in your own finished songs; `--tame` then only corrects what falls outside your habits). `agents/` holds the **hypnomix-scanner** subagent the first pass uses. They teach Claude the workflows, the safety rules (snapshot before touching your set, respect automation, ask before taste calls), and how to explain each move.
+Eight skills ship in `skills/`: **first-pass** (ask your preferences once, scan a whole song with parallel subagents, then review and apply fixes one at a time), **mix-engineer**, **mastering-engineer**, **tracking-session**, **live-mixing**, **create-parts** (build the lead sheet first, show its questions, make takes by rule, hear them before landing), **harmony-balance** (`voices --learn` measures how far your harmonies sit under the lead and from each other in your own finished songs; `--tame` then only corrects what falls outside your habits), and the on-demand **remix-production** playbook (non-destructive remix snapshots, vocal/harmony preservation, short-section auditioning, and pre-flight bounce checks). `agents/` holds the **hypnomix-scanner** subagent the first pass uses. They teach Claude the workflows, the safety rules (snapshot before touching your set, respect automation, ask before taste calls), and how to explain each move.
 
 To use the skills from any project, add the repo as a plugin marketplace: `/plugin marketplace add drtranceypants/hypnomix`.
 
