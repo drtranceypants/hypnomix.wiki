@@ -42,7 +42,9 @@ program and keeps its licence text and source details in the app's `licenses/rub
    - **macOS 12–14**: right-click the app, choose **Open**, then **Open**.
    - **Windows**: on "Windows protected your PC", click **More info → Run anyway**.
 4. The guided setup opens. It takes about two minutes, and you can run it again any time with the **Setup**
-   button at the top of the app.
+   button at the top of the app. In HypnoDAW it starts as a small **Welcome to HypnoMix** card in the bottom-right
+   corner (**Start setup** or **Skip setup**). When the Assistant is open along the bottom, the card sits just above
+   it, so the Assistant's buttons and the box you type in stay free.
 
 Not sure which Mac you have? Apple menu → **About This Mac**: "Chip: Apple M…" is Apple silicon, "Processor:
 Intel" is Intel (requires macOS 12 Monterey, including 12.7.6, or later).
@@ -220,7 +222,10 @@ ollama pull gpt-oss:20b
 ```
 
 3. Give it room to think: in Ollama's **Settings**, drag the context length to **64k**. The Assistant reads long
-   reports, and Ollama's default is too short.
+   reports, and Ollama's default is too short. HypnoMix asks Ollama how much room a model really has (a Modelfile
+   `num_ctx`, or the window the loaded model runs with) and plans around that, and with a model on this computer it
+   sends the live session map with every message, so a small window that drops the oldest messages never leaves the
+   Assistant without it. It does not set the window for you, because that takes more memory.
 4. In HypnoMix: **Setup → A model on this computer → Ollama**, model `gpt-oss:20b` (or `qwen3:8b`), **Test the
    connection**.
 
@@ -292,7 +297,8 @@ why and the note stays as it was.
 
 - Asking the Assistant to forget something needs a word of three letters or more (or the note's id), so a stray
   "e" never wipes your notes. If the words match more than one note, nothing is forgotten: the Assistant lists the
-  notes it found and asks which one you mean. When it has a note's id, it forgets that note only.
+  notes it found, each marked global or with its project name, and asks which one you mean. Every note has its own
+  id, even when the same words are saved both globally and in a project, so forgetting by id removes that note only.
 - If `memory.json` gets damaged (for example a hand edit cut short), HypnoMix doesn't overwrite it: it renames it
   to `memory.corrupt-<date>.json` in the same folder and starts a new one. Copy your notes back from it by hand.
 
